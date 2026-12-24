@@ -186,7 +186,7 @@ if __name__ == "__main__":
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--public", action="store_true", help="публичный экспорт без текста (по умолчанию)")
     mode.add_argument("--private", action="store_true", help="закрытая рабочая копия с текстом")
-    parser.add_argument("--materialized", action="store_true", help="проверить исправления прямо в основных файлах")
+    parser.add_argument("--materialized", action="store_true", default=True, help="проверить исправления прямо в основных файлах (режим по умолчанию)")
     parser.add_argument("database", nargs="?", help="необязательная исходная SQLite для закрытой копии")
     args = parser.parse_args()
     if args.public and args.database:
