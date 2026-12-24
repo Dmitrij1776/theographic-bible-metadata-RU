@@ -8813,16 +8813,6 @@
           }
         },
         {
-          "toponym": "Долина Арнона",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/river-of-arnon"
-            }
-          ]
-        },
-        {
           "toponym": "Арнон",
           "lang": "ru",
           "citations": [
@@ -11744,16 +11734,6 @@
           }
         },
         {
-          "toponym": "Ашур",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a3d1321"
-            }
-          ]
-        },
-        {
           "toponym": "Māt-Aššur",
           "lang": "akk",
           "citations": [
@@ -13145,16 +13125,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Арва",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a4b500d"
-            }
-          ]
         }
       ],
       "links": [
@@ -26250,26 +26220,6 @@
               "@id": "https://theographic.netlify.app/place/canaan_272/"
             }
           ]
-        },
-        {
-          "toponym": "Прекрасная земля",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a581f0c"
-            }
-          ]
-        },
-        {
-          "toponym": "Славная земля",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a581f0c"
-            }
-          ]
         }
       ],
       "links": [
@@ -26350,40 +26300,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Калне",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/canneh"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a7be664"
-            }
-          ]
-        },
-        {
-          "toponym": "Калне",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a7be664"
-            }
-          ]
-        },
-        {
-          "toponym": "Кално",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a7be664"
-            }
-          ]
         }
       ],
       "links": [
@@ -27817,16 +27733,6 @@
           }
         },
         {
-          "toponym": "Оно",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/hakkephirim"
-            }
-          ]
-        },
-        {
           "toponym": "Хефирим",
           "lang": "ru",
           "citations": [
@@ -28968,16 +28874,6 @@
           ]
         },
         {
-          "toponym": "Ашан",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/chorashan"
-            }
-          ]
-        },
-        {
           "toponym": "Хорашан",
           "lang": "ru",
           "citations": [
@@ -29366,27 +29262,7 @@
           }
         },
         {
-          "toponym": "Моавитский город",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a6c0a5f"
-            }
-          ]
-        },
-        {
           "toponym": "Ир-моав",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a6c0a5f"
-            }
-          ]
-        },
-        {
-          "toponym": "Моавитский город",
           "lang": "ru",
           "citations": [
             {
@@ -29594,16 +29470,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Авен",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/on"
-            }
-          ]
         },
         {
           "toponym": "Веф-шемеш",
@@ -32972,16 +32838,6 @@
           }
         },
         {
-          "toponym": "Десять городов",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ae733a2"
-            }
-          ]
-        },
-        {
           "toponym": "Dekapolis",
           "lang": "",
           "citations": [
@@ -33087,16 +32943,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Деданим",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a3a2a75"
-            }
-          ]
         },
         {
           "toponym": "Dadanu",
@@ -44957,16 +44803,6 @@
           }
         },
         {
-          "toponym": "Айя",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/gaza"
-            }
-          ]
-        },
-        {
           "toponym": "Азза",
           "lang": "ru",
           "citations": [
@@ -54801,20 +54637,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Хелек",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/helech"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ab5f357"
-            }
-          ]
         }
       ],
       "links": [
@@ -56103,7 +55925,7 @@
       },
       "names": [
         {
-          "toponym": "Хилон",
+          "toponym": "Холон",
           "lang": "ru",
           "citations": [
             {
@@ -58576,16 +58398,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Иефтай",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a67bd13"
-            }
-          ]
         }
       ],
       "relations": [
@@ -62336,16 +62148,6 @@
           }
         },
         {
-          "toponym": "Город Иуды",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/jerusalem"
-            }
-          ]
-        },
-        {
           "toponym": "Иевус",
           "lang": "ru",
           "citations": [
@@ -64216,16 +64018,6 @@
           ]
         },
         {
-          "toponym": "Трансиордания",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ae686c9"
-            }
-          ]
-        },
-        {
           "toponym": "Iordanes amnis",
           "lang": "la",
           "citations": [
@@ -64493,16 +64285,6 @@
         },
         {
           "toponym": "Река Иордан",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ae686c9"
-            }
-          ]
-        },
-        {
-          "toponym": "Трансиордания",
           "lang": "ru",
           "citations": [
             {
@@ -66449,7 +66231,7 @@
       },
       "names": [
         {
-          "toponym": "Кедеш Нафтали",
+          "toponym": "Кедеш-нафтали",
           "lang": "ru",
           "citations": [
             {
@@ -66459,7 +66241,7 @@
           ]
         },
         {
-          "toponym": "Кедеш Нафтали",
+          "toponym": "Кедеш-нафтали",
           "lang": "ru",
           "citations": [
             {
@@ -68438,20 +68220,6 @@
           }
         },
         {
-          "toponym": "Кириаф",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/kirjath-jearim"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a9bba61"
-            }
-          ]
-        },
-        {
           "toponym": "Кириаф-арим",
           "lang": "ru",
           "citations": [
@@ -68600,16 +68368,6 @@
             {
               "label": "Digital Manna",
               "@id": "https://www.digitalmanna.org/encyclopedia/places/baale-judah"
-            }
-          ]
-        },
-        {
-          "toponym": "Кириаф",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a9bba61"
             }
           ]
         },
@@ -69450,16 +69208,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Кеве",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/af133c0"
-            }
-          ]
         },
         {
           "toponym": "Куэ",
@@ -71282,16 +71030,6 @@
         },
         {
           "toponym": "лувимы",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ac12af9"
-            }
-          ]
-        },
-        {
-          "toponym": "Хуб",
           "lang": "ru",
           "citations": [
             {
@@ -76041,16 +75779,6 @@
           ]
         },
         {
-          "toponym": "Долина Мегиддо",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a8554e3"
-            }
-          ]
-        },
-        {
           "toponym": "Равнина Мегиддо",
           "lang": "ru",
           "citations": [
@@ -78157,16 +77885,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Мигдаль",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a411283"
-            }
-          ]
         },
         {
           "toponym": "Magdolos",
@@ -80962,16 +80680,6 @@
               "@id": "https://www.openbible.info/geo/ancient/ab05a42"
             }
           ]
-        },
-        {
-          "toponym": "Нахале-гааш",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ab05a42"
-            }
-          ]
         }
       ],
       "relations": [
@@ -82567,16 +82275,6 @@
           ]
         },
         {
-          "toponym": "Гора тления",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ac2c4c5"
-            }
-          ]
-        },
-        {
           "toponym": "Гора растления",
           "lang": "ru",
           "citations": [
@@ -82608,16 +82306,6 @@
         },
         {
           "toponym": "Холм растления",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ac2c4c5"
-            }
-          ]
-        },
-        {
-          "toponym": "Гора тления",
           "lang": "ru",
           "citations": [
             {
@@ -87160,16 +86848,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Хуззав",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a70fd5d"
-            }
-          ]
         },
         {
           "toponym": "Ниневия",
@@ -92469,16 +92147,6 @@
               "@id": "https://www.openbible.info/geo/ancient/afd9259"
             }
           ]
-        },
-        {
-          "toponym": "Ашдоф-писга",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/afd9259"
-            }
-          ]
         }
       ],
       "links": [
@@ -93946,16 +93614,6 @@
           }
         },
         {
-          "toponym": "Рамаф",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/ramah-of-benjamin"
-            }
-          ]
-        },
-        {
           "toponym": "Рама",
           "lang": "ru",
           "citations": [
@@ -95261,16 +94919,6 @@
           }
         },
         {
-          "toponym": "Хуззав",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a70fd5d"
-            }
-          ]
-        },
-        {
           "toponym": "Ниневия",
           "lang": "ru",
           "citations": [
@@ -96153,16 +95801,6 @@
           }
         },
         {
-          "toponym": "Дибла",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ab2bde8"
-            }
-          ]
-        },
-        {
           "toponym": "Rablê",
           "lang": "akk",
           "citations": [
@@ -96271,16 +95909,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Дивлаф",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/riblah-of-israel"
-            }
-          ]
         }
       ],
       "links": [
@@ -96552,20 +96180,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Реммон-мефоар",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/rimmon-of-zebulun"
-            },
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/remmon-methoar"
-            }
-          ]
         }
       ],
       "links": [
@@ -98254,16 +97868,6 @@
             {
               "label": "Digital Manna",
               "@id": "https://www.digitalmanna.org/encyclopedia/places/samaria"
-            }
-          ]
-        },
-        {
-          "toponym": "Гора Самария",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a041bb3"
             }
           ]
         },
@@ -101950,16 +101554,6 @@
           }
         },
         {
-          "toponym": "Кириафаим",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/shaveh-kiriathaim"
-            }
-          ]
-        },
-        {
           "toponym": "Шаве",
           "lang": "ru",
           "citations": [
@@ -104816,16 +104410,6 @@
               "@id": "https://www.openbible.info/geo/ancient/a7a59b4"
             }
           ]
-        },
-        {
-          "toponym": "Поток Египта",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a7a59b4"
-            }
-          ]
         }
       ],
       "links": [
@@ -105566,32 +105150,6 @@
           }
         },
         {
-          "toponym": "Сохо",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a39a6b9"
-            },
-            {
-              "label": "Pleiades",
-              "@id": "https://pleiades.stoa.org/places/688033"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1200"
-                },
-                "end": {
-                  "in": "-550"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Соко",
           "lang": "ru",
           "citations": [
@@ -105855,16 +105413,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Сохо",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ac9c090"
-            }
-          ]
         },
         {
           "toponym": "Соко",
@@ -107431,20 +106979,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Синим",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/syene"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a8a6a5b"
-            }
-          ]
         },
         {
           "toponym": "Асуан",
@@ -114999,16 +114533,6 @@
           }
         },
         {
-          "toponym": "Земер",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a160272"
-            }
-          ]
-        },
-        {
           "toponym": "Col. Septimia Severa",
           "lang": "la",
           "citations": [
@@ -117571,16 +117095,6 @@
           }
         },
         {
-          "toponym": "Вади Кидрон",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a553110"
-            }
-          ]
-        },
-        {
           "toponym": "Вади Кедрон",
           "lang": "ru",
           "citations": [
@@ -119568,26 +119082,6 @@
           }
         },
         {
-          "toponym": "Река Евфрат",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a62dec4"
-            }
-          ]
-        },
-        {
-          "toponym": "Река Евфрат",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a62dec4"
-            }
-          ]
-        },
-        {
           "toponym": "Пераф",
           "lang": "ru",
           "citations": [
@@ -119690,16 +119184,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Пелузий",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/sin"
-            }
-          ]
         },
         {
           "toponym": "Дикая местность Син",
@@ -123553,7 +123037,7 @@
       },
       "names": [
         {
-          "toponym": "Сирия-Цова",
+          "toponym": "Арам-цова",
           "lang": "ru",
           "citations": [
             {

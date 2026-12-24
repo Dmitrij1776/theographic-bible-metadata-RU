@@ -2120,7 +2120,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/ada3369",
       "sourceLat": "31.824903",
-      "sourceLon": "35.273498"
+      "sourceLon": "35.273498",
+      "aliases": "Алемеф"
     }
   },
   {
@@ -11849,7 +11850,6 @@
     "fields": {
       "placeLookup": "brook_eshcol_1202",
       "displayTitle": "Ручей Эшкол",
-      "aliases": "долина Эшкол",
       "featureType": "Долина",
       "precision": "В окрестностях связанного места",
       "latitude": "31.525087",
@@ -18220,7 +18220,8 @@
       "openBibleUri": "https://www.openbible.info/geo/ancient/af0ac29",
       "sourceLat": "29.530635",
       "sourceLon": "34.999966",
-      "featureType": "Город"
+      "featureType": "Город",
+      "aliases": "Элат"
     }
   },
   {
@@ -22443,7 +22444,8 @@
       "openBibleUri": "https://www.openbible.info/geo/ancient/ac24f5f",
       "sourceLat": "31.82378102",
       "sourceLon": "35.23100936",
-      "featureType": "Город"
+      "featureType": "Город",
+      "aliases": "Гивеаф"
     }
   },
   {
@@ -22639,7 +22641,8 @@
       "pleiadesLon": "35.184362",
       "openBibleUri": "https://www.openbible.info/geo/ancient/aede336",
       "sourceLat": "31.849056",
-      "sourceLon": "35.184362"
+      "sourceLon": "35.184362",
+      "aliases": "Гиббар"
     }
   },
   {
@@ -26835,7 +26838,8 @@
       "sourceLon": "35.030496",
       "canonicalLat": "31.662152",
       "canonicalLon": "35.030496",
-      "featureType": "Город"
+      "featureType": "Город",
+      "aliases": "Холон"
     }
   },
   {
@@ -32893,7 +32897,8 @@
       "pleiadesLon": "35.530447",
       "openBibleUri": "https://www.openbible.info/geo/ancient/a321cb8",
       "sourceLat": "33.110714",
-      "sourceLon": "35.530447"
+      "sourceLon": "35.530447",
+      "aliases": "Кедеш-нафтали"
     }
   },
   {
@@ -39191,7 +39196,6 @@
     "fields": {
       "placeLookup": "moreh_817",
       "displayTitle": "Море (Шехем)",
-      "aliases": "Шехем",
       "precision": "Приблизительно",
       "latitude": "32.21369123124062",
       "longitude": "35.2817986718367",
@@ -40082,7 +40086,8 @@
       "pleiadesUri": "https://pleiades.stoa.org/places/678181",
       "openBibleUri": "https://www.openbible.info/geo/ancient/a341fe8",
       "sourceLat": "33.41615982",
-      "sourceLon": "35.85725618"
+      "sourceLon": "35.85725618",
+      "aliases": "Сион"
     }
   },
   {
@@ -41269,7 +41274,8 @@
       "pleiadesLon": "35.423662",
       "openBibleUri": "https://www.openbible.info/geo/ancient/a9f5289",
       "sourceLat": "31.899811",
-      "sourceLon": "35.423662"
+      "sourceLon": "35.423662",
+      "aliases": "Наараф"
     }
   },
   {
@@ -44877,7 +44883,8 @@
       "pleiadesUri": "https://pleiades.stoa.org/places/660988416",
       "openBibleUri": "https://www.openbible.info/geo/ancient/ac71e65",
       "sourceLat": "31.663889",
-      "sourceLon": "34.545833"
+      "sourceLon": "34.545833",
+      "aliases": "Палестина"
     }
   },
   {
@@ -50691,7 +50698,8 @@
         "recRMT9w2N6qebQf7"
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/aa4e69f",
-      "featureType": "Регион"
+      "featureType": "Регион",
+      "aliases": "Сарон"
     }
   },
   {
@@ -50870,7 +50878,6 @@
     "fields": {
       "placeLookup": "shechem_1069",
       "displayTitle": "Шехем",
-      "aliases": "Море",
       "featureType": "Город",
       "latitude": "32.213528",
       "longitude": "35.282111",
@@ -57307,7 +57314,6 @@
     "fields": {
       "placeLookup": "valley_of_rephaim_1214",
       "displayTitle": "Долина Рефаим",
-      "aliases": "долина Гиннома",
       "featureType": "Долина",
       "latitude": "31.756332",
       "longitude": "35.223059",
@@ -59886,7 +59892,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a4aa78a",
       "sourceLat": "33.935278",
-      "sourceLon": "36.150833"
+      "sourceLon": "36.150833",
+      "aliases": "Арам-цова"
     }
   },
   {
