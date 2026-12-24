@@ -5696,7 +5696,8 @@
             ],
             "openBibleUri": "https://www.openbible.info/geo/ancient/a4b500d",
             "sourceLat": "34.684722",
-            "sourceLon": "36.690556"
+            "sourceLon": "36.690556",
+            "aliases": "Ива"
         }
     },
     {
@@ -43410,7 +43411,8 @@
             ],
             "openBibleUri": "https://www.openbible.info/geo/ancient/a8ec7ba",
             "sourceLat": "36.86386407659651",
-            "sourceLon": "39.03219672227345"
+            "sourceLon": "39.03219672227345",
+            "aliases": "Падан"
         }
     },
     {
@@ -51917,7 +51919,8 @@
             ],
             "openBibleUri": "https://www.openbible.info/geo/ancient/aa10f27",
             "sourceLat": "31.782365",
-            "sourceLon": "35.761314"
+            "sourceLon": "35.761314",
+            "aliases": "Шивма"
         }
     },
     {
