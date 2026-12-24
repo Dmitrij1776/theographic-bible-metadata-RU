@@ -259,6 +259,20 @@ def check_place_relationships():
                     assert id_ in places[other].get(rev, []), (id_, k, other)
             if place.get("canonicalPlace"):
                 assert len(place["canonicalPlace"]) == 1
+            for k in ("canonicalPlaceBasis", "canonicalPlaceRefs"):
+                assert row[k] == place.get(k, ""), (id_, k)
+    with (ROOT / "data-quality/canonical-place-basis-reviewed.csv").open(encoding="utf-8-sig", newline="") as stream:
+        audit = list(csv.DictReader(stream))
+    actual = {f["placeLookup"]: f for f in places.values() if f.get("canonicalPlace")}
+    assert len(audit) == len(actual) == len({r["slug"] for r in audit})
+    valid_refs = {r["fields"]["osisRef"] for r in records("verses")}
+    for r in audit:
+        place = actual[r["slug"]]
+        assert places[place["canonicalPlace"][0]]["placeLookup"] == r["canonicalSlug"]
+        assert place["canonicalPlaceBasis"] == r["основание"]
+        assert place["canonicalPlaceRefs"] == r["ссылки_OSIS"]
+        assert set(r["ссылки_OSIS"].split(",")) <= valid_refs
+    print("Канонические связи:", len(actual), "проверены с указанием основания и ссылок.")
     geo = json.loads((ROOT / "geo/bible-places.geojson").read_text(encoding="utf-8"))
     ids = {x["@id"] for x in geo["features"]}
     assert len(ids) == len(geo["features"])

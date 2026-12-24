@@ -512,6 +512,10 @@ const typeDefs = gql`
     featureType: String
     "Место, в котором эта запись является другим названием (Салем -> Иерусалим); null в канонических записях"
     canonicalPlace: Place
+    "Основание связи: прямо, параллель, контекст, историческое, вариант или требует исправления"
+    canonicalPlaceBasis: String
+    "Ссылки OSIS, по которым проверено основание связи"
+    canonicalPlaceRefs: String
     "В канонической записи, его другие названия (записи, каноническим местом которых является эта)"
     otherNames: [Place]
     "Места, которые это место находятся внутри: территория племени, город, римский регион, царство"
@@ -1319,6 +1323,8 @@ const resolvers = {
     precision:       (place) => place.fields.precision,
     featureType:     (place) => place.fields.featureType,
     canonicalPlace:  (place) => maps.places.get(place.fields.canonicalPlace?.[0]) || null,
+    canonicalPlaceBasis: (place) => place.fields.canonicalPlaceBasis ?? null,
+    canonicalPlaceRefs: (place) => place.fields.canonicalPlaceRefs ?? null,
     otherNames:      (place) => place.fields.otherNames?.map(id => maps.places.get(id)).filter(Boolean) || [],
     partOf:          (place) => place.fields.partOf?.map(id => maps.places.get(id)).filter(Boolean) || [],
     parts:           (place) => place.fields.parts?.map(id => maps.places.get(id)).filter(Boolean) || [],

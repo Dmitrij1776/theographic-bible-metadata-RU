@@ -120133,6 +120133,20 @@
               "@id": "https://www.openbible.info/geo/ancient/afa84ca"
             }
           ]
+        },
+        {
+          "toponym": "Цередафа",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/zeredah_1255/"
+            },
+            {
+              "label": "2Chr.4.17",
+              "@id": "https://theographic.netlify.app/2chr#2Chr.4.17"
+            }
+          ]
         }
       ],
       "links": [
@@ -120151,6 +120165,10 @@
         {
           "type": "seeAlso",
           "identifier": "https://www.wikidata.org/wiki/Q147911"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/zeredah_1255/"
         }
       ]
     },
@@ -121380,10 +121398,6 @@
               "@id": "https://theographic.netlify.app/place/zeredah_1254/"
             },
             {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/zeredah_1255/"
-            },
-            {
               "label": "OpenBible",
               "@id": "https://www.openbible.info/geo/ancient/a07ae2d"
             }
@@ -121400,16 +121414,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Цередафа",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/zereda"
-            }
-          ]
         }
       ],
       "links": [
@@ -121420,10 +121424,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/zeredah_1254/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/zeredah_1255/"
         },
         {
           "type": "seeAlso",

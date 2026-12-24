@@ -171,7 +171,9 @@
       "sourceLon": "35.581007",
       "canonicalLat": "33.258051",
       "canonicalLon": "35.581007",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "2Sam.20.14,2Sam.20.15,2Sam.20.18,1Kgs.15.20"
     }
   },
   {
@@ -292,7 +294,9 @@
       "sourceLon": "35.581007",
       "canonicalLat": "33.258051",
       "canonicalLon": "35.581007",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Kgs.15.20,2Chr.16.4"
     }
   },
   {
@@ -367,7 +371,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a2f186d",
       "featureType": "Ориентир",
-      "featureSubType": "Гумно"
+      "featureSubType": "Гумно",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Gen.50.10,Gen.50.11"
     }
   },
   {
@@ -410,7 +416,9 @@
       "canonicalLat": "31.840180",
       "canonicalLon": "35.673680",
       "featureType": "Ориентир",
-      "featureSubType": "Стоянка"
+      "featureSubType": "Стоянка",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Num.25.1,Num.33.49,Josh.2.1,Josh.3.1"
     }
   },
   {
@@ -1647,7 +1655,9 @@
       "sourceLon": "35.261577",
       "canonicalLat": "31.916676",
       "canonicalLon": "35.261577",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Isa.10.28,Josh.7.2"
     }
   },
   {
@@ -1690,7 +1700,9 @@
       "sourceLon": "35.261577",
       "canonicalLat": "31.916676",
       "canonicalLon": "35.261577",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Neh.11.31,Josh.7.2"
     }
   },
   {
@@ -1951,7 +1963,9 @@
       "sourceLat": "31.828406",
       "sourceLon": "35.287637",
       "canonicalLat": "31.824903",
-      "canonicalLon": "35.273498"
+      "canonicalLon": "35.273498",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.6.60,Josh.21.17,Josh.21.18"
     }
   },
   {
@@ -2750,7 +2764,9 @@
       "sourceLat": "32.713549",
       "sourceLon": "35.495439",
       "canonicalLat": "32.713549",
-      "canonicalLon": "35.495439"
+      "canonicalLon": "35.495439",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.6.73,Josh.21.29"
     }
   },
   {
@@ -2795,7 +2811,9 @@
       "sourceLat": "32.520555",
       "sourceLon": "35.220671",
       "canonicalLat": "32.520555",
-      "canonicalLon": "35.220671"
+      "canonicalLon": "35.220671",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.6.70,Josh.21.25"
     }
   },
   {
@@ -3063,7 +3081,9 @@
       "sourceLat": "32.105237",
       "sourceLon": "34.930974",
       "canonicalLat": "32.105237",
-      "canonicalLon": "34.930974"
+      "canonicalLon": "34.930974",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Acts.23.31,Josh.12.18,1Sam.4.1"
     }
   },
   {
@@ -3276,7 +3296,9 @@
       "sourceLon": "35.111900",
       "canonicalLat": "32.8461",
       "canonicalLon": "35.1119",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Judg.1.31,Josh.19.30"
     }
   },
   {
@@ -3734,7 +3756,9 @@
       "sourceLon": "35.581007",
       "canonicalLat": "33.258051",
       "canonicalLon": "35.581007",
-      "featureType": "Регион"
+      "featureType": "Регион",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.19.6,2Sam.10.6"
     }
   },
   {
@@ -3776,7 +3800,9 @@
       "sourceLon": "40.651695",
       "canonicalLat": "37.698936",
       "canonicalLon": "40.651695",
-      "aliases": "Арам-нахараим"
+      "aliases": "Арам-нахараим",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Gen.24.10,Deut.23.4,1Chr.19.6"
     }
   },
   {
@@ -3817,7 +3843,9 @@
       "sourceLon": "36.150833",
       "canonicalLat": "33.935278",
       "canonicalLon": "36.150833",
-      "aliases": "Арам-цова"
+      "aliases": "Арам-цова",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "1Chr.19.6,2Sam.10.6"
     }
   },
   {
@@ -4016,7 +4044,9 @@
       "sourceLat": "31.777189",
       "sourceLon": "35.234978",
       "canonicalLat": "31.777189",
-      "canonicalLon": "35.234978"
+      "canonicalLon": "35.234978",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Isa.29.1,Isa.29.7,2Sam.5.7"
     }
   },
   {
@@ -4603,7 +4633,9 @@
       "sourceLat": "31.80299971",
       "sourceLon": "34.63511459",
       "canonicalLat": "31.755937",
-      "canonicalLon": "34.658057"
+      "canonicalLon": "34.658057",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Josh.15.46,Josh.15.47,1Sam.5.1"
     }
   },
   {
@@ -5034,7 +5066,9 @@
       "sourceLat": "35.456667",
       "sourceLon": "43.262500",
       "canonicalLat": "36.359410",
-      "canonicalLon": "43.152887"
+      "canonicalLon": "43.152887",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Num.24.22,Num.24.24,2Kgs.17.3"
     }
   },
   {
@@ -5652,7 +5686,9 @@
       "sourceLon": "35.238333",
       "canonicalLat": "31.928333",
       "canonicalLon": "35.238333",
-      "featureType": "Не установлен"
+      "featureType": "Не установлен",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Hos.10.5,Hos.10.8,Hos.4.15"
     }
   },
   {
@@ -6074,7 +6110,9 @@
       "sourceLat": "31.755937",
       "sourceLon": "34.658057",
       "canonicalLat": "31.755937",
-      "canonicalLon": "34.658057"
+      "canonicalLon": "34.658057",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Acts.8.40,Josh.11.22,1Sam.5.1"
     }
   },
   {
@@ -6120,7 +6158,9 @@
       "sourceLon": "34.911322",
       "canonicalLat": "30.991038",
       "canonicalLon": "34.911322",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.4.33,Josh.19.8"
     }
   },
   {
@@ -6602,7 +6642,9 @@
       "sourceLat": "31.814238",
       "sourceLon": "35.102772",
       "canonicalLat": "31.814238",
-      "canonicalLon": "35.102772"
+      "canonicalLon": "35.102772",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Josh.15.9,1Chr.13.6"
     }
   },
   {
@@ -6771,7 +6813,9 @@
       "sourceLat": "31.814238",
       "sourceLon": "35.102772",
       "canonicalLat": "31.814238",
-      "canonicalLon": "35.102772"
+      "canonicalLon": "35.102772",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "2Sam.6.2,1Chr.13.6"
     }
   },
   {
@@ -6826,7 +6870,9 @@
       "sourceLat": "32.537297",
       "sourceLon": "44.424978",
       "canonicalLat": "32.537297",
-      "canonicalLon": "44.424978"
+      "canonicalLon": "44.424978",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Gen.10.10,Gen.11.9,2Kgs.17.24"
     }
   },
   {
@@ -7233,7 +7279,9 @@
       "sourceLon": "35.256940",
       "canonicalLat": "31.791200",
       "canonicalLon": "35.256940",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.11.33,2Sam.23.31"
     }
   },
   {
@@ -7958,7 +8006,9 @@
       "canonicalLat": "30.791764",
       "canonicalLon": "34.472522",
       "featureType": "Ориентир",
-      "featureSubType": "Место на пути"
+      "featureSubType": "Место на пути",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Deut.10.6,Num.33.31,Num.33.32"
     }
   },
   {
@@ -8077,7 +8127,9 @@
       "sourceLon": "36.015833",
       "canonicalLat": "32.804167",
       "canonicalLon": "36.015833",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Josh.21.27,1Chr.6.71"
     }
   },
   {
@@ -8125,7 +8177,9 @@
       "sourceLat": "31.036904",
       "sourceLon": "35.487657",
       "canonicalLat": "31.036904",
-      "canonicalLon": "35.487657"
+      "canonicalLon": "35.487657",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Gen.14.2,Gen.14.8"
     }
   },
   {
@@ -8311,7 +8365,9 @@
       "canonicalLat": "31.777444",
       "canonicalLon": "35.234935",
       "featureType": "Ориентир",
-      "featureSubType": "Ворота"
+      "featureSubType": "Ворота",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Jer.20.2,Jer.37.13,Jer.38.7"
     }
   },
   {
@@ -8347,7 +8403,9 @@
       "sourceLon": "35.735321",
       "canonicalLat": "31.679454",
       "canonicalLon": "35.734892",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Num.32.3,Num.32.38"
     }
   },
   {
@@ -8599,7 +8657,9 @@
       "sourceLat": "34.363889",
       "sourceLon": "36.415556",
       "canonicalLat": "34.363889",
-      "canonicalLon": "36.415556"
+      "canonicalLon": "36.415556",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "2Sam.8.8,1Chr.18.8"
     }
   },
   {
@@ -8909,7 +8969,9 @@
       "sourceLon": "35.260706",
       "canonicalLat": "31.834203",
       "canonicalLon": "35.260706",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Neh.7.28,Ezra.2.24"
     }
   },
   {
@@ -8945,7 +9007,9 @@
       "sourceLon": "35.734892",
       "canonicalLat": "31.679454",
       "canonicalLon": "35.734892",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.13.17,Num.32.38"
     }
   },
   {
@@ -9540,7 +9604,9 @@
       "sourceLon": "35.671878",
       "canonicalLat": "31.819256",
       "canonicalLon": "35.671878",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Num.32.36,Josh.13.27"
     }
   },
   {
@@ -9674,7 +9740,9 @@
       "sourceLat": "31.87892596",
       "sourceLon": "35.12356744",
       "canonicalLat": "31.895000",
-      "canonicalLon": "35.083611"
+      "canonicalLon": "35.083611",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.16.3,Josh.18.13,Josh.18.14,2Chr.8.5"
     }
   },
   {
@@ -9717,7 +9785,9 @@
       "sourceLat": "31.885833",
       "sourceLon": "35.114167",
       "canonicalLat": "31.885833",
-      "canonicalLon": "35.114167"
+      "canonicalLon": "35.114167",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "1Chr.7.24,Josh.16.5"
     }
   },
   {
@@ -9872,7 +9942,9 @@
       "sourceLat": "33.258051",
       "sourceLon": "35.581007",
       "canonicalLat": "33.258051",
-      "canonicalLon": "35.581007"
+      "canonicalLon": "35.581007",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "2Sam.20.14,2Sam.20.15,1Kgs.15.20"
     }
   },
   {
@@ -9909,7 +9981,9 @@
       "sourceLon": "34.928577",
       "canonicalLat": "31.350265",
       "canonicalLon": "34.928577",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Josh.15.31,Josh.19.5,1Chr.4.31"
     }
   },
   {
@@ -9945,7 +10019,9 @@
       "sourceLon": "35.735321",
       "canonicalLat": "31.679454",
       "canonicalLon": "35.734892",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Jer.48.23,Num.32.38,Josh.13.17"
     }
   },
   {
@@ -10272,7 +10348,9 @@
       "sourceLat": "32.503698",
       "sourceLon": "35.503092",
       "canonicalLat": "32.503698",
-      "canonicalLon": "35.503092"
+      "canonicalLon": "35.503092",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.17.11,1Sam.31.10,2Sam.21.12"
     }
   },
   {
@@ -10840,7 +10918,9 @@
       "sourceLat": "32.049953",
       "sourceLon": "35.733402",
       "canonicalLat": "31.327312",
-      "canonicalLon": "34.87847"
+      "canonicalLon": "34.87847",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Josh.12.16,1Sam.30.27,1Chr.4.30,Josh.19.4"
     }
   },
   {
@@ -11070,7 +11150,9 @@
       "sourceLat": "31.706999",
       "sourceLon": "35.203153",
       "canonicalLat": "31.706999",
-      "canonicalLon": "35.203153"
+      "canonicalLon": "35.203153",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Mic.5.2,Gen.35.19,Gen.48.7"
     }
   },
   {
@@ -11243,7 +11325,9 @@
       "sourceLon": "35.733402",
       "canonicalLat": "31.327312",
       "canonicalLon": "34.87847",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Josh.19.4,1Chr.4.30"
     }
   },
   {
@@ -11430,7 +11514,9 @@
       "sourceLon": "35.292000",
       "canonicalLat": "32.45",
       "canonicalLon": "35.2833",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "1Chr.6.70,Josh.17.11,Judg.1.27"
     }
   },
   {
@@ -11909,7 +11995,9 @@
       "sourceLat": "31.772134",
       "sourceLon": "35.236596",
       "canonicalLat": "31.772134",
-      "canonicalLon": "35.236596"
+      "canonicalLon": "35.236596",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "2Chr.30.14,2Sam.15.23,John.18.1"
     }
   },
   {
@@ -13293,7 +13381,9 @@
       "sourceLat": "32.049953",
       "sourceLon": "35.733402",
       "canonicalLat": "31.327312",
-      "canonicalLon": "34.87847"
+      "canonicalLon": "34.87847",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Josh.15.30,Josh.19.4,1Chr.4.30"
     }
   },
   {
@@ -13382,7 +13472,9 @@
       "sourceLat": "31.642074",
       "sourceLon": "34.953019",
       "canonicalLat": "31.642074",
-      "canonicalLon": "34.953019"
+      "canonicalLon": "34.953019",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Gen.38.5,Josh.15.44,Mic.1.14"
     }
   },
   {
@@ -13622,7 +13714,9 @@
       "sourceLon": "35.324193",
       "canonicalLat": "32.683231",
       "canonicalLon": "35.324694",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Josh.19.12,Josh.19.18"
     }
   },
   {
@@ -14242,7 +14336,9 @@
       "sourceLon": "36.423611",
       "canonicalLat": "33.93148",
       "canonicalLon": "36.152049",
-      "precision": "Приблизительно"
+      "precision": "Приблизительно",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.18.8,2Sam.8.8"
     }
   },
   {
@@ -14422,7 +14518,9 @@
       "sourceLon": "44.611394",
       "canonicalLat": "32.76071",
       "canonicalLon": "44.611394",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "2Kgs.17.24,2Kgs.17.30"
     }
   },
   {
@@ -15112,7 +15210,9 @@
       "sourceLon": "35.629916",
       "canonicalLat": "32.662488",
       "canonicalLon": "35.783568",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Josh.13.26,2Sam.9.4,2Sam.17.27"
     }
   },
   {
@@ -15451,7 +15551,9 @@
       "canonicalLat": "31.499159",
       "canonicalLon": "35.780512",
       "featureType": "Ориентир",
-      "featureSubType": "Стоянка"
+      "featureSubType": "Стоянка",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Num.33.45,Num.33.46,Num.32.34"
     }
   },
   {
@@ -15532,7 +15634,9 @@
       "sourceLat": "32.788056",
       "sourceLon": "35.310556",
       "canonicalLat": "32.788056",
-      "canonicalLon": "35.310556"
+      "canonicalLon": "35.310556",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Josh.21.35,1Chr.6.77"
     }
   },
   {
@@ -16311,7 +16415,9 @@
       "sourceLat": "33.046264",
       "sourceLon": "35.172513",
       "canonicalLat": "33.047692",
-      "canonicalLon": "35.161916"
+      "canonicalLon": "35.161916",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Josh.19.28,Josh.21.30,1Chr.6.74"
     }
   },
   {
@@ -17580,7 +17686,9 @@
       "canonicalLat": "30.108086",
       "canonicalLon": "31.338220",
       "featureType": "Регион",
-      "featureSubType": "Страна"
+      "featureSubType": "Страна",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Gen.12.10,Gen.12.12"
     }
   },
   {
@@ -17696,7 +17804,9 @@
       "canonicalLat": "31.928333",
       "canonicalLon": "35.238333",
       "featureType": "Ориентир",
-      "featureSubType": "Жертвенник"
+      "featureSubType": "Жертвенник",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Gen.35.6,Gen.35.7"
     }
   },
   {
@@ -17866,7 +17976,9 @@
       "sourceLat": "29.530635",
       "sourceLon": "34.999966",
       "canonicalLat": "29.530635",
-      "canonicalLon": "34.999966"
+      "canonicalLon": "34.999966",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Deut.2.8,1Kgs.9.26,2Chr.8.17"
     }
   },
   {
@@ -18228,7 +18340,9 @@
       "sourceLat": "31.892500",
       "sourceLon": "34.767778",
       "canonicalLat": "31.892500",
-      "canonicalLon": "34.767778"
+      "canonicalLon": "34.767778",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.21.23,Josh.19.44"
     }
   },
   {
@@ -18701,7 +18815,9 @@
       "sourceLon": "34.49479554",
       "canonicalLat": "30.643266",
       "canonicalLon": "34.41375",
-      "featureType": "Не установлен"
+      "featureType": "Не установлен",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Gen.14.7,Num.32.8,Deut.1.19"
     }
   },
   {
@@ -18742,7 +18858,9 @@
       "sourceLon": "34.865640",
       "canonicalLat": "31.383330",
       "canonicalLon": "34.865640",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Neh.11.29,Josh.15.32,Josh.19.7"
     }
   },
   {
@@ -19317,7 +19435,9 @@
       "sourceLon": "35.203153",
       "canonicalLat": "31.706999",
       "canonicalLon": "35.203153",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Gen.35.19,Gen.48.7"
     }
   },
   {
@@ -19395,7 +19515,9 @@
       "sourceLon": "35.144167",
       "canonicalLat": "31.796944",
       "canonicalLon": "35.144167",
-      "featureType": "Не установлен"
+      "featureType": "Не установлен",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Josh.15.9"
     }
   },
   {
@@ -19530,7 +19652,9 @@
       "canonicalLat": "30.734691",
       "canonicalLon": "35.606250",
       "featureType": "Регион",
-      "featureSubType": "Земля"
+      "featureSubType": "Земля",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Gen.36.1,Gen.36.8,Gen.32.3,Jer.49.10"
     }
   },
   {
@@ -19754,7 +19878,9 @@
       "sourceLon": "35.064909",
       "canonicalLat": "31.398679",
       "canonicalLon": "35.064909",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.15.50,Josh.21.14,1Chr.6.57"
     }
   },
   {
@@ -20041,7 +20167,9 @@
       "sourceLat": "16.935139",
       "sourceLon": "33.750750",
       "canonicalLat": "17.751421",
-      "canonicalLon": "32.782799"
+      "canonicalLon": "32.782799",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Esth.1.1,Esth.8.9,2Kgs.19.9"
     }
   },
   {
@@ -20376,7 +20504,9 @@
       "canonicalLat": "31.777444",
       "canonicalLon": "35.234935",
       "featureType": "Ориентир",
-      "featureSubType": "Дом"
+      "featureSubType": "Дом",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Isa.22.8,1Kgs.7.2,1Kgs.10.17"
     }
   },
   {
@@ -20495,7 +20625,9 @@
       "canonicalLat": "31.776083",
       "canonicalLon": "35.228036",
       "featureType": "Ориентир",
-      "featureSubType": "Помост"
+      "featureSubType": "Помост",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "John.19.13"
     }
   },
   {
@@ -20660,7 +20792,9 @@
       "canonicalLat": "32.56526757",
       "canonicalLon": "36.00555931",
       "featureType": "Ориентир",
-      "featureSubType": "Груда камней"
+      "featureSubType": "Груда камней",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Gen.31.47,Gen.31.48,Gen.31.49"
     }
   },
   {
@@ -21069,7 +21203,9 @@
       "sourceLat": "31.777444",
       "sourceLon": "35.234935",
       "canonicalLat": "31.777444",
-      "canonicalLon": "35.234935"
+      "canonicalLon": "35.234935",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Neh.8.16,Neh.12.39,2Kgs.14.13"
     }
   },
   {
@@ -21414,7 +21550,9 @@
       "sourceLat": "32.446200",
       "sourceLon": "35.292000",
       "canonicalLat": "32.45",
-      "canonicalLon": "35.2833"
+      "canonicalLon": "35.2833",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Josh.21.25,1Chr.6.70,Josh.17.11"
     }
   },
   {
@@ -21580,7 +21718,9 @@
       "sourceLon": "35.25975522",
       "canonicalLat": "31.85787804",
       "canonicalLon": "35.25975522",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "2Sam.5.25,1Chr.14.16,Josh.18.24"
     }
   },
   {
@@ -21940,7 +22080,9 @@
       "sourceLon": "35.322620",
       "canonicalLat": "31.881883",
       "canonicalLon": "35.459969",
-      "featureType": "Не установлен"
+      "featureType": "Не установлен",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Josh.18.17,Josh.15.7"
     }
   },
   {
@@ -23026,7 +23168,9 @@
       "sourceLon": "35.014850",
       "canonicalLat": "31.432090",
       "canonicalLon": "35.014850",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "2Sam.23.34,2Sam.15.12,Josh.15.51"
     }
   },
   {
@@ -23759,7 +23903,9 @@
       "canonicalLat": "30.114240",
       "canonicalLon": "34.711540",
       "featureType": "Ориентир",
-      "featureSubType": "Стоянка"
+      "featureSubType": "Стоянка",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Deut.10.7,Num.33.32,Num.33.33"
     }
   },
   {
@@ -24165,7 +24311,9 @@
       "canonicalLat": "29.94658",
       "canonicalLon": "32.425144",
       "featureType": "Ориентир",
-      "featureSubType": "Ориентир стоянки"
+      "featureSubType": "Ориентир стоянки",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Num.33.8,Exod.14.2,Num.33.7"
     }
   },
   {
@@ -24657,7 +24805,9 @@
       "sourceLat": "32.760506",
       "sourceLon": "35.547652",
       "canonicalLat": "32.760506",
-      "canonicalLon": "35.547652"
+      "canonicalLon": "35.547652",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Josh.21.32,Josh.19.35,1Chr.6.76"
     }
   },
   {
@@ -25480,7 +25630,9 @@
       "sourceLon": "34.9014",
       "canonicalLat": "31.3445",
       "canonicalLon": "34.9014",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.4.31,Josh.19.5"
     }
   },
   {
@@ -25517,7 +25669,9 @@
       "sourceLon": "35.383333",
       "canonicalLat": "31.46152536",
       "canonicalLon": "35.39241108",
-      "featureType": "Не установлен"
+      "featureType": "Не установлен",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "2Chr.20.2,Gen.14.7"
     }
   },
   {
@@ -25736,7 +25890,9 @@
       "sourceLon": "35.124376",
       "canonicalLat": "31.344952",
       "canonicalLon": "35.124376",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Josh.15.25"
     }
   },
   {
@@ -26202,7 +26358,9 @@
       "sourceLon": "31.307481",
       "canonicalLat": "30.129404",
       "canonicalLon": "31.307481",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Jer.43.13,Gen.41.45,Ezek.30.17"
     }
   },
   {
@@ -26466,7 +26624,9 @@
       "sourceLat": "33.41615982",
       "sourceLon": "35.85725618",
       "canonicalLat": "33.41615982",
-      "canonicalLon": "35.85725618"
+      "canonicalLon": "35.85725618",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Deut.3.8,Deut.3.9,Deut.4.48"
     }
   },
   {
@@ -26782,7 +26942,9 @@
       "canonicalLat": "31.662152",
       "canonicalLon": "35.030496",
       "featureType": "Город",
-      "aliases": "Холон"
+      "aliases": "Холон",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.6.58,Josh.21.15,Josh.15.51"
     }
   },
   {
@@ -27138,7 +27300,9 @@
       "sourceLon": "33.973333",
       "canonicalLat": "28.539722",
       "canonicalLon": "33.973333",
-      "featureType": "Гора"
+      "featureType": "Гора",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Exod.3.1,Exod.19.11,Deut.4.10,Exod.19.20"
     }
   },
   {
@@ -27472,7 +27636,9 @@
       "sourceLat": "32.864276",
       "sourceLon": "35.263449",
       "canonicalLat": "32.864276",
-      "canonicalLon": "35.263449"
+      "canonicalLon": "35.263449",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "1Chr.6.75,Josh.19.34"
     }
   },
   {
@@ -27968,7 +28134,9 @@
       "sourceLon": "34.974869",
       "canonicalLat": "31.750602",
       "canonicalLon": "34.974869",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Josh.19.41,Josh.15.10,Josh.21.16"
     }
   },
   {
@@ -28285,7 +28453,9 @@
       "sourceLat": "34.684722",
       "sourceLon": "36.690556",
       "canonicalLat": "34.684722",
-      "canonicalLon": "36.690556"
+      "canonicalLon": "36.690556",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "2Kgs.17.24,2Kgs.18.34,2Kgs.19.13"
     }
   },
   {
@@ -28367,7 +28537,9 @@
       "canonicalLat": "30.955999",
       "canonicalLon": "35.77948",
       "featureType": "Ориентир",
-      "featureSubType": "Стоянка"
+      "featureSubType": "Стоянка",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Num.33.44,Num.33.45,Num.21.11"
     }
   },
   {
@@ -28404,7 +28576,9 @@
       "sourceLon": "35.102772",
       "canonicalLat": "31.814238",
       "canonicalLon": "35.102772",
-      "featureType": "Не установлен"
+      "featureType": "Не установлен",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Josh.9.17,Josh.15.60"
     }
   },
   {
@@ -28499,7 +28673,9 @@
       "sourceLon": "35.682300",
       "canonicalLat": "32.402370",
       "canonicalLon": "35.682300",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "1Sam.11.1,1Sam.11.3"
     }
   },
   {
@@ -28714,7 +28890,9 @@
       "sourceLon": "34.746856",
       "canonicalLat": "31.865518",
       "canonicalLon": "34.746856",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "2Chr.26.6,Josh.15.11"
     }
   },
   {
@@ -28836,7 +29014,9 @@
       "sourceLon": "35.907928",
       "canonicalLat": "31.588347",
       "canonicalLon": "35.907928",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "1Chr.6.78,Num.21.23,Jer.48.21,Jer.48.34"
     }
   },
   {
@@ -28874,7 +29054,9 @@
       "sourceLat": "32.5876",
       "sourceLon": "35.7256",
       "canonicalLat": "32.5876",
-      "canonicalLon": "35.7256"
+      "canonicalLon": "35.7256",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.13.30,Num.32.41,Deut.3.14"
     }
   },
   {
@@ -29307,7 +29489,9 @@
       "sourceLat": "31.777189",
       "sourceLon": "35.234978",
       "canonicalLat": "31.777189",
-      "canonicalLon": "35.234978"
+      "canonicalLon": "35.234978",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Josh.18.28,Judg.19.10,1Chr.11.4"
     }
   },
   {
@@ -29349,7 +29533,9 @@
       "sourceLon": "35.234935",
       "canonicalLat": "31.777189",
       "canonicalLon": "35.234978",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Josh.15.8"
     }
   },
   {
@@ -29391,7 +29577,9 @@
       "canonicalLat": "32.56526757",
       "canonicalLon": "36.00555931",
       "featureType": "Ориентир",
-      "featureSubType": "Груда камней"
+      "featureSubType": "Груда камней",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Gen.31.47,Gen.31.49"
     }
   },
   {
@@ -29463,7 +29651,9 @@
       "sourceLon": "34.932350",
       "canonicalLat": "31.286190",
       "canonicalLon": "34.932350",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Neh.11.25,Josh.15.21"
     }
   },
   {
@@ -30705,7 +30895,9 @@
       "sourceLon": "35.234935",
       "canonicalLat": "31.777189",
       "canonicalLon": "35.234978",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Josh.10.1,Josh.18.28"
     }
   },
   {
@@ -31165,7 +31357,9 @@
       "sourceLat": "32.139930",
       "sourceLon": "35.484970",
       "canonicalLat": "32.13993",
-      "canonicalLon": "35.48497"
+      "canonicalLon": "35.48497",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.6.68,Josh.21.22"
     }
   },
   {
@@ -32178,7 +32372,9 @@
       "canonicalLat": "30.643266",
       "canonicalLon": "34.41375",
       "featureType": "Ориентир",
-      "featureSubType": "Стоянка"
+      "featureSubType": "Стоянка",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Gen.14.7,Num.13.26,Num.32.8,Deut.1.19"
     }
   },
   {
@@ -32564,7 +32760,9 @@
       "sourceLon": "36.015833",
       "canonicalLat": "32.804167",
       "canonicalLon": "36.015833",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Gen.14.5"
     }
   },
   {
@@ -32606,7 +32804,9 @@
       "sourceLat": "32.753141",
       "sourceLon": "35.279335",
       "canonicalLat": "32.753141",
-      "canonicalLon": "35.279335"
+      "canonicalLon": "35.279335",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Josh.21.34,Judg.1.30"
     }
   },
   {
@@ -32917,7 +33117,9 @@
       "sourceLat": "32.661389",
       "sourceLon": "35.393056",
       "canonicalLat": "32.661389",
-      "canonicalLon": "35.393056"
+      "canonicalLon": "35.393056",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.6.72,Josh.21.28,Josh.19.20"
     }
   },
   {
@@ -32956,7 +33158,9 @@
       "sourceLon": "35.530447",
       "canonicalLat": "33.110714",
       "canonicalLon": "35.530447",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Judg.4.6,Josh.19.37,Josh.20.7"
     }
   },
   {
@@ -33486,7 +33690,9 @@
       "sourceLon": "35.102182",
       "canonicalLat": "31.524813",
       "canonicalLon": "35.102182",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Gen.23.2,Gen.35.27,Josh.14.15"
     }
   },
   {
@@ -33526,7 +33732,9 @@
       "sourceLon": "35.102772",
       "canonicalLat": "31.814238",
       "canonicalLon": "35.102772",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Ezra.2.25,Josh.9.17"
     }
   },
   {
@@ -33567,7 +33775,9 @@
       "sourceLon": "35.102772",
       "canonicalLat": "31.814238",
       "canonicalLon": "35.102772",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Josh.15.60,Josh.18.14"
     }
   },
   {
@@ -33701,7 +33911,9 @@
       "sourceLon": "35.01485",
       "canonicalLat": "31.43209",
       "canonicalLon": "35.01485",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Josh.15.49"
     }
   },
   {
@@ -33740,7 +33952,9 @@
       "sourceLon": "35.01485",
       "canonicalLat": "31.43209",
       "canonicalLon": "35.01485",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Josh.15.15,Judg.1.11"
     }
   },
   {
@@ -33829,7 +34043,9 @@
       "sourceLat": "33.111944",
       "sourceLon": "35.4625",
       "canonicalLat": "33.111944",
-      "canonicalLon": "35.4625"
+      "canonicalLon": "35.4625",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.6.76,Josh.21.32"
     }
   },
   {
@@ -34276,7 +34492,9 @@
       "sourceLat": "33.24865998",
       "sourceLon": "35.65248345",
       "canonicalLat": "33.24865998",
-      "canonicalLon": "35.65248345"
+      "canonicalLon": "35.65248345",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Judg.18.29"
     }
   },
   {
@@ -34942,7 +35160,9 @@
       "sourceLon": "35.65248345",
       "canonicalLat": "33.24865998",
       "canonicalLon": "35.65248345",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Josh.19.47"
     }
   },
   {
@@ -35213,7 +35433,9 @@
       "sourceLon": "35.234978",
       "canonicalLat": "31.777189",
       "canonicalLon": "35.234978",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Isa.60.14"
     }
   },
   {
@@ -35347,7 +35569,9 @@
       "sourceLat": "31.928333",
       "sourceLon": "35.238333",
       "canonicalLat": "31.928333",
-      "canonicalLon": "35.238333"
+      "canonicalLon": "35.238333",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Gen.28.19,Gen.35.6"
     }
   },
   {
@@ -35546,7 +35770,9 @@
       "sourceLat": "31.95138889",
       "sourceLon": "34.89527778",
       "canonicalLat": "31.95138889",
-      "canonicalLon": "34.89527778"
+      "canonicalLon": "34.89527778",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Acts.9.32,Acts.9.35,1Chr.8.12,Neh.11.35"
     }
   },
   {
@@ -35687,7 +35913,9 @@
       "sourceLon": "35.581007",
       "canonicalLat": "33.258051",
       "canonicalLon": "35.581007",
-      "featureType": "Регион"
+      "featureType": "Регион",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.13.13,2Sam.10.6"
     }
   },
   {
@@ -36190,7 +36418,9 @@
       "sourceLon": "35.243368",
       "canonicalLat": "33.317803",
       "canonicalLon": "35.243368",
-      "featureType": "Не установлен"
+      "featureType": "Не установлен",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "Judg.1.31"
     }
   },
   {
@@ -36762,7 +36992,9 @@
       "sourceLat": "32.872761",
       "sourceLon": "35.151330",
       "canonicalLat": "32.872761",
-      "canonicalLon": "35.151330"
+      "canonicalLon": "35.151330",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "1Chr.6.74,Josh.21.30,Josh.19.26"
     }
   },
   {
@@ -37485,7 +37717,9 @@
       "sourceLon": "34.422222",
       "canonicalLat": "30.648333",
       "canonicalLon": "34.422222",
-      "featureType": "Водный объект"
+      "featureType": "Водный объект",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Deut.32.51,Num.20.13,Num.27.14"
     }
   },
   {
@@ -37815,7 +38049,9 @@
       "sourceLat": "31.871273",
       "sourceLon": "35.27693",
       "canonicalLat": "31.871273",
-      "canonicalLon": "35.27693"
+      "canonicalLon": "35.27693",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Ezra.2.27,Neh.7.31,1Sam.13.2"
     }
   },
   {
@@ -38805,7 +39041,9 @@
       "sourceLon": "35.216417",
       "canonicalLat": "31.885136",
       "canonicalLon": "35.216417",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.18.26,Judg.20.1,1Sam.7.5"
     }
   },
   {
@@ -39288,7 +39526,9 @@
       "sourceLon": "34.916611",
       "canonicalLat": "31.633361",
       "canonicalLon": "34.916611",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Mic.1.1,Mic.1.14,Jer.26.18"
     }
   },
   {
@@ -40158,7 +40398,9 @@
       "sourceLat": "28.539722",
       "sourceLon": "33.973333",
       "canonicalLat": "28.539722",
-      "canonicalLon": "33.973333"
+      "canonicalLon": "33.973333",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Exod.33.6,Exod.19.11,Deut.4.10"
     }
   },
   {
@@ -40731,7 +40973,9 @@
       "sourceLat": "33.41615982",
       "sourceLon": "35.85725618",
       "canonicalLat": "33.41615982",
-      "canonicalLon": "35.85725618"
+      "canonicalLon": "35.85725618",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Deut.4.48"
     }
   },
   {
@@ -40777,7 +41021,9 @@
       "sourceLat": "32.68711",
       "sourceLon": "35.389618",
       "canonicalLat": "32.68711",
-      "canonicalLon": "35.389618"
+      "canonicalLon": "35.389618",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Judg.4.6,Judg.4.12,Josh.19.22"
     }
   },
   {
@@ -41163,7 +41409,9 @@
       "sourceLat": "31.899811",
       "sourceLon": "35.423662",
       "canonicalLat": "31.899811",
-      "canonicalLon": "35.423662"
+      "canonicalLon": "35.423662",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.16.7,1Chr.7.28"
     }
   },
   {
@@ -41327,7 +41575,9 @@
       "sourceLon": "35.196950",
       "canonicalLat": "32.679140",
       "canonicalLon": "35.196950",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Judg.1.30,Josh.19.15,Josh.21.35"
     }
   },
   {
@@ -42517,7 +42767,9 @@
       "sourceLat": "31.909106",
       "sourceLon": "35.638720",
       "canonicalLat": "31.909106",
-      "canonicalLon": "35.638720"
+      "canonicalLon": "35.638720",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Num.32.3,Num.32.36,Josh.13.27"
     }
   },
   {
@@ -42752,7 +43004,9 @@
       "sourceLon": "36.618355",
       "canonicalLat": "32.754205",
       "canonicalLon": "36.618355",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Num.32.42,Judg.8.11"
     }
   },
   {
@@ -43371,7 +43625,9 @@
       "sourceLon": "39.03219672227345",
       "canonicalLat": "36.86386407659651",
       "canonicalLon": "39.03219672227345",
-      "featureType": "Регион"
+      "featureType": "Регион",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Gen.48.7,Gen.25.20,Gen.28.2"
     }
   },
   {
@@ -43463,7 +43719,9 @@
       "sourceLon": "35.19",
       "canonicalLat": "31.121389",
       "canonicalLon": "35.19",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.1.50,Gen.36.39"
     }
   },
   {
@@ -43778,7 +44036,9 @@
       "canonicalLat": "31.684489",
       "canonicalLon": "35.052238",
       "featureType": "Ориентир",
-      "featureSubType": "Место битвы"
+      "featureSubType": "Место битвы",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "1Chr.11.13,1Sam.17.1"
     }
   },
   {
@@ -44132,7 +44392,9 @@
       "canonicalLat": "32.187016",
       "canonicalLon": "35.69211",
       "featureType": "Ориентир",
-      "featureSubType": "Место"
+      "featureSubType": "Место",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Gen.32.30,Gen.32.31"
     }
   },
   {
@@ -44261,7 +44523,9 @@
       "canonicalLat": "31.777444",
       "canonicalLon": "35.234935",
       "featureType": "Ориентир",
-      "featureSubType": "Место"
+      "featureSubType": "Место",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.13.11,2Sam.6.8"
     }
   },
   {
@@ -45248,7 +45512,9 @@
       "sourceLon": "35.229750",
       "canonicalLat": "31.778444",
       "canonicalLon": "35.229750",
-      "featureType": "Ориентир"
+      "featureType": "Ориентир",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Matt.27.33,Mark.15.22"
     }
   },
   {
@@ -45286,7 +45552,9 @@
       "sourceLon": "35.229750",
       "canonicalLat": "31.778444",
       "canonicalLon": "35.229750",
-      "featureType": "Ориентир"
+      "featureType": "Ориентир",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "John.19.17,Matt.27.33"
     }
   },
   {
@@ -45527,7 +45795,9 @@
       "sourceLat": "31.770556",
       "sourceLon": "35.235000",
       "canonicalLat": "31.770556",
-      "canonicalLon": "35.235000"
+      "canonicalLon": "35.235000",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Neh.3.15,John.9.7,John.9.11,Luke.13.4"
     }
   },
   {
@@ -45619,7 +45889,9 @@
       "sourceLat": "32.921287",
       "sourceLon": "35.079835",
       "canonicalLat": "32.921287",
-      "canonicalLon": "35.079835"
+      "canonicalLon": "35.079835",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Acts.21.7,Judg.1.31"
     }
   },
   {
@@ -45873,7 +46145,9 @@
       "sourceLon": "31.834774",
       "canonicalLat": "30.800762",
       "canonicalLon": "31.834774",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Exod.1.11,Gen.47.11,Exod.12.37"
     }
   },
   {
@@ -46046,7 +46320,9 @@
       "canonicalLat": "30.108086",
       "canonicalLon": "31.338220",
       "featureType": "Регион",
-      "featureSubType": "Образное название"
+      "featureSubType": "Образное название",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Ps.87.4,Ps.89.10,Isa.51.9"
     }
   },
   {
@@ -46377,7 +46653,9 @@
       "sourceLon": "36.014988",
       "canonicalLat": "32.499852",
       "canonicalLon": "36.014988",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "2Kgs.8.28,2Kgs.8.29,2Chr.22.5,2Chr.22.6"
     }
   },
   {
@@ -46496,7 +46774,9 @@
       "sourceLon": "35.231610",
       "canonicalLat": "31.885136",
       "canonicalLon": "35.216417",
-      "precision": "Приблизительно"
+      "precision": "Приблизительно",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "1Sam.1.1,1Sam.1.19,1Sam.2.11"
     }
   },
   {
@@ -46630,7 +46910,9 @@
       "sourceLat": "31.209188",
       "sourceLon": "35.165672",
       "canonicalLat": "30.991038",
-      "canonicalLon": "34.911322"
+      "canonicalLon": "34.911322",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Josh.19.8,1Sam.30.27"
     }
   },
   {
@@ -46674,7 +46956,9 @@
       "sourceLat": "32.499852",
       "sourceLon": "36.014988",
       "canonicalLat": "32.499852",
-      "canonicalLon": "36.014988"
+      "canonicalLon": "36.014988",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Deut.4.43,Josh.20.8,Josh.21.38"
     }
   },
   {
@@ -47180,7 +47464,9 @@
       "sourceLon": "35.521389",
       "canonicalLat": "32.595556",
       "canonicalLon": "35.521389",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Josh.19.21,1Chr.6.73,Josh.21.29"
     }
   },
   {
@@ -47819,7 +48105,9 @@
       "sourceLon": "35.310556",
       "canonicalLat": "32.788056",
       "canonicalLon": "35.310556",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "1Chr.6.77"
     }
   },
   {
@@ -48012,7 +48300,9 @@
       "sourceLon": "40.42778",
       "canonicalLat": "35.090577",
       "canonicalLon": "40.42778",
-      "featureSubType": "Река"
+      "featureSubType": "Река",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Deut.11.24,Gen.15.18,Josh.24.3,Num.22.5"
     }
   },
   {
@@ -48068,7 +48358,9 @@
       "sourceLat": "31.465833",
       "sourceLon": "35.573333",
       "canonicalLat": "31.4288",
-      "canonicalLon": "35.677009"
+      "canonicalLon": "35.677009",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Deut.2.24,Deut.2.36,Num.21.13"
     }
   },
   {
@@ -48471,7 +48763,9 @@
       "sourceLat": "31.777189",
       "sourceLon": "35.234978",
       "canonicalLat": "31.777189",
-      "canonicalLon": "35.234978"
+      "canonicalLon": "35.234978",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Ps.76.2,Gen.14.18,Heb.7.1"
     }
   },
   {
@@ -48898,7 +49192,9 @@
       "sourceLon": "35.197929",
       "canonicalLat": "32.276445",
       "canonicalLon": "35.190081",
-      "featureType": "Регион"
+      "featureType": "Регион",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "1Kgs.13.32,1Kgs.16.24"
     }
   },
   {
@@ -49215,7 +49511,9 @@
       "sourceLat": "32.813805",
       "sourceLon": "35.590564",
       "canonicalLat": "32.813805",
-      "canonicalLon": "35.590564"
+      "canonicalLon": "35.590564",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Num.34.11,Josh.13.27,Matt.4.18"
     }
   },
   {
@@ -49254,7 +49552,9 @@
       "sourceLat": "32.813805",
       "sourceLon": "35.590564",
       "canonicalLat": "32.813805",
-      "canonicalLon": "35.590564"
+      "canonicalLon": "35.590564",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Josh.12.3,Num.34.11,Matt.4.18"
     }
   },
   {
@@ -49421,7 +49721,9 @@
       "sourceLat": "31.538593",
       "sourceLon": "35.482268",
       "canonicalLat": "31.538593",
-      "canonicalLon": "35.482268"
+      "canonicalLon": "35.482268",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Josh.3.16,Josh.12.3"
     }
   },
   {
@@ -49467,7 +49769,9 @@
       "sourceLat": "32.813805",
       "sourceLon": "35.590564",
       "canonicalLat": "32.813805",
-      "canonicalLon": "35.590564"
+      "canonicalLon": "35.590564",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "John.6.1,John.21.1"
     }
   },
   {
@@ -49548,7 +49852,9 @@
       "sourceLon": "35.761314",
       "canonicalLat": "31.782365",
       "canonicalLon": "35.761314",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Num.32.3,Num.32.38,Josh.13.19"
     }
   },
   {
@@ -49988,7 +50294,9 @@
       "canonicalLat": "33.41615982",
       "canonicalLon": "35.85725618",
       "featureType": "Гора",
-      "aliases": "Шенир"
+      "aliases": "Шенир",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Deut.3.9,1Chr.5.23,Song.4.8"
     }
   },
   {
@@ -50185,7 +50493,9 @@
       "sourceLat": "31.870364",
       "sourceLon": "34.981728",
       "canonicalLat": "31.870364",
-      "canonicalLon": "34.981728"
+      "canonicalLon": "34.981728",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.19.42,Judg.1.35"
     }
   },
   {
@@ -50351,7 +50661,9 @@
       "sourceLat": "31.735500",
       "sourceLon": "35.027570",
       "canonicalLat": "31.735500",
-      "canonicalLon": "35.027570"
+      "canonicalLon": "35.027570",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "1Chr.4.31,Josh.15.36,1Sam.17.52"
     }
   },
   {
@@ -51339,7 +51651,9 @@
       "sourceLat": "31.467000",
       "sourceLon": "34.404100",
       "canonicalLat": "31.467000",
-      "canonicalLon": "34.404100"
+      "canonicalLon": "34.404100",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Josh.15.32,Josh.19.6"
     }
   },
   {
@@ -51380,7 +51694,9 @@
       "sourceLon": "35.235000",
       "canonicalLat": "31.770556",
       "canonicalLon": "35.235000",
-      "featureType": "Водный объект"
+      "featureType": "Водный объект",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Isa.8.6,John.9.7,Neh.3.15"
     }
   },
   {
@@ -51548,7 +51864,9 @@
       "sourceLon": "35.219912",
       "canonicalLat": "32.701249",
       "canonicalLon": "35.219912",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.12.20,Josh.11.1,Josh.19.15"
     }
   },
   {
@@ -51977,7 +52295,9 @@
       "sourceLon": "35.37279",
       "canonicalLat": "33.561947",
       "canonicalLon": "35.37279",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.11.8,Gen.10.19,Josh.19.28"
     }
   },
   {
@@ -52110,7 +52430,9 @@
       "sourceLon": "35.37279",
       "canonicalLat": "33.561947",
       "canonicalLon": "35.37279",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Josh.19.28,Josh.11.8,Gen.10.19"
     }
   },
   {
@@ -52453,7 +52775,9 @@
       "sourceLon": "35.85725618",
       "canonicalLat": "33.41615982",
       "canonicalLon": "35.85725618",
-      "featureType": "Гора"
+      "featureType": "Гора",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Deut.3.9,Ps.29.6"
     }
   },
   {
@@ -52539,7 +52863,9 @@
       "sourceLon": "35.229750",
       "canonicalLat": "31.778444",
       "canonicalLon": "35.229750",
-      "featureType": "Ориентир"
+      "featureType": "Ориентир",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Luke.23.33,Matt.27.33,Mark.15.22,John.19.17"
     }
   },
   {
@@ -52624,7 +52950,9 @@
       "sourceLon": "34.973815",
       "canonicalLat": "31.682491",
       "canonicalLon": "34.973815",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "2Chr.11.7,Josh.15.35"
     }
   },
   {
@@ -54027,7 +54355,9 @@
       "sourceLon": "35.245900",
       "canonicalLat": "34.55404917",
       "canonicalLon": "38.26590497",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Kgs.9.18,2Chr.8.4"
     }
   },
   {
@@ -54337,7 +54667,9 @@
       "sourceLon": "32.173485",
       "canonicalLat": "30.860022",
       "canonicalLon": "32.173485",
-      "featureType": "Город"
+      "featureType": "Город",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Ezek.30.18,Jer.43.7,Jer.43.8"
     }
   },
   {
@@ -54543,7 +54875,9 @@
       "sourceLon": "34.912170",
       "canonicalLat": "31.142053",
       "canonicalLon": "34.912170",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "1Sam.15.4,Josh.15.24"
     }
   },
   {
@@ -55374,7 +55708,9 @@
       "sourceLat": "32.00806",
       "sourceLon": "35.10729",
       "canonicalLat": "32.00806",
-      "canonicalLon": "35.10729"
+      "canonicalLon": "35.10729",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "Josh.19.50,Josh.24.30,Judg.2.9"
     }
   },
   {
@@ -55664,7 +56000,9 @@
       "sourceLat": "31.244722",
       "sourceLon": "34.840833",
       "canonicalLat": "31.244722",
-      "canonicalLon": "34.840833"
+      "canonicalLon": "34.840833",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "1Chr.4.29,Josh.19.4,Josh.15.30"
     }
   },
   {
@@ -57450,7 +57788,9 @@
       "sourceLat": "31.769079",
       "sourceLon": "35.227994",
       "canonicalLat": "31.769079",
-      "canonicalLon": "35.227994"
+      "canonicalLon": "35.227994",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Jer.7.32,Jer.19.6"
     }
   },
   {
@@ -57555,7 +57895,9 @@
       "definitions": [
         "recDZiGGd8Os84l5q"
       ],
-      "openBibleUri": "https://www.openbible.info/geo/ancient/a2109c3"
+      "openBibleUri": "https://www.openbible.info/geo/ancient/a2109c3",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Ezek.39.11,Ezek.39.15"
     }
   },
   {
@@ -57599,7 +57941,9 @@
       "sourceLat": "31.769079",
       "sourceLon": "35.227994",
       "canonicalLat": "31.769079",
-      "canonicalLon": "35.227994"
+      "canonicalLon": "35.227994",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "2Kgs.23.10,Jer.7.31,Josh.15.8,Josh.18.16"
     }
   },
   {
@@ -58114,7 +58458,9 @@
       "sourceLon": "35.2730418",
       "canonicalLat": "32.23293814",
       "canonicalLon": "35.2730418",
-      "featureType": "Гора"
+      "featureType": "Гора",
+      "canonicalPlaceBasis": "историческое",
+      "canonicalPlaceRefs": "Ps.68.14,Judg.9.48"
     }
   },
   {
@@ -58357,7 +58703,10 @@
       "openBibleUri": "https://www.openbible.info/geo/ancient/afa84ca",
       "sourceLat": "32.267821",
       "sourceLon": "35.576613",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "otherNames": [
+        "reckGKmKPQ1J0jw8r"
+      ]
     }
   },
   {
@@ -58736,7 +59085,9 @@
       "sourceLat": "30.880918",
       "sourceLon": "34.63062",
       "canonicalLat": "31.212285",
-      "canonicalLon": "34.958277"
+      "canonicalLon": "34.958277",
+      "canonicalPlaceBasis": "прямо",
+      "canonicalPlaceRefs": "Judg.1.17"
     }
   },
   {
@@ -58854,9 +59205,6 @@
         "Крепость, город на севере горы Ефрем; место рождения Иеровоама ([1 Цар. 11:26](/1kgs#1Kgs.11.26)). Это, вероятно, то же самое, что Заретана ([Иош. 3:16](/josh#Josh.3.16)), Зерерат ([Суд. 7:22](/judg#Judg.7.22)), Зартана ([1 Цар. 4:12](/1kgs#1Kgs.4.12)) или следующее."
       ],
       "featureSubType": "Река",
-      "otherNames": [
-        "reckGKmKPQ1J0jw8r"
-      ],
       "definitions": [
         "rec11iQrG3J3r6QwA"
       ],
@@ -58871,8 +59219,8 @@
     "fields": {
       "placeLookup": "zeredah_1255",
       "displayTitle": "Цередафа",
-      "latitude": "32.04638",
-      "longitude": "35.09719",
+      "latitude": "32.267821",
+      "longitude": "35.576613",
       "verseCount": 1,
       "placeID": 1255,
       "verses": [
@@ -58895,7 +59243,7 @@
         "Место на равнине Иордан, такое же, как Зартан ([2 Хр. 4:17](/2chr#2Chr.4.17); [1 Цар. 7:46](/1kgs#1Kgs.7.46)). Здесь Соломон воздвиг литейные заводы, в которых Хирам сделал большие отливки бронзы для храма."
       ],
       "canonicalPlace": [
-        "recXCWnyyE7m1i7kO"
+        "recUlW6Qk0RBmMe07"
       ],
       "definitions": [
         "recqUdoK72a0v4bCR"
@@ -58905,7 +59253,10 @@
       "sourceLon": "35.09719",
       "canonicalLat": "32.04638",
       "canonicalLon": "35.09719",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "canonicalPlaceBasis": "параллель",
+      "canonicalPlaceRefs": "2Chr.4.17,1Kgs.7.46,1Kgs.4.12",
+      "precision": "Приблизительно"
     }
   },
   {
@@ -59207,7 +59558,9 @@
       "canonicalLat": "30.971",
       "canonicalLon": "35.325",
       "featureType": "Регион",
-      "featureSubType": "Дикая местность"
+      "featureSubType": "Дикая местность",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "Num.34.4,Josh.15.3,Num.13.21,Num.33.36"
     }
   },
   {
@@ -59396,7 +59749,9 @@
       "sourceLat": "31.777444",
       "sourceLon": "35.234935",
       "canonicalLat": "31.777444",
-      "canonicalLon": "35.234935"
+      "canonicalLon": "35.234935",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "2Sam.5.7,1Kgs.8.1,2Kgs.19.31"
     }
   },
   {
@@ -59435,7 +59790,9 @@
       "sourceLon": "35.234935",
       "canonicalLat": "31.777444",
       "canonicalLon": "35.234935",
-      "featureType": "Гора"
+      "featureType": "Гора",
+      "canonicalPlaceBasis": "вариант",
+      "canonicalPlaceRefs": "2Kgs.19.31,Ps.48.2"
     }
   },
   {
@@ -59840,7 +60197,9 @@
       "sourceLon": "36.150833",
       "canonicalLat": "33.935278",
       "canonicalLon": "36.150833",
-      "featureType": "Регион"
+      "featureType": "Регион",
+      "canonicalPlaceBasis": "контекст",
+      "canonicalPlaceRefs": "1Chr.18.3,2Sam.8.3,1Sam.14.47"
     }
   },
   {

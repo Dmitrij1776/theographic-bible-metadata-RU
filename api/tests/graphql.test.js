@@ -1239,3 +1239,17 @@ test('поиск мест учитывает проверенные альтер
   const data = await gql(`{ searchPlaces(input: "Поле крови") { slug kjvName aliases } }`);
   assert.ok(data.searchPlaces.some(p => p.slug === 'akeldama_43' && p.kjvName === 'Акелдама'));
 });
+
+test('основание канонической связи отличается от исторической гипотезы', async () => {
+  const d = await gql(`{ places(where: {slug: {eq: "bela_172"}}) {
+    canonicalPlace { slug } canonicalPlaceBasis canonicalPlaceRefs
+  } }`);
+  assert.equal(d.places[0].canonicalPlace.slug, 'zoar_1271');
+  assert.equal(d.places[0].canonicalPlaceBasis, 'прямо');
+  assert.ok(d.places[0].canonicalPlaceRefs.includes('Gen.14.2'));
+  const h = await gql(`{ places(where: {slug: {eq: "ptolemais_959"}}) {
+    canonicalPlace { slug } canonicalPlaceBasis canonicalPlaceRefs
+  } }`);
+  assert.equal(h.places[0].canonicalPlace.slug, 'acco_15');
+  assert.equal(h.places[0].canonicalPlaceBasis, 'историческое');
+});
