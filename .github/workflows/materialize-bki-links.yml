@@ -1,0 +1,28 @@
+name: Apply verified BKI link corrections
+on:
+  push:
+    branches: [master]
+    paths:
+      - etl/materialize_bki_links.py
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  materialize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - name: Apply and verify
+        run: |
+          python3 etl/materialize_bki_links.py
+          python3 etl/verify_ru.py --public --materialized
+      - name: Commit only reviewed metadata files
+        run: |
+          git add CSV/Verses.csv CSV/People.csv CSV/Places.csv CSV/WordIndex.csv json/verses.json json/people.json json/places.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Materialize 42 verified BKI corrections in base metadata"
+          git push origin HEAD:master

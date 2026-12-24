@@ -132,7 +132,7 @@ def check_public():
     print("Публичный экспорт: 31 102 стиха и 610 947 строк индекса; текстовые поля пусты.")
 
 
-def check_overrides():
+def check_overrides(materialized=False):
     """Проверить редакторский слой на реальных CSV/JSON и обоих направлениях связей."""
     from bki_link_overrides import apply, apply_json, read_rules, split
     def load_csv(name):
@@ -141,8 +141,9 @@ def check_overrides():
     rows, people, places = (load_csv(n) for n in ("Verses", "People", "Places"))
     verses_json, people_json, places_json = (records(n) for n in ("verses", "people", "places"))
     rules = read_rules()
-    apply(rows, people, places, rules)
-    apply_json(verses_json, people_json, places_json, rules)
+    if not materialized:
+        apply(rows, people, places, rules)
+        apply_json(verses_json, people_json, places_json, rules)
     reverse = {"people": {r["slug"]: r for r in people},
                "places": {r["slug"]: r for r in places}}
     lookup = {name: {r["id"]: r["fields"]["slug"] for r in data}
@@ -165,6 +166,18 @@ def check_overrides():
     assert "jesus_905" not in split(vmap["Heb.4.8"]["people"])
     assert "joshua_1727" in split(vmap["Acts.7.45"]["people"])
     assert "joseph_1715" in split(vmap["Luke.4.22"]["people"])
+    if materialized:
+        ref_ids = {row["osisRef"]: i for i, row in enumerate(rows, 1)}
+        word_rules = {}
+        for rule in rules:
+            kind, slug = rule["sourceType"], rule["sourceSlug"]
+            column, key = ("PersonID", "personID") if kind == "people" else ("PlaceID", "placeID")
+            old = int(reverse[kind][slug][key])
+            word_rules.setdefault(ref_ids[rule["osisRef"]], []).append((column, old))
+        with (ROOT / "CSV/WordIndex.csv").open(encoding="utf-8-sig", newline="") as stream:
+            for word in csv.DictReader(stream):
+                for column, old in word_rules.get(int(word["VerseID"]), []):
+                    assert int(word[column]) != old, ("устаревшая ссылка в индексе", word["VerseID"], column)
     print("Подтвержденных исправлений ссылок", len(rules))
 
 
@@ -173,6 +186,7 @@ if __name__ == "__main__":
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--public", action="store_true", help="публичный экспорт без текста (по умолчанию)")
     mode.add_argument("--private", action="store_true", help="закрытая рабочая копия с текстом")
+    parser.add_argument("--materialized", action="store_true", help="проверить исправления прямо в основных файлах")
     parser.add_argument("database", nargs="?", help="необязательная исходная SQLite для закрытой копии")
     args = parser.parse_args()
     if args.public and args.database:
@@ -182,4 +196,4 @@ if __name__ == "__main__":
         check_verses(args.database)
     else:
         check_public()
-        check_overrides()
+        check_overrides(args.materialized)
