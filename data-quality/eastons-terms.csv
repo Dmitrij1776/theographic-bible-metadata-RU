@@ -820,7 +820,7 @@ Horse-gate,Конские ворота
 Hosah,Хоса
 Hosea,Осия
 Hoshea,Хошия
-Host,Воинство
+Host,Хозяин и воинство
 Hukkok,Хуккок
 Hul,Хул
 Huldah,Хулда
@@ -992,7 +992,7 @@ Joezer,Иоезер
 Johanan,Иоханан
 John,Иоанн
 John the Baptist,Иоанн Креститель
-Joiada,Иоиада
+Joiada,Иегоиада и Иоиада
 Joiakim,Иоаким
 Joiarib,Иоиарив
 Jokdeam,Иокдеам
@@ -1002,7 +1002,7 @@ Jokneam,Иокнеам
 Jokshan,Иокшан
 Joktan,Иоктан
 Joktheel,Иокфеил
-Jonadab,Ионадав
+Jonadab,Ионадав и Иегонадав
 Jonah,Иона
 Jonas,Иона
 Jonathan,Ионафан
@@ -1013,7 +1013,7 @@ Joseph,Иосиф
 Joshua,Иошуа
 Josiah,Иосия
 Jotham,Иоафам
-Jozabad,Иозавад
+Jozabad,Иосавад и Иозавад
 Jozachar,Иозакар
 Jubal,Иувал
 Juda,Иуда
@@ -1071,7 +1071,7 @@ Koz,Коц
 Laban,Лаван
 Lachish,Лахиш
 Laish,Лаиш
-Lamb,Агнец
+Lamb,Ягненок и Агнец
 Lamech,Ламех
 Laodicea,Лаодикия
 Lapidoth,Лапидоф
@@ -2909,19 +2909,19 @@ Hook,Крюк и крючок
 Hope,Надежда
 Hophra,Хофра
 Hor,Хор
-Horites,Хореи
+Horites,Хориты
 Horn,Рог
 Hornet,Шершень
 Horonite,Хоронит
 Horse,Конь
-Horse-leech,Конская пиявка
+Horse-leech,Ненасытимость (пиявка)
 Horseman,Всадник
 Hosanna,Осанна
-Hose,Чулки
+Hose,Исподнее
 "Hosea, Prophecies of",Пророчества Осии
 Hostage,Заложник
 Host of heaven,Воинство небесное
-Hough,Подрезать сухожилия
+Hough,Подрезать поджилки
 Hour,Час
 House,Дом
 Humiliation of Christ,Унижение Христа
@@ -2929,7 +2929,7 @@ Humility,Смирение
 Hunting,Охота
 Husband,Муж
 Husbandman,Земледелец
-Husk,Шелуха
+Husk,Шелуха и кожица
 Hymn,Гимн
 Hypocrite,Лицемер
 Hyssop,Иссоп
@@ -2937,23 +2937,23 @@ Ice,Лед
 Idol,Идол
 Idolatry,Идолопоклонство
 Idumaea,Идумея
-Ije-abarim,Ие-аварим
-Imagery,Изображения
+Ije-abarim,Ийе-аварим
+Imagery,Образы
 Immortality,Бессмертие
 Imputation,Вменение
 Incarnation,Воплощение
-Incense,Благовоние
-Inkhorn,Чернильница
+Incense,Фимиам и благоухание
+Inkhorn,Чернильный рожок
 Inn,Гостиница
-Inspiration,Богодухновенность
+Inspiration,Духновение Божье
 Intercession of Christ,Ходатайство Христа
 Intercession of the Spirit,Ходатайство Духа
-Irha-heres,Ир-ха-херес
+Irha-heres,Город разрушения (Ир-ха-херес)
 Iron,Железо
 Irrigation,Орошение
 "Isaiah, The Book of",Книга Исаии
-Ishmeelites,Ишмаелиты
-Ishtob,Иштов
+Ishmeelites,Измаильтяне
+Ishtob,Иш-тов
 Island,Остров
 "Israel, Kingdom of",Царство Израиля
 Italian band,Итальянский отряд
@@ -2961,18 +2961,18 @@ Ithrite,Ифрит
 Ivah,Ива
 Ivory,Слоновая кость
 Izrahite,Израхит
-Jaakan,Иаакан
+Jaakan,Иакан
 Jaazer,Иаазер
 Jachin and Boaz,Иахин и Воаз
 Jacinth,Гиацинт
 Jacob’s Well,Колодец Иакова
-Jah,Иах
+Jah,ИЕГ
 Jailer,Тюремщик
 "James, Epistle of",Послание Иакова
 Janum,Ианум
 Japho,Иафо
 Jasper,Яспис
-Javelin,Дротик
+Javelin,Копье
 Jaw-bone,Челюстная кость
 Jealousy,Ревность
 "Jealousy, Image of",Образ ревности
@@ -2980,12 +2980,12 @@ Jealousy offering,Приношение ревности
 "Jealousy, Waters of",Воды ревности
 Jearim,Иеарим
 Jebusites,Иевуситы
-"Jehoshaphat, Valley of",Долина Иехошафата
+"Jehoshaphat, Valley of",Долина Иегошафата
 Jehovah-jireh,Иегова-ире
 Jehovah-nissi,Иегова-нисси
 Jehovah-shalom,Иегова-шалом
-Jehovah-shammah,Иегова-шамма
-Jehovah-tsidkenu,Иегова-цидкену
+Jehovah-shammah,ГОСПОДЬ там (Иегова-шамма)
+Jehovah-tsidkenu,ГОСПОДЬ ПРАВЕДНОСТЬ НАША (Иегова-цидкену)
 Jephthah’s vow,Обет Иеффая
 "Jeremiah, Book of",Книга Иеремии
 Jerusha,Иеруша
@@ -2995,9 +2995,9 @@ Jew,Иудей
 Jewess,Иудеянка
 "Jezreel, Blood of",Кровь Изрееля
 "Jezreel, Day of",День Изрееля
-"Jezreel, Ditch of",Ров Изрееля
-"Jezreel, Fountain of",Источник Изрееля
-"Jezreel, Portion of",Поле Изрееля
+"Jezreel, Ditch of",Стена Изрееля
+"Jezreel, Fountain of",Источник в Изрееле
+"Jezreel, Portion of",Участок Изрееля
 "Jezreel, Tower of",Башня Изрееля
 "Jezreel, Valley of",Долина Изрееля
 "Job, Book of",Книга Иова
@@ -3013,12 +3013,12 @@ Jot,Йота
 Journey,Путешествие
 Jubilee,Юбилей
 "Judah, Kingdom of",Царство Иуды
-"Judah, Tribe of",Колено Иуды
-Judah upon Jordan,Иуда при Иордане
+"Judah, Tribe of",Племя Иуды
+Judah upon Jordan,Иуда на Иордане
 "Jude, Epistle of",Послание Иуды
 "Judges, Book of",Книга Судей
-Judgment hall,Зал суда
-Judgment seat,Судилище
+Judgment hall,Здание суда
+Judgment seat,Судейское место
 Judgments of God,Суды Божьи
 "Judgment, The final",Последний суд
 Juniper,Можжевельник
@@ -3026,15 +3026,15 @@ Justice,Правосудие
 Justice of God,Правосудие Божье
 Justification,Оправдание
 Kadmonites,Кадмониты
-Karkaa,Каркаа
+Karkaa,Каркая
 Kedron,Кедрон
 Kenites,Кениты
-Kenizzite,Кенизит
-Kerchief,Покрывало
-Kesitah,Кесита
+Kenizzite,Кениззит и кенезит
+Kerchief,Платок
+Kesitah,Денежная единица (кесита)
 Kettle,Котел
 Key,Ключ
-Keziz,Кезиз
+Keziz,Кециц
 Kid,Козленок
 Kine,Коровы
 Kingdom of God,Царство Божье
@@ -3042,7 +3042,7 @@ Kingly office of Christ,Царское служение Христа
 King’s dale,Царская долина
 "Kings, The Books of",Книги Царей
 Kinsman,Родственник
-Kir-haraseth,Кир-харесеф
+Kir-haraseth,Кир-харесет
 Kirjath,Кириаф
 Kirjathaim,Кириафаим
 Kirjath-arba,Кириаф-арба
@@ -3058,22 +3058,22 @@ Knead,Месить
 Kneading-trough,Квашня
 Knife,Нож
 Knock,Стучать
-Knop,Почка украшения
-Kohathites,Кохафиты
-Korahites,Корахиты
+Knop,Бутон и шишка
+Kohathites,Когафиты
+Korahites,Корхиты
 Korhites,Корхиты
 Ladder,Лестница
 Lama,Лама
 Lamentation,Плач
-"Lamentations, Book of",Книга Плач Иеремии
+"Lamentations, Book of",Плач Иеремии
 Lamp,Светильник
-Landmark,Межевая граница
+Landmark,Межевой знак
 "Laodicea, Epistle from",Послание из Лаодикии
 Lapping,Лакание
 Lapwing,Чибис
 Lasaea,Ласея
 Latchet,Ремень обуви
-Latin,Латынь
+Latin,Латинский язык
 Lattice,Решетка
 Laver,Умывальник
 Law,Закон
@@ -3081,39 +3081,39 @@ Law of Moses,Закон Моисея
 Lawyer,Законник
 Leaf,Лист
 League,Союз
-Leannoth,Леанноф
+Leannoth,Леаноф
 Leasing,Ложь
 Leather,Кожа
 Leaven,Закваска
 Leek,Лук-порей
-Lees,Осадок
+Lees,Отстой
 Left hand,Левая рука
 Left-handed,Левша
 Legion,Легион
 Lentiles,Чечевица
 Leopard,Леопард
 Leprosy,Проказа
-Letter,Письмо
+Letter,Буква
 Leviathan,Левиафан
 Levirate Law,Закон о браке с вдовой брата
 Levite,Левит
-Leviticus,Левит
-Levy,Дань
+Leviticus,Книга Левит
+Levy,Дань и набор
 Lewdness,Распутство
-Libertine,Вольноотпущенник
+Libertine,Либертинец
 Lice,Вши
 Lie,Ложь
-Lieutenant,Наместник
+Lieutenant,Сатрап
 Life,Жизнь
 Lightning,Молния
-Lign-aloes,Алоевое дерево
+Lign-aloes,Древесное алое
 Ligure,Лигур
 Lily,Лилия
 Lime,Известь
 Linen,Лен
 Linen-yarn,Льняная пряжа
-Lines,Мерные веревки
-Lintel,Притолока
+Lines,Межи
+Lintel,Перемычка
 Lions,Львы
 Lip,Губа
 Litter,Носилки
