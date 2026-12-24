@@ -1,4 +1,5 @@
-"""Сверка JSON и CSV. Необязательный аргумент — путь к исходной базе БКИ 2025."""
+"""Сверка JSON и CSV: по умолчанию публичный экспорт без текста; --private для закрытой рабочей копии."""
+import argparse
 import csv
 import json
 import re
@@ -84,6 +85,101 @@ def check_verses(db_path):
         print("Слов", total)
 
 
+def check_public():
+    """Проверить структуру и полное отсутствие текста в публичном экспорте."""
+    verses = records("verses")
+    assert len(verses) == 31102
+    assert len({r["fields"]["osisRef"] for r in verses}) == 31102
+    assert len({r["fields"]["verseID"] for r in verses}) == 31102
+    lookup = {name: {r["id"]: r["fields"]["slug"] for r in records(name)}
+              for name in ("people", "places")}
+    numeric_ids = {
+        "PersonID": {int(r["fields"]["personID"]) for r in records("people")},
+        "PlaceID": {int(r["fields"]["placeID"]) for r in records("places")},
+    }
+    text_keys = ("verseText", "richText", "mdText", "bkiMarkup")
+    with (ROOT / "CSV/Verses.csv").open(encoding="utf-8-sig", newline="") as stream:
+        for i, (row, item) in enumerate(zip(csv.DictReader(stream), verses, strict=True), 1):
+            f = item["fields"]
+            ref = f["osisRef"]
+            assert row["osisRef"] == ref and row["verseID"] == f["verseID"]
+            assert all(f.get(k, "") == row[k] == "" for k in text_keys), (ref, "текст в публичном экспорте")
+            for kind in ("people", "places"):
+                ids = f.get(kind, [])
+                slugs = [lookup[kind][id_] for id_ in ids]
+                assert slugs == (row[kind].split(",") if row[kind] else []), (ref, kind)
+                assert len(ids) == len(set(ids)) == f[kind+"Count"] == int(row[kind+"Count"]), (ref, kind)
+    total = 0
+    prev_id = 0
+    prev_pos = -1
+    with (ROOT / "CSV/WordIndex.csv").open(encoding="utf-8-sig", newline="") as stream:
+        for row in csv.DictReader(stream):
+            total += 1
+            id_, pos = int(row["VerseID"]), int(row["VersePos"])
+            assert 1 <= id_ <= len(verses), id_
+            assert not row["Word"] and not row["Punc"], (id_, pos, "текст или пунктуация в публичном индексе")
+            assert int(row["WordID"]) == total
+            assert ((id_ == prev_id and pos == prev_pos + 1) or
+                    (id_ == prev_id + 1 and pos == 0)), (id_, pos)
+            ref = verses[id_ - 1]["fields"]["osisRef"]
+            assert int(row["VerseNum"]) == int(ref.split(".")[-1]), (ref, id_, pos)
+            assert int(row["Chapter"]) == int(ref.split(".")[-2]), (ref, id_, pos)
+            for column, valid in numeric_ids.items():
+                target = int(row[column])
+                assert target == 0 or target in valid, (ref, column, target)
+            prev_id, prev_pos = id_, pos
+    assert prev_id == 31102 and total == 610947, (prev_id, total)
+    print("Публичный экспорт: 31 102 стиха и 610 947 строк индекса; текстовые поля пусты.")
+
+
+def check_overrides():
+    """Проверить редакторский слой на реальных CSV/JSON и обоих направлениях связей."""
+    from bki_link_overrides import apply, apply_json, read_rules, split
+    def load_csv(name):
+        with (ROOT / "CSV" / (name + ".csv")).open(encoding="utf-8-sig", newline="") as stream:
+            return list(csv.DictReader(stream))
+    rows, people, places = (load_csv(n) for n in ("Verses", "People", "Places"))
+    verses_json, people_json, places_json = (records(n) for n in ("verses", "people", "places"))
+    rules = read_rules()
+    apply(rows, people, places, rules)
+    apply_json(verses_json, people_json, places_json, rules)
+    reverse = {"people": {r["slug"]: r for r in people},
+               "places": {r["slug"]: r for r in places}}
+    lookup = {name: {r["id"]: r["fields"]["slug"] for r in data}
+              for name, data in (("people", people_json), ("places", places_json))}
+    vmap = {v["osisRef"]: v for v in rows}
+    for r, obj in zip(rows, verses_json, strict=True):
+        f = obj["fields"]
+        for kind in reverse:
+            assert split(r[kind]) == [lookup[kind][id_] for id_ in f.get(kind, [])], (r["osisRef"], kind)
+            assert int(r[kind + "Count"]) == f[kind + "Count"] == len(split(r[kind]))
+    for rule in rules:
+        ref, old_kind, old = (rule[k] for k in ("osisRef", "sourceType", "sourceSlug"))
+        dst_kind, dst = rule["targetType"], rule["targetSlug"]
+        assert old not in split(vmap[ref][old_kind])
+        assert ref not in split(reverse[old_kind][old]["verses"])
+        if dst:
+            assert dst in split(vmap[ref][dst_kind])
+            assert ref in split(reverse[dst_kind][dst]["verses"])
+    assert "joshua_1727" in split(vmap["Heb.4.8"]["people"])
+    assert "jesus_905" not in split(vmap["Heb.4.8"]["people"])
+    assert "joshua_1727" in split(vmap["Acts.7.45"]["people"])
+    assert "joseph_1715" in split(vmap["Luke.4.22"]["people"])
+    print("Подтвержденных исправлений ссылок", len(rules))
+
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--public", action="store_true", help="публичный экспорт без текста (по умолчанию)")
+    mode.add_argument("--private", action="store_true", help="закрытая рабочая копия с текстом")
+    parser.add_argument("database", nargs="?", help="необязательная исходная SQLite для закрытой копии")
+    args = parser.parse_args()
+    if args.public and args.database:
+        parser.error("SQLite допустима только для закрытой рабочей копии")
     check_tables()
-    check_verses(sys.argv[1] if len(sys.argv) > 1 else None)
+    if args.private or args.database:
+        check_verses(args.database)
+    else:
+        check_public()
+        check_overrides()
