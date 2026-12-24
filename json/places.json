@@ -759,8 +759,7 @@
         "Город в Долине, или равнинная страна Иуды ([Иош. 15:44](/josh#Josh.15.44)); вероятно, то же, что и Чезив [Ген. 38:5](/gen#Gen.38.5) = Аин Кезбе."
       ],
       "otherNames": [
-        "recU8xLJc1yFmRk7p",
-        "recm8RzMhm7XDgVE1"
+        "recU8xLJc1yFmRk7p"
       ],
       "partOf": [
         "recuzNJh7jSpK2w8w"
@@ -3146,7 +3145,6 @@
         "Город племени Иссахара, недалеко от Изрееля ([1 Сам. 4:1](/1sam#1Sam.4.1); [29:1](/1sam#1Sam.29.1)); ср. 28:4)."
       ],
       "otherNames": [
-        "rectQkLOmxxcMv1kQ",
         "recHrXj4CZl6AH9TQ"
       ],
       "partOf": [
@@ -3210,8 +3208,6 @@
     "fields": {
       "placeLookup": "aphekah_74",
       "displayTitle": "Афека",
-      "latitude": "32.105237",
-      "longitude": "34.930974",
       "verseCount": 1,
       "placeID": 74,
       "verses": [
@@ -3226,9 +3222,6 @@
       "openBibleLong": "34.93197921",
       "alphaGroup": "А",
       "slug": "aphekah_74",
-      "canonicalPlace": [
-        "recUGTpxTrOA7MPkd"
-      ],
       "definitions": [
         "rec51wKaF8DaSCKOF"
       ],
@@ -3240,7 +3233,8 @@
       "sourceLon": "34.930974",
       "canonicalLat": "32.105237",
       "canonicalLon": "34.930974",
-      "featureType": "Город"
+      "featureType": "Город",
+      "precision": "Не установлено"
     }
   },
   {
@@ -4413,9 +4407,6 @@
       "openBibleLong": "35.318192",
       "alphaGroup": "А",
       "slug": "arumah_98",
-      "otherNames": [
-        "recgR56C1unVPKivr"
-      ],
       "definitions": [
         "recQPYMBCEA0aH4B5"
       ],
@@ -5254,8 +5245,7 @@
         "recmnGiHVM3Hylr7r"
       ],
       "otherNames": [
-        "recAiXXgqL914wNA9",
-        "recepqQCxjioAao15"
+        "recAiXXgqL914wNA9"
       ],
       "definitions": [
         "recNqGPpCnG40rYXQ"
@@ -8475,10 +8465,6 @@
       "openBibleLong": "36.152049",
       "alphaGroup": "Б",
       "slug": "berothah_179",
-      "otherNames": [
-        "recp4c7XfzOnOlOHT",
-        "rec871Urh3FpMXS3G"
-      ],
       "definitions": [
         "reclanfUgmQJNUMxs"
       ],
@@ -8495,8 +8481,8 @@
     "fields": {
       "placeLookup": "berothai_180",
       "displayTitle": "Берофай",
-      "latitude": "33.93148",
-      "longitude": "36.152049",
+      "latitude": "33.935278",
+      "longitude": "36.150833",
       "verseCount": 1,
       "placeID": 180,
       "verses": [
@@ -8516,9 +8502,6 @@
       "recogitoLon": "36.153207",
       "alphaGroup": "Б",
       "slug": "berothai_180",
-      "canonicalPlace": [
-        "recPhJtPyCKl7di9Y"
-      ],
       "definitions": [
         "recRoHPNhxE0wt1qB"
       ],
@@ -8528,7 +8511,11 @@
       "sourceLon": "36.150833",
       "canonicalLat": "33.93148",
       "canonicalLon": "36.152049",
-      "featureType": "Город"
+      "featureType": "Город",
+      "precision": "Приблизительно",
+      "otherNames": [
+        "rec871Urh3FpMXS3G"
+      ]
     }
   },
   {
@@ -9379,8 +9366,6 @@
     "fields": {
       "placeLookup": "beth-gilgal_208",
       "displayTitle": "Дом Гилгала",
-      "latitude": "31.881883",
-      "longitude": "35.459969",
       "comment": "по Тиндейлу",
       "verseCount": 1,
       "placeID": 208,
@@ -9402,9 +9387,6 @@
       "dictText": [
         "Дом Гилгала, место, откуда жители собрались, чтобы отпраздновать восстановление стен на обратном изгнании [Неем. 12:29](/neh#Neh.12.29)."
       ],
-      "canonicalPlace": [
-        "recdm9AlLF01lFAfP"
-      ],
       "definitions": [
         "recDg3oYp8CDQb8ue"
       ],
@@ -9413,7 +9395,8 @@
       "sourceLon": "35.459969",
       "canonicalLat": "31.881883",
       "canonicalLon": "35.459969",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "precision": "Не установлено"
     }
   },
   {
@@ -12335,9 +12318,6 @@
       "eventsHere": [
         "recmnGiHVM3Hylr7r"
       ],
-      "otherNames": [
-        "rec59YRMb8c7bTak3"
-      ],
       "definitions": [
         "recIiBSzjc3cpgxqO"
       ],
@@ -12352,8 +12332,6 @@
     "fields": {
       "placeLookup": "calno_270",
       "displayTitle": "Кално",
-      "latitude": "32.127213",
-      "longitude": "45.229995",
       "verseCount": 1,
       "placeID": 270,
       "verses": [
@@ -12368,9 +12346,6 @@
       "openBibleLong": "45.229995",
       "alphaGroup": "К",
       "slug": "calno_270",
-      "canonicalPlace": [
-        "recTCLydxA9SiyYUl"
-      ],
       "definitions": [
         "recy9hJBL3TvZbZsu"
       ],
@@ -12379,7 +12354,8 @@
       "sourceLon": "45.229995",
       "canonicalLat": "32.127213",
       "canonicalLon": "45.229995",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "precision": "Не установлено"
     }
   },
   {
@@ -14139,8 +14115,6 @@
     "fields": {
       "placeLookup": "cozeba_309",
       "displayTitle": "Хозева",
-      "latitude": "31.642074",
-      "longitude": "34.953019",
       "verseCount": 1,
       "placeID": 309,
       "verses": [
@@ -14161,9 +14135,6 @@
       "dictText": [
         "([1 Хр. 4:22](/1chr#1Chr.4.22)), то же, что и Чезив и Ахзив, место в низинах Иуды ([Ген. 38:5](/gen#Gen.38.5); [Иош. 15:44](/josh#Josh.15.44))."
       ],
-      "canonicalPlace": [
-        "recrmEKu11xT3oWQd"
-      ],
       "definitions": [
         "receG4AuiGxJShyro"
       ],
@@ -14172,7 +14143,8 @@
       "sourceLon": "34.953019",
       "canonicalLat": "31.642074",
       "canonicalLon": "34.953019",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "precision": "Не установлено"
     }
   },
   {
@@ -14237,8 +14209,8 @@
       "placeLookup": "cun_311",
       "displayTitle": "Чун",
       "featureType": "Город",
-      "latitude": "33.93148",
-      "longitude": "36.152049",
+      "latitude": "33.935278",
+      "longitude": "36.150833",
       "verseCount": 1,
       "placeID": 311,
       "verses": [
@@ -14259,7 +14231,7 @@
         "Один из городов Хададезера, царь Сирии. Давид закупал из него латунь (т.е. бронзу или медь) для храма ([1 Хр. 18:8](/1chr#1Chr.18.8)). В [2 Сам. 8:8](/2sam#2Sam.8.8) он называется Берофай, вероятно, так же, как и Берота в [Иез. 47:16](/ezek#Ezek.47.16)."
       ],
       "canonicalPlace": [
-        "recPhJtPyCKl7di9Y"
+        "recp4c7XfzOnOlOHT"
       ],
       "definitions": [
         "recDrnSA8rXY7uy4w"
@@ -14269,7 +14241,8 @@
       "sourceLat": "34.259722",
       "sourceLon": "36.423611",
       "canonicalLat": "33.93148",
-      "canonicalLon": "36.152049"
+      "canonicalLon": "36.152049",
+      "precision": "Приблизительно"
     }
   },
   {
@@ -16118,9 +16091,6 @@
       "slug": "east_gate_349",
       "ambiguous": true,
       "featureSubType": "Ворота",
-      "otherNames": [
-        "recqMLCLLurbShHne"
-      ],
       "partOf": [
         "recL1WV82pXaRBQ59"
       ],
@@ -16139,9 +16109,7 @@
       "placeLookup": "east_gate_958",
       "displayTitle": "Восточные ворота",
       "featureType": "Ориентир",
-      "precision": "В пределах связанного места",
-      "latitude": "31.777444",
-      "longitude": "35.234935",
+      "precision": "Не установлено",
       "verseCount": 1,
       "placeID": 958,
       "verses": [
@@ -16163,9 +16131,6 @@
         "[Иер. 19:2](/jer#Jer.19.2)), как следует ворота Поттера, ворота, которые вели к полю гончара, в долине Хинном."
       ],
       "featureSubType": "Ворота",
-      "canonicalPlace": [
-        "recZwsy0mEhiftoDs"
-      ],
       "definitions": [
         "recXuKLypsUSsYgfS"
       ],
@@ -21314,9 +21279,6 @@
       "dictText": [
         "Винный ват, один из пяти царских городов филистимлян ([Иош. 13:3](/josh#Josh.13.3)), на который ковчег принес бедствие ([1 Сам. 5:8](/1sam#1Sam.5.8), [9](/1sam#1Sam.5.9); 6:17). Он также был известен как место рождения или резиденция Голиафа ([1 Сам. 17:4](/1sam#1Sam.17.4)). Давид бежал из Саула в Ахиш, царь Гаф ([1 Сам. 21:10](/1sam#1Sam.21.10); [27:2-4](/1sam#1Sam.27.2); [Пс. 56](/ps#Ps.56)), и его связь с ним будет объяснять слова в [2 Сам. 1:20](/2sam#2Sam.1.20). После этого он был завоеван Давидом ([2 Сам. 8:1](/2sam#2Sam.8.1)). Он занимал прочные позиции на границах Иуды и Филистии ([1 Сам. 21:10](/1sam#1Sam.21.10); [1 Хр. 18:1](/1chr#1Chr.18.1)). Его место было идентифицировано с холмом под названием Телль-эс-Сафие, Альба-Спекула Средневековья, который поднимается на 695 футов над равниной на ее восточном краю. Это замечено на памятниках о B.C. 1500."
       ],
-      "otherNames": [
-        "reczaDpSZSElt6Xxm"
-      ],
       "definitions": [
         "recdkl5NPcCmRfoLy"
       ],
@@ -21889,9 +21851,6 @@
       "dictText": [
         "Город, видимо, в Вениамине ([1 Хр. 12:7](/1chr#1Chr.12.7)), такой же, вероятно, как и Гедер ([Иош. 12:13](/josh#Josh.12.13))."
       ],
-      "otherNames": [
-        "recHcMmB2WjEh1MXi"
-      ],
       "partOf": [
         "recuzNJh7jSpK2w8w"
       ],
@@ -21909,9 +21868,7 @@
     "fields": {
       "placeLookup": "gedor_456",
       "displayTitle": "Гедора",
-      "precision": "Приблизительно",
-      "latitude": "31.63333",
-      "longitude": "35.083333",
+      "precision": "Не установлено",
       "verseCount": 1,
       "placeID": 456,
       "verses": [
@@ -21932,9 +21889,6 @@
       "ambiguous": true,
       "dictText": [
         "[1 Хр. 4:39](/1chr#1Chr.4.39), Гедеру [Иош. 15:36](/josh#Josh.15.36), или хорошо известного Герара, как LXX. читать, где патриархи древности жили и кормили свои стада ([Ген. 20:1](/gen#Gen.20.1), [14](/gen#Gen.20.14), [15](/gen#Gen.20.15); 26:1, 6, 14)."
-      ],
-      "canonicalPlace": [
-        "reclg1YBA0tsZbZ6Y"
       ],
       "definitions": [
         "recfu7XlahFDfmUh6"
@@ -22271,9 +22225,6 @@
       "slug": "gezer_463",
       "dictText": [
         "Обрыв, древний королевский ханаанский город ([Иош. 10:33](/josh#Josh.10.33); [12:12](/josh#Josh.12.12)). Он был отдан с пригородами кохатским левитам (21:21; [1 Хр. 6:67](/1chr#1Chr.6.67)). Он стоял между низшим Веф-хорон и морем ([Иош. 16:3](/josh#Josh.16.3); [1 Цар. 9:17](/1kgs#1Kgs.9.17)). Это был последний пункт, к которому Давид преследовал филистимлян ([2 Сам. 5:25](/2sam#2Sam.5.25); [1 Хр. 14:16](/1chr#1Chr.14.16)) после битвы при Ваал-перациме. Хананеевцы сохранили его до времени Соломона, когда царь Египта взял его и отдал Соломону как часть приданого египетской принцессы, на которой он женился [1 Цар. 9:15-17](/1kgs#1Kgs.9.15). Он отождествляется с Телль-эль-Джезер, примерно в 10 милях к юго-западу от Веф-хорон. Упоминается в таблетках Амарны."
-      ],
-      "otherNames": [
-        "recnBkiFnanbkDZxe"
       ],
       "partOf": [
         "rect3olmTnwW17ieJ"
@@ -22989,8 +22940,7 @@
         "Из торжественного чтения закона в долине Шехем между Эвалом и Геризимом израильтяне двинулись вперед в Гилгал, и там сделали постоянный лагерь ([Иош. 9:6](/josh#Josh.9.6); [10:6](/josh#Josh.10.6)). Он был «по ту сторону дубов Море», возле которых Авраам воздвиг свой первый алтарь ([Ген. 12:6](/gen#Gen.12.6), [7](/gen#Gen.12.7)). Это был один из трех городов, к которым Самуил прибегал для отправления правосудия ([1 Сам. 7:16](/1sam#1Sam.7.16)), и здесь он также приносил жертвы, когда ковчега больше не было в скинии в Шило ([1 Сам. 10:8](/1sam#1Sam.10.8); [13:7-9](/1sam#1Sam.13.7)). В этом месте, как в центральном святилище, весь Израиль собрался, чтобы возобновить свою верность Саулу (11:14). В более поздний период это стало местом поклонения идолопоклонникам ([Ос. 4:15](/hos#Hos.4.15); [9:15](/hos#Hos.9.15)). Он был идентифицирован с руинами Джильджили, примерно в 5 милях к юго-западу от Шило и примерно на том же расстоянии от Виф-еля."
       ],
       "otherNames": [
-        "recmXnEHeGtX63jTW",
-        "recw9Zm1HwiKM6qTn"
+        "recmXnEHeGtX63jTW"
       ],
       "definitions": [
         "recLQ7Lvs3HeEZEHe"
@@ -23246,8 +23196,6 @@
     "fields": {
       "placeLookup": "gob_483",
       "displayTitle": "Гоб",
-      "latitude": "31.859791",
-      "longitude": "34.920993",
       "verseCount": 2,
       "placeID": 483,
       "verses": [
@@ -23268,9 +23216,6 @@
       "dictText": [
         "Яма, место, упомянутое в [2 Сам. 21:18](/2sam#2Sam.21.18), [19](/2sam#2Sam.21.19); также называемое Гезером, в [1 Хр. 20:4](/1chr#1Chr.20.4)."
       ],
-      "canonicalPlace": [
-        "recqxkLUTRbyks2qF"
-      ],
       "definitions": [
         "rec1NeTq6tn2gwwmM"
       ],
@@ -23282,7 +23227,8 @@
       "sourceLon": "34.920993",
       "canonicalLat": "31.859791",
       "canonicalLon": "34.920993",
-      "featureType": "Не установлен"
+      "featureType": "Не установлен",
+      "precision": "Не установлено"
     }
   },
   {
@@ -23725,9 +23671,9 @@
       "placeLookup": "greece_495",
       "displayTitle": "Греция",
       "featureType": "Регион",
-      "precision": "В окрестностях связанного места",
-      "latitude": "37.95331433666365",
-      "longitude": "27.36782511573013",
+      "precision": "Приблизительно",
+      "latitude": "37.971851",
+      "longitude": "23.726738",
       "comment": "регион",
       "dictionaryLink": "https://www.biblestudytools.com/dictionaries/eastons-bible-dictionary/greece.html",
       "dictionaryText": "Оргинально состоял из четырех провинций Македонии, Эпира, Ахаия и Пелепоннеса. В Деян. 20:2 она обозначает только римскую провинцию Македонию. Греция была завоевана римлянами B.C. 146. После различных изменений он был возведен в независимую монархию в 1831 году. Моисей упоминает Грецию под именем Иавана (Ген. 10:2-5), и это имя не встречается в Старом Завете до времени (Иоил. 3:6). Затем греки и евреи впервые вступили в контакт на тирийском рабовладельческом рынке. Пророческое извещение о Греции содержится в Дан. 8:21. Города Греции были особыми сценами трудов апостола Павла.",
@@ -23768,9 +23714,6 @@
         "recGXoNtdiKu28Wff"
       ],
       "featureSubType": "Страна",
-      "canonicalPlace": [
-        "recwvS6ztRKFrA9rK"
-      ],
       "definitions": [
         "recDlE2RdJWVEpGjg"
       ],
@@ -29253,9 +29196,6 @@
       "openBibleLong": "27.36782511573013",
       "alphaGroup": "И",
       "slug": "javan_627",
-      "otherNames": [
-        "recpmPd6JhbqhqA0Q"
-      ],
       "definitions": [
         "rec5Q4LWCpvHiI2F5"
       ],
@@ -37797,8 +37737,6 @@
     "fields": {
       "placeLookup": "metheg-ammah_791",
       "displayTitle": "Мефег-аммах",
-      "latitude": "31.701981",
-      "longitude": "34.8474",
       "verseCount": 1,
       "placeID": 791,
       "verses": [
@@ -37819,9 +37757,6 @@
       "dictText": [
         "Бридл матери, образное название главного города, как в [2 Сам. 8:1](/2sam#2Sam.8.1), «Давид взял Мефег-аммаху из руки филистимлян» (Р.В., «взял уздечку города-матери»); т.е. покорил их столицу или самый сильный город, а именно, Гаф ([1 Хр. 18:1](/1chr#1Chr.18.1))."
       ],
-      "canonicalPlace": [
-        "recDWNfN3f6E04V4m"
-      ],
       "definitions": [
         "rec1oAbMOJfmVhwTN"
       ],
@@ -37833,7 +37768,8 @@
       "sourceLon": "34.8474",
       "canonicalLat": "31.701981",
       "canonicalLon": "34.8474",
-      "featureType": "Не установлен"
+      "featureType": "Не установлен",
+      "precision": "Не установлено"
     }
   },
   {
@@ -38704,8 +38640,7 @@
       ],
       "otherNames": [
         "rectJiRBVhcSh0AbX",
-        "reczvqcmwwjTk90i3",
-        "recQ31KLebB8uVNzM"
+        "reczvqcmwwjTk90i3"
       ],
       "partOf": [
         "recAOk9B1CLPKV2iD"
@@ -42111,9 +42046,6 @@
       "eventsHere": [
         "rechJv1ksZ00ye38i"
       ],
-      "otherNames": [
-        "recItoooL8TKSOT5p"
-      ],
       "definitions": [
         "recL2J4Rp3OIPfc3o"
       ],
@@ -42634,9 +42566,7 @@
     "fields": {
       "placeLookup": "nimrod_898",
       "displayTitle": "Нимрод",
-      "precision": "В окрестностях связанного места",
-      "latitude": "36.359410",
-      "longitude": "43.152887",
+      "precision": "Не установлено",
       "comment": "образное название",
       "verseCount": 1,
       "placeID": 898,
@@ -42657,9 +42587,6 @@
       "slug": "nimrod_898",
       "dictText": [
         "Фирма, потомок Куша, сына Хама. Он был первым, кто утверждал, что он «могущ на земле».Вавель был началом его царства, которое он постепенно расширял [Ген. 10:8-10](/gen#Gen.10.8). «Нимрод земля» ([Мих. 5:6](/mic#Mic.5.6)) — обозначение Ассирии или Шинар, являющееся ее частью."
-      ],
-      "canonicalPlace": [
-        "recIJFRcqI6KbKgXb"
       ],
       "definitions": [
         "recld45ozSoTLCqkM"
@@ -45530,7 +45457,7 @@
       "placeLookup": "pool_691",
       "displayTitle": "Царский водоем",
       "featureType": "Ориентир",
-      "precision": "В пределах связанного места",
+      "precision": "В окрестностях связанного места",
       "latitude": "31.770556",
       "longitude": "35.235000",
       "verseCount": 1,
@@ -45547,9 +45474,6 @@
       "alphaGroup": "Ц",
       "slug": "pool_691",
       "ambiguous": true,
-      "canonicalPlace": [
-        "recsSXHp8TaXQVDGH"
-      ],
       "definitions": [
         "recCgPukrGvUNIjs6"
       ],
@@ -45557,7 +45481,10 @@
       "sourceLat": "31.770556",
       "sourceLon": "35.235000",
       "canonicalLat": "31.770556",
-      "canonicalLon": "35.235000"
+      "canonicalLon": "35.235000",
+      "near": [
+        "recsSXHp8TaXQVDGH"
+      ]
     }
   },
   {
@@ -46129,8 +46056,8 @@
       "placeLookup": "rakkath_970",
       "displayTitle": "Раккаф",
       "featureType": "Город",
-      "latitude": "32.773611",
-      "longitude": "35.544167",
+      "latitude": "32.806389",
+      "longitude": "35.525833",
       "verseCount": 1,
       "placeID": 970,
       "verses": [
@@ -46151,9 +46078,6 @@
       "dictText": [
         "Береговой город, «оградованный город» племени Нафтали [Иош. 19:35](/josh#Josh.19.35). Старое название Тивериада, по словам раввинов."
       ],
-      "canonicalPlace": [
-        "recJ5Vr9vsvg72UIz"
-      ],
       "definitions": [
         "recvFC3eBXJXlLaxg"
       ],
@@ -46162,7 +46086,8 @@
       "sourceLat": "32.806389",
       "sourceLon": "35.525833",
       "canonicalLat": "32.773611",
-      "canonicalLon": "35.544167"
+      "canonicalLon": "35.544167",
+      "precision": "Приблизительно"
     }
   },
   {
@@ -46500,8 +46425,6 @@
     "fields": {
       "placeLookup": "ramath-mizpeh_979",
       "displayTitle": "Рамаф-мицпе",
-      "latitude": "32.56526757",
-      "longitude": "36.00555931",
       "verseCount": 1,
       "placeID": 979,
       "verses": [
@@ -46522,9 +46445,6 @@
       "dictText": [
         "Высота Мицпе или сторожевой башни ([Иош. 13:26](/josh#Josh.13.26)), место, упомянутое как одна из границ Гада. На востоке Иордан было два Мизпеха. Это был Мицпе, где Иаков и Лаван заключили завет, «Мицпе Гилеад», называемый также Галеед и Иегар-сагадуфа. Он был отождествлен с современным Эс-Сальтом, где дороги из Иерихона и Шехема в Дамаск объединяются, примерно в 25 милях к востоку от Иордана и 13 к югу от Иаввока."
       ],
-      "canonicalPlace": [
-        "recOyMgubRhq1yatA"
-      ],
       "definitions": [
         "rec71rxzIJvsUFYwI"
       ],
@@ -46532,7 +46452,8 @@
       "sourceLon": "36.00555931",
       "canonicalLat": "32.56526757",
       "canonicalLon": "36.00555931",
-      "featureType": "Город"
+      "featureType": "Город",
+      "precision": "Не установлено"
     }
   },
   {
@@ -48337,8 +48258,6 @@
     "fields": {
       "placeLookup": "rumah_1014",
       "displayTitle": "Рума",
-      "latitude": "32.154887",
-      "longitude": "35.318192",
       "verseCount": 1,
       "placeID": 1014,
       "verses": [
@@ -48359,9 +48278,6 @@
       "dictText": [
         "Возвышение, вероятно, такое же, как Арума ([Суд. 9:41](/judg#Judg.9.41); [2 Цар. 23:36](/2kgs#2Kgs.23.36)), вблизи Шехема. Другие отождествляют его с Телль Руме, в Галилее, примерно в 6 милях к северу от Назарета."
       ],
-      "canonicalPlace": [
-        "recCJGVY9NNPvs1py"
-      ],
       "definitions": [
         "reccAOD24zsTIlFay"
       ],
@@ -48370,7 +48286,8 @@
       "sourceLon": "35.318192",
       "canonicalLat": "32.154887",
       "canonicalLon": "35.318192",
-      "featureType": "Поселение"
+      "featureType": "Поселение",
+      "precision": "Не установлено"
     }
   },
   {
@@ -52281,8 +52198,7 @@
       ],
       "otherNames": [
         "rec4D5Z8lcPHzichv",
-        "recbJJLMTzLRSP2PI",
-        "recxWtyi03VqD3AFx"
+        "recbJJLMTzLRSP2PI"
       ],
       "partOf": [
         "recL1WV82pXaRBQ59"
@@ -52292,7 +52208,10 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a294859",
       "sourceLat": "31.770556",
-      "sourceLon": "35.235000"
+      "sourceLon": "35.235000",
+      "nearby": [
+        "recxWtyi03VqD3AFx"
+      ]
     }
   },
   {
@@ -52929,8 +52848,6 @@
       "placeLookup": "south_1110",
       "displayTitle": "Юг",
       "precision": "Не установлено",
-      "latitude": "31.213287",
-      "longitude": "34.956029",
       "verseCount": 3,
       "placeID": 1110,
       "verses": [
@@ -52946,9 +52863,6 @@
       "openBibleLong": "34.956029",
       "alphaGroup": "Ю",
       "slug": "south_1110",
-      "canonicalPlace": [
-        "recsX4et9ux7g07Zg"
-      ],
       "definitions": [
         "recd76voCzlH4tyhS"
       ],
@@ -55179,9 +55093,6 @@
       "slug": "tiberias_1161",
       "dictText": [
         "Город, современный Тубарич, на западном берегу Тивериада моря. Считается, что он был основан Иродом Антипой (A.D.). 16), на месте руин более древнего города, называемого Раккаф, и названного им в честь императора Тиберия. Он упоминается только три раза в истории нашего Господа ([Ин. 6:1](/john#John.6.1), [23](/john#John.6.23); 21:1).\n\nВ 1837 году около половины жителей погибло от землетрясения. Население города составляет около шести тысяч человек, почти половина из которых евреи. Мы не читаем, что наш Господь когда-либо входил в этот город. Причина этого, вероятно, заключается в том, что это был практически языческий город, хотя и стоявший на еврейской земле. Ирод, его основатель, объединил искусство Греции, идолопоклонство Рима и грубую непристойность Азии. В нем были театр для исполнения комедий, форум, стадион, дворец, покрытый золотом в подражание тем, кто в Италии, статуи римских богов и бюсты обожествленных императоров. Тот, кто не был послан, но к потерянным овцам дома Израиля, вполне мог бы держаться в стороне от таких сцен, как эти.\n\nПосле падения Иерусалима (А.Д.). 70), Тивериада стала одной из главных резиденций евреев в Палестине. Это был более трехсот лет их мегаполис. Примерно в день рождения. 150 здесь поселился синедрион, и здесь были созданы раввинские школы, которые стали знаменитыми. Здесь был составлен Иерусалим (или палестинский) Талмуд примерно в начале V века. Этой же раввинской школе мы обязаны и Масору, «тело традиций, которое передавало чтения еврейского текста Старого Завета и сохраняло, посредством гласной системы, произношение еврейского языка».В своей первоначальной форме и во всех рукописях иврит написан без гласных; Поэтому, когда он перестал быть разговорным языком, важно знать, какие гласные вставить между согласными. Это обеспечивается Масорой, и поэтому эти гласные называются «масоретическими гласными точками»."
-      ],
-      "otherNames": [
-        "reczghi5uPnwl4Wej"
       ],
       "partOf": [
         "reckELyVYi4Wnms4H"
@@ -58440,9 +58351,6 @@
       "dictText": [
         "Когда евреи пересекли Иордан, как только ноги священников были опущены в воду, поток ручья был арестован. Местом ареста был «город Адама рядом с Заретаном», вероятно, недалеко от Суккофа, в устье Иаввока, примерно в 30 милях от реки, откуда люди были разбиты лагеря. Там вода «стояла и поднималась на кучу». Таким образом, все пространство в 30 милях от ручья реки было сухим, чтобы племена могли пройти над [Иош. 3:16](/josh#Josh.3.16), [17](/josh#Josh.3.17); с. [Пс. 104:3](/ps#Ps.104.3)."
       ],
-      "otherNames": [
-        "recBysc3TP9gezHu2"
-      ],
       "definitions": [
         "rec5AFfiDFPUHSdlt"
       ],
@@ -59006,8 +58914,6 @@
     "fields": {
       "placeLookup": "zererah_1256",
       "displayTitle": "Церерафа",
-      "latitude": "32.267821",
-      "longitude": "35.576613",
       "comment": "по Тиндейлу",
       "verseCount": 1,
       "placeID": 1256,
@@ -59029,9 +58935,6 @@
       "dictText": [
         "([Суд. 7:22](/judg#Judg.7.22)), возможно, идентичные с Зереда или Зередата. Некоторые отождествляют его с Захрой, местом примерно в 3 милях к западу от Веф-шеана."
       ],
-      "canonicalPlace": [
-        "recUlW6Qk0RBmMe07"
-      ],
       "definitions": [
         "recTxcvUfYxk0WlWA"
       ],
@@ -59040,7 +58943,8 @@
       "sourceLon": "35.577241",
       "canonicalLat": "32.267821",
       "canonicalLon": "35.576613",
-      "featureType": "Не установлен"
+      "featureType": "Не установлен",
+      "precision": "Не установлено"
     }
   },
   {
