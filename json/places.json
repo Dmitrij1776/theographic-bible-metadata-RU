@@ -19331,11 +19331,8 @@
             "precision": "Приблизительно",
             "latitude": "31.796944",
             "longitude": "35.144167",
-            "verseCount": 1,
+            "verseCount": 0,
             "placeID": 405,
-            "verses": [
-                "reclVscYUzsBEIxHk"
-            ],
             "recogitoUri": "http://pleiades.stoa.org/places/678157",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
@@ -26067,11 +26064,8 @@
             "precision": "Приблизительно",
             "latitude": "36.913028",
             "longitude": "34.892056",
-            "verseCount": 1,
+            "verseCount": 0,
             "placeID": 555,
-            "verses": [
-                "recUablr2JjCuAbFc"
-            ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "8a229c4c-b33e-4c93-97bc-4414183244ec",
             "modified": "2026-11-24T20:53:57.000Z",
@@ -26326,11 +26320,8 @@
             "placeLookup": "heres_562",
             "displayTitle": "Херес",
             "precision": "Приблизительно",
-            "verseCount": 1,
+            "verseCount": 0,
             "placeID": 562,
-            "verses": [
-                "rec3K77YOAOeijfR1"
-            ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "7161413a-3c64-4937-bb8e-7581f2cb06d4",
             "modified": "2026-11-24T21:21:26.000Z",
@@ -34013,12 +34004,8 @@
             "latitude": "36.930312",
             "longitude": "35.411135",
             "comment": "по Тиндейлу",
-            "verseCount": 2,
+            "verseCount": 0,
             "placeID": 709,
-            "verses": [
-                "recbeoOxNydjwIGZk",
-                "recl5tDB57hUhcxDo"
-            ],
             "recogitoUri": "http://sws.geonames.org/1529355",
             "recogitoStatus": "UNVERIFIED",
             "recogitoLabel": "Куйтун",
@@ -34479,11 +34466,8 @@
             "precision": "В окрестностях связанного места",
             "latitude": "30.9620520474569",
             "longitude": "46.10374195774169",
-            "verseCount": 1,
+            "verseCount": 0,
             "placeID": 722,
-            "verses": [
-                "recxewQC5PbS1EZa0"
-            ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "6c7ffb84-de11-4fea-b9a7-031b5f5547ec",
             "modified": "2026-11-14T17:49:31.000Z",
@@ -36120,11 +36104,8 @@
             "displayTitle": "Махалав",
             "latitude": "33.317803",
             "longitude": "35.243368",
-            "verseCount": 1,
+            "verseCount": 0,
             "placeID": 755,
-            "verses": [
-                "recXMErzLKUOjCd5m"
-            ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "aa638eaa-9778-40e5-b583-16292281295a",
             "modified": "2026-11-24T21:26:44.000Z",
@@ -42826,11 +42807,8 @@
             "displayTitle": "Ноха",
             "latitude": "31.752603",
             "longitude": "35.181972",
-            "verseCount": 1,
+            "verseCount": 0,
             "placeID": 904,
-            "verses": [
-                "recaibBbjPgoq8OZj"
-            ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "3788f5bb-2e51-4d21-9e7a-b4c423040bbf",
             "modified": "2026-10-23T04:48:20.000Z",
@@ -47767,11 +47745,8 @@
             "displayTitle": "Риммон",
             "latitude": "32.788056",
             "longitude": "35.310556",
-            "verseCount": 1,
+            "verseCount": 0,
             "placeID": 1005,
-            "verses": [
-                "recWwqpXFgbiuj0ph"
-            ],
             "recogitoUri": "http://sws.geonames.org/282234",
             "recogitoStatus": "UNVERIFIED",
             "recogitoLabel": "Раммун",
@@ -48350,11 +48325,8 @@
             "precision": "Приблизительно",
             "latitude": "33.550833",
             "longitude": "36.139722",
-            "verseCount": 1,
+            "verseCount": 0,
             "placeID": 1015,
-            "verses": [
-                "recDiduvio4YN7zVM"
-            ],
             "recogitoUri": "http://sws.geonames.org/71273",
             "recogitoStatus": "UNVERIFIED",
             "recogitoLabel": "Сахар",
@@ -56504,11 +56476,8 @@
             "latitude": "15.354879",
             "longitude": "44.215092",
             "comment": "теперь Сана",
-            "verseCount": 1,
+            "verseCount": 0,
             "placeID": 1191,
-            "verses": [
-                "recgWEcIpMROO6IU1"
-            ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "02a92f85-429c-4e0a-a22f-25c6db2fd919",
             "eastons": [
@@ -57753,11 +57722,8 @@
             "placeLookup": "waheb_1228",
             "displayTitle": "Вахев",
             "precision": "Приблизительно",
-            "verseCount": 1,
+            "verseCount": 0,
             "placeID": 1228,
-            "verses": [
-                "recQy4Hs14kmTvkav"
-            ],
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "22631aeb-b360-4f9a-9ade-ef49926e01e0",
             "modified": "2026-11-24T21:07:56.000Z",

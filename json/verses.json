@@ -10122,10 +10122,9 @@
             "verseText": "",
             "mdText": "",
             "people": [
-                "recd1WK44ltaGtsK0",
-                "recOdl9oB4UWmbiqP"
+                "recd1WK44ltaGtsK0"
             ],
-            "peopleCount": 2,
+            "peopleCount": 1,
             "placesCount": 0,
             "yearNum": -1919,
             "richText": "",
@@ -33347,7 +33346,7 @@
             "mdText": "",
             "people": [
                 "reck73WZt0xpFw8yM",
-                "recOdl9oB4UWmbiqP"
+                "recT5VXFTSilSlzVX"
             ],
             "peopleCount": 2,
             "places": [
@@ -35028,9 +35027,6 @@
             "verseNum": "7",
             "verseText": "",
             "mdText": "",
-            "people": [
-                "recOdl9oB4UWmbiqP"
-            ],
             "peopleCount": 1,
             "placesCount": 0,
             "yearNum": -1716,
@@ -35040,7 +35036,10 @@
             "event": [
                 "recqKt1B6fiiSKrK6"
             ],
-            "bkiMarkup": ""
+            "bkiMarkup": "",
+            "people": [
+                "recT5VXFTSilSlzVX"
+            ]
         }
     },
     {
@@ -35142,9 +35141,6 @@
             "verseNum": "11",
             "verseText": "",
             "mdText": "",
-            "people": [
-                "recOdl9oB4UWmbiqP"
-            ],
             "peopleCount": 1,
             "placesCount": 0,
             "yearNum": -1716,
@@ -35154,7 +35150,10 @@
             "event": [
                 "recqKt1B6fiiSKrK6"
             ],
-            "bkiMarkup": ""
+            "bkiMarkup": "",
+            "people": [
+                "recT5VXFTSilSlzVX"
+            ]
         }
     },
     {
@@ -35201,10 +35200,9 @@
             "verseText": "",
             "mdText": "",
             "people": [
-                "recT5VXFTSilSlzVX",
-                "recOdl9oB4UWmbiqP"
+                "recT5VXFTSilSlzVX"
             ],
-            "peopleCount": 2,
+            "peopleCount": 1,
             "placesCount": 0,
             "yearNum": -1716,
             "richText": "",
@@ -35410,9 +35408,6 @@
             "verseNum": "20",
             "verseText": "",
             "mdText": "",
-            "people": [
-                "recOdl9oB4UWmbiqP"
-            ],
             "peopleCount": 1,
             "placesCount": 0,
             "yearNum": -1716,
@@ -35425,7 +35420,10 @@
             "definitions": [
                 "recnGs7Qfnitw1dQs"
             ],
-            "bkiMarkup": ""
+            "bkiMarkup": "",
+            "people": [
+                "recT5VXFTSilSlzVX"
+            ]
         }
     },
     {
@@ -35442,9 +35440,6 @@
             "verseNum": "21",
             "verseText": "",
             "mdText": "",
-            "people": [
-                "recOdl9oB4UWmbiqP"
-            ],
             "peopleCount": 1,
             "placesCount": 0,
             "yearNum": -1716,
@@ -35454,7 +35449,10 @@
             "event": [
                 "recqKt1B6fiiSKrK6"
             ],
-            "bkiMarkup": ""
+            "bkiMarkup": "",
+            "people": [
+                "recT5VXFTSilSlzVX"
+            ]
         }
     },
     {
@@ -42744,7 +42742,7 @@
             "people": [
                 "rechuDYJoK32gmrME",
                 "recGc4mBQC3rOkQ8m",
-                "recOdl9oB4UWmbiqP"
+                "recT5VXFTSilSlzVX"
             ],
             "peopleCount": 3,
             "places": [
@@ -42907,10 +42905,9 @@
             "mdText": "",
             "people": [
                 "rechuDYJoK32gmrME",
-                "recT5VXFTSilSlzVX",
-                "recOdl9oB4UWmbiqP"
+                "recT5VXFTSilSlzVX"
             ],
-            "peopleCount": 3,
+            "peopleCount": 2,
             "places": [
                 "recfrXyxhuYOczKTm"
             ],
@@ -43044,16 +43041,16 @@
             "verseNum": "25",
             "verseText": "",
             "mdText": "",
-            "people": [
-                "recOdl9oB4UWmbiqP"
-            ],
             "peopleCount": 1,
             "placesCount": 0,
             "yearNum": -1700,
             "richText": "",
             "verseID": "01047025",
             "modified": "2026-11-17T23:58:33.000Z",
-            "bkiMarkup": ""
+            "bkiMarkup": "",
+            "people": [
+                "recT5VXFTSilSlzVX"
+            ]
         }
     },
     {
@@ -43072,10 +43069,9 @@
             "mdText": "",
             "people": [
                 "rechuDYJoK32gmrME",
-                "recT5VXFTSilSlzVX",
-                "recOdl9oB4UWmbiqP"
+                "recT5VXFTSilSlzVX"
             ],
-            "peopleCount": 3,
+            "peopleCount": 2,
             "places": [
                 "recfrXyxhuYOczKTm"
             ],
@@ -46363,8 +46359,8 @@
             "verseText": "",
             "mdText": "",
             "people": [
-                "recOdl9oB4UWmbiqP",
-                "reczVnaIwayhs7vVk"
+                "reczVnaIwayhs7vVk",
+                "recH2SSVsfsrmUwOx"
             ],
             "peopleCount": 2,
             "placesCount": 0,
@@ -46397,8 +46393,8 @@
             "verseText": "",
             "mdText": "",
             "people": [
-                "recOdl9oB4UWmbiqP",
-                "reczVnaIwayhs7vVk"
+                "reczVnaIwayhs7vVk",
+                "recH2SSVsfsrmUwOx"
             ],
             "peopleCount": 2,
             "placesCount": 0,
@@ -46431,8 +46427,8 @@
             "verseText": "",
             "mdText": "",
             "people": [
-                "recOdl9oB4UWmbiqP",
-                "reczVnaIwayhs7vVk"
+                "reczVnaIwayhs7vVk",
+                "recH2SSVsfsrmUwOx"
             ],
             "peopleCount": 2,
             "placesCount": 0,
@@ -46465,9 +46461,9 @@
             "verseText": "",
             "mdText": "",
             "people": [
-                "recOdl9oB4UWmbiqP",
                 "reczVnaIwayhs7vVk",
-                "recjNRR60PAuFtjha"
+                "recjNRR60PAuFtjha",
+                "recH2SSVsfsrmUwOx"
             ],
             "peopleCount": 3,
             "placesCount": 0,
@@ -100869,10 +100865,9 @@
             "mdText": "",
             "people": [
                 "recDggWlQNbxJLalN",
-                "recyhyjo4hcihTPjZ",
-                "recxxH0xyhQyXuyh2"
+                "recyhyjo4hcihTPjZ"
             ],
-            "peopleCount": 3,
+            "peopleCount": 2,
             "placesCount": 0,
             "yearNum": -1489,
             "richText": "",
@@ -102297,10 +102292,9 @@
             "mdText": "",
             "people": [
                 "recDggWlQNbxJLalN",
-                "recyhyjo4hcihTPjZ",
-                "recxxH0xyhQyXuyh2"
+                "recyhyjo4hcihTPjZ"
             ],
-            "peopleCount": 3,
+            "peopleCount": 2,
             "placesCount": 0,
             "yearNum": -1489,
             "richText": "",
@@ -108016,10 +108010,9 @@
             "mdText": "",
             "people": [
                 "recyhyjo4hcihTPjZ",
-                "recxxH0xyhQyXuyh2",
                 "recDggWlQNbxJLalN"
             ],
-            "peopleCount": 3,
+            "peopleCount": 2,
             "placesCount": 0,
             "yearNum": -1489,
             "richText": "",
@@ -108138,10 +108131,9 @@
             "verseText": "",
             "mdText": "",
             "people": [
-                "recyhyjo4hcihTPjZ",
-                "recxxH0xyhQyXuyh2"
+                "recyhyjo4hcihTPjZ"
             ],
-            "peopleCount": 2,
+            "peopleCount": 1,
             "placesCount": 0,
             "yearNum": -1489,
             "richText": "",
@@ -111037,10 +111029,9 @@
             "mdText": "",
             "people": [
                 "recDggWlQNbxJLalN",
-                "recyhyjo4hcihTPjZ",
-                "recxxH0xyhQyXuyh2"
+                "recyhyjo4hcihTPjZ"
             ],
-            "peopleCount": 3,
+            "peopleCount": 2,
             "placesCount": 0,
             "yearNum": -1489,
             "richText": "",
@@ -120423,11 +120414,10 @@
             ],
             "peopleCount": 1,
             "places": [
-                "recfesMknFZ653OLj",
                 "rec1NgBQ2zMeIsFyT",
                 "reczgVg7mPEze1G1R"
             ],
-            "placesCount": 3,
+            "placesCount": 2,
             "yearNum": -1452,
             "richText": "",
             "verseID": "04021014",
@@ -175178,12 +175168,11 @@
             "mdText": "",
             "peopleCount": 0,
             "places": [
-                "recUukkWaSOK7dkHk",
                 "recr2SUrb2G1X79xs",
                 "recVYcDguYN6bVqxy",
                 "recMRitcM5QeA7Q4M"
             ],
-            "placesCount": 4,
+            "placesCount": 3,
             "yearNum": -1442,
             "richText": "",
             "verseID": "06018015",
@@ -176628,13 +176617,12 @@
             "peopleCount": 0,
             "places": [
                 "rec10f1iLnaGNWjbY",
-                "rec7eWoWlxhVZAjX8",
                 "reco9Wc4YyNXZq43z",
                 "recYweWcGLcvYVDDF",
                 "recSPzi0p68v5OEah",
                 "rec3lQCLJDUCRIbFb"
             ],
-            "placesCount": 6,
+            "placesCount": 5,
             "yearNum": -1442,
             "richText": "",
             "verseID": "06019029",
@@ -178759,10 +178747,9 @@
             "peopleCount": 0,
             "places": [
                 "recdj20FESzKensp3",
-                "recemJEsxfDEoBRUE",
-                "recerbxkGQRTanWmt"
+                "recemJEsxfDEoBRUE"
             ],
-            "placesCount": 3,
+            "placesCount": 2,
             "yearNum": -1442,
             "richText": "",
             "verseID": "06021035",
@@ -188630,10 +188617,7 @@
                 "recS82zs3jcwKDMse"
             ],
             "peopleCount": 2,
-            "places": [
-                "recUoVFfVA066pPes"
-            ],
-            "placesCount": 1,
+            "placesCount": 0,
             "yearNum": -1244,
             "richText": "",
             "verseID": "07008013",
@@ -197197,16 +197181,16 @@
             "verseNum": "18",
             "verseText": "",
             "mdText": "",
-            "people": [
-                "rec4y48gZDv5QeEH2"
-            ],
             "peopleCount": 1,
             "placesCount": 0,
             "yearNum": -1405,
             "richText": "",
             "verseID": "07018018",
             "modified": "2026-11-18T00:02:09.000Z",
-            "bkiMarkup": ""
+            "bkiMarkup": "",
+            "people": [
+                "recY1VRV4iLUcCvU1"
+            ]
         }
     },
     {
@@ -197294,10 +197278,9 @@
             "mdText": "",
             "people": [
                 "recY1VRV4iLUcCvU1",
-                "rec4y48gZDv5QeEH2",
                 "recwqzXQjpmdyyW9y"
             ],
-            "peopleCount": 3,
+            "peopleCount": 2,
             "placesCount": 0,
             "yearNum": -1405,
             "richText": "",
@@ -197562,8 +197545,8 @@
             "verseText": "",
             "mdText": "",
             "people": [
-                "rec4y48gZDv5QeEH2",
-                "reccZB8SVU5bEMcgo"
+                "reccZB8SVU5bEMcgo",
+                "recY1VRV4iLUcCvU1"
             ],
             "peopleCount": 2,
             "places": [
@@ -245551,9 +245534,9 @@
                 "recazIeshCmx7u2Rf",
                 "recnA6NgOhcuuTZkO",
                 "recMCFbheGAmGbvVJ",
-                "recHM6hYE0iNCs2jz",
                 "recgQf0Jad1WnYSLB",
-                "recSSnrYOMtjxBeKm"
+                "recSSnrYOMtjxBeKm",
+                "recjqxIrJX2UB8DdR"
             ],
             "peopleCount": 7,
             "placesCount": 0,
@@ -261415,10 +261398,9 @@
             ],
             "peopleCount": 1,
             "places": [
-                "recfrXyxhuYOczKTm",
-                "rec5S2a0FVulB61s7"
+                "recfrXyxhuYOczKTm"
             ],
-            "placesCount": 2,
+            "placesCount": 1,
             "yearNum": -1014,
             "richText": "",
             "verseID": "11010028",
@@ -309061,10 +309043,9 @@
             "peopleCount": 1,
             "places": [
                 "recE4R1DFGiDMLM5y",
-                "recsuRsN9B1q1z2Mh",
-                "recRhdJuunnIbd6jZ"
+                "recsuRsN9B1q1z2Mh"
             ],
-            "placesCount": 3,
+            "placesCount": 2,
             "richText": "",
             "verseID": "13008006",
             "modified": "2026-11-18T00:01:05.000Z",
@@ -327744,10 +327725,9 @@
             ],
             "peopleCount": 1,
             "places": [
-                "recfrXyxhuYOczKTm",
-                "rec5S2a0FVulB61s7"
+                "recfrXyxhuYOczKTm"
             ],
-            "placesCount": 2,
+            "placesCount": 1,
             "yearNum": -1014,
             "richText": "",
             "verseID": "14001016",
@@ -349454,10 +349434,9 @@
             "mdText": "",
             "people": [
                 "recNOn1RcB3sCzCnh",
-                "recj4jStie8ofBOVu",
-                "rec98WOT9zocV0PkW"
+                "recj4jStie8ofBOVu"
             ],
-            "peopleCount": 3,
+            "peopleCount": 2,
             "places": [
                 "rechrLAN8Atymm3It",
                 "recJ0N5yStBk9CjXA",
@@ -505964,10 +505943,9 @@
             "verseText": "",
             "mdText": "",
             "people": [
-                "recC50Ms974i9uAX6",
-                "reczabgSpj7QAzpHQ"
+                "recC50Ms974i9uAX6"
             ],
-            "peopleCount": 2,
+            "peopleCount": 1,
             "places": [
                 "recIJFRcqI6KbKgXb",
                 "recN2YJFW0fYzSL9r"
@@ -570001,10 +569979,9 @@
             ],
             "peopleCount": 1,
             "places": [
-                "recpqKANUDcRgN4HU",
-                "recS2NX6AGlBLfoPz"
+                "recpqKANUDcRgN4HU"
             ],
-            "placesCount": 2,
+            "placesCount": 1,
             "yearNum": -594,
             "richText": "",
             "verseID": "24051001",
@@ -595480,10 +595457,9 @@
             "peopleCount": 0,
             "places": [
                 "recBsCzNBR4UfTTHr",
-                "recOxPrQ5WzKnkuja",
-                "recbXveMKx5xDzmbb"
+                "recOxPrQ5WzKnkuja"
             ],
-            "placesCount": 3,
+            "placesCount": 2,
             "yearNum": -587,
             "richText": "",
             "verseID": "26027011",
@@ -595724,10 +595700,9 @@
             "peopleCount": 0,
             "places": [
                 "rechTlHCrjYuXw9BX",
-                "recR67sC02MfTx4al",
-                "recXcwiQNW3djmoRL"
+                "recR67sC02MfTx4al"
             ],
-            "placesCount": 3,
+            "placesCount": 2,
             "yearNum": -587,
             "richText": "",
             "verseID": "26027018",
@@ -595761,10 +595736,7 @@
                 "reco9eoVJ4n0TOQNx"
             ],
             "peopleCount": 2,
-            "places": [
-                "recvzEeEmXAbfmLoC"
-            ],
-            "placesCount": 1,
+            "placesCount": 0,
             "yearNum": -587,
             "richText": "",
             "verseID": "26027019",
@@ -677700,10 +677672,7 @@
             "verseNum": "37",
             "verseText": "",
             "mdText": "",
-            "people": [
-                "recfWgvADfawr6QIT"
-            ],
-            "peopleCount": 1,
+            "peopleCount": 0,
             "places": [
                 "recL1WV82pXaRBQ59"
             ],
@@ -711055,9 +711024,6 @@
             "verseNum": "22",
             "verseText": "",
             "mdText": "",
-            "people": [
-                "rechuDYJoK32gmrME"
-            ],
             "peopleCount": 1,
             "placesCount": 0,
             "yearNum": 27,
@@ -711070,7 +711036,10 @@
             "definitions": [
                 "recLNeP2SBfl2edVf"
             ],
-            "bkiMarkup": ""
+            "bkiMarkup": "",
+            "people": [
+                "recz2xTRGz9XZD6dT"
+            ]
         }
     },
     {
@@ -724525,10 +724494,7 @@
             "verseNum": "34",
             "verseText": "",
             "mdText": "",
-            "people": [
-                "recfWgvADfawr6QIT"
-            ],
-            "peopleCount": 1,
+            "peopleCount": 0,
             "places": [
                 "recL1WV82pXaRBQ59"
             ],
@@ -849313,16 +849279,16 @@
             "verseNum": "8",
             "verseText": "",
             "mdText": "",
-            "people": [
-                "recgkFqZovgbr3pAi"
-            ],
             "peopleCount": 1,
             "placesCount": 0,
             "yearNum": 64,
             "richText": "",
             "verseID": "58004008",
             "modified": "2026-11-18T00:03:01.000Z",
-            "bkiMarkup": ""
+            "bkiMarkup": "",
+            "people": [
+                "recLuZtSmAO6erIsc"
+            ]
         }
     },
     {
