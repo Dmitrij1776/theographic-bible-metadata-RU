@@ -241,6 +241,33 @@ def check_place_types():
     print("Классификация мест:", len(places), "записей;", len(unknown), "явно неопределенных типов.")
 
 
+def check_place_relationships():
+    """Проверить эквивалентность CSV и JSON, обратные географические связи и целостность карты."""
+    places = {r["id"]: r["fields"] for r in records("places")}
+    by_slug = {v["placeLookup"]: k for k, v in places.items()}
+    keys = {"canonicalPlace": "otherNames", "otherNames": "canonicalPlace",
+            "partOf": "parts", "parts": "partOf", "near": "nearby", "nearby": "near"}
+    with (ROOT / "CSV/Places.csv").open(encoding="utf-8-sig", newline="") as stream:
+        for row in csv.DictReader(stream):
+            id_ = by_slug[row["placeLookup"]]
+            place = places[id_]
+            for k, rev in keys.items():
+                links = place.get(k, [])
+                assert len(links) == len(set(links)) and id_ not in links
+                assert row[k] == ",".join(places[x]["placeLookup"] for x in links), (id_, k)
+                for other in links:
+                    assert id_ in places[other].get(rev, []), (id_, k, other)
+            if place.get("canonicalPlace"):
+                assert len(place["canonicalPlace"]) == 1
+    geo = json.loads((ROOT / "geo/bible-places.geojson").read_text(encoding="utf-8"))
+    ids = {x["@id"] for x in geo["features"]}
+    assert len(ids) == len(geo["features"])
+    for f in geo["features"]:
+        for rel in f.get("relations", []):
+            assert rel["relationTo"] in ids, (f["@id"], rel["relationTo"])
+    print("Карта:", len(ids), "отдельных записей; обратные связи и ID проверены.")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -259,3 +286,4 @@ if __name__ == "__main__":
         check_overrides(args.materialized)
         check_family()
         check_place_types()
+        check_place_relationships()
