@@ -3752,7 +3752,8 @@
             "sourceLat": "37.698936",
             "sourceLon": "40.651695",
             "canonicalLat": "37.698936",
-            "canonicalLon": "40.651695"
+            "canonicalLon": "40.651695",
+            "aliases": "Арам-нахараим"
         }
     },
     {
@@ -3792,7 +3793,8 @@
             "sourceLat": "33.935278",
             "sourceLon": "36.150833",
             "canonicalLat": "33.935278",
-            "canonicalLon": "36.150833"
+            "canonicalLon": "36.150833",
+            "aliases": "Арам-цова"
         }
     },
     {

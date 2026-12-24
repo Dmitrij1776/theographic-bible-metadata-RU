@@ -78429,12 +78429,22 @@
           ]
         },
         {
-          "toponym": "Арам-нагараим",
+          "toponym": "Арам-нахараим",
           "lang": "ru",
           "citations": [
             {
               "label": "OpenBible",
               "@id": "https://www.openbible.info/geo/ancient/a43f60f"
+            }
+          ]
+        },
+        {
+          "toponym": "Арам-нахараим",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "БКИ, надписание Псалма 60",
+              "@id": "https://kingjames.ru/data/books-ru/Ps.json"
             }
           ]
         }
@@ -125474,7 +125484,7 @@
           }
         },
         {
-          "toponym": "Хададезер",
+          "toponym": "Сирия Цовы",
           "lang": "ru",
           "citations": [
             {
@@ -125484,12 +125494,12 @@
           ]
         },
         {
-          "toponym": "Сирия Цовы",
+          "toponym": "Арам-цова",
           "lang": "ru",
           "citations": [
             {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a4aa78a"
+              "label": "БКИ, надписание Псалма 60",
+              "@id": "https://kingjames.ru/data/books-ru/Ps.json"
             }
           ]
         }
