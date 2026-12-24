@@ -216,7 +216,8 @@
             ],
             "openBibleUri": "https://www.openbible.info/geo/ancient/abffcaa",
             "sourceLat": "33.258051",
-            "sourceLon": "35.581007"
+            "sourceLon": "35.581007",
+            "aliases": "Авел-веф-мааха"
         }
     },
     {
@@ -929,7 +930,7 @@
         "createdTime": "2017-09-19T23:40:41.000Z",
         "fields": {
             "placeLookup": "adami-nekeb_23",
-            "displayTitle": "Адами и Некев",
+            "displayTitle": "Адами, Некев",
             "featureType": "Город",
             "latitude": "32.749167",
             "longitude": "35.459167",
@@ -944,8 +945,8 @@
                 "recwNwq1aYvlGwkGr"
             ],
             "modified": "2026-11-25T03:20:17.000Z",
-            "kjvName": "Адами и Некев",
-            "esvName": "Адами и Некев",
+            "kjvName": "Адами, Некев",
+            "esvName": "Адами, Некев",
             "openBibleLat": "32.749167",
             "openBibleLong": "35.459167",
             "alphaGroup": "А",
@@ -3759,7 +3760,7 @@
         "createdTime": "2017-09-19T23:40:41.000Z",
         "fields": {
             "placeLookup": "aram-zobah_85",
-            "displayTitle": "Сирия-Цова",
+            "displayTitle": "Цова (Сирия)",
             "featureType": "Регион",
             "precision": "Приблизительно",
             "latitude": "33.935278",
@@ -3772,11 +3773,11 @@
                 "recQbunMmLknFRCaN"
             ],
             "modified": "2026-11-26T03:29:25.000Z",
-            "kjvName": "Сирия-Цова",
-            "esvName": "Сирия-Цова",
+            "kjvName": "Цова",
+            "esvName": "Цова",
             "openBibleLat": "33.935278",
             "openBibleLong": "36.150833",
-            "alphaGroup": "С",
+            "alphaGroup": "Ц",
             "slug": "aram-zobah_85",
             "dictText": [
                 "([Пс. 60](/ps#Ps.60), название), вероятно, область между Евфратом и Оронтом."
@@ -4550,7 +4551,7 @@
         "createdTime": "2017-09-19T23:40:41.000Z",
         "fields": {
             "placeLookup": "ashdods_102",
-            "displayTitle": "Ашдода",
+            "displayTitle": "Ашдод",
             "featureType": "Город",
             "latitude": "31.755937",
             "longitude": "34.658057",
@@ -4563,8 +4564,8 @@
                 "receowmiQMpuRkKe5"
             ],
             "modified": "2026-10-23T04:45:46.000Z",
-            "kjvName": "Ашдода",
-            "esvName": "Ашдода",
+            "kjvName": "Ашдод",
+            "esvName": "Ашдод",
             "openBibleLat": "31.80299971",
             "openBibleLong": "34.63511459",
             "alphaGroup": "А",
@@ -4792,7 +4793,7 @@
         "createdTime": "2017-09-19T23:40:41.000Z",
         "fields": {
             "placeLookup": "ashtaroth_106",
-            "displayTitle": "Аштароф",
+            "displayTitle": "Аштарофы",
             "featureType": "Город",
             "latitude": "32.804167",
             "longitude": "36.015833",
@@ -4815,8 +4816,8 @@
                 "recEqvXsfwXaHpzi0"
             ],
             "modified": "2026-11-25T03:05:06.000Z",
-            "kjvName": "Аштароф",
-            "esvName": "Аштароф",
+            "kjvName": "Аштарофы",
+            "esvName": "Аштарофы",
             "openBibleLat": "32.804167",
             "openBibleLong": "36.015833",
             "recogitoLat": "32.837408",
@@ -4838,7 +4839,8 @@
             "pleiadesUri": "https://pleiades.stoa.org/places/678227",
             "openBibleUri": "https://www.openbible.info/geo/ancient/a6fea11",
             "sourceLat": "32.804167",
-            "sourceLon": "36.015833"
+            "sourceLon": "36.015833",
+            "aliases": "Астароф"
         }
     },
     {
@@ -5503,7 +5505,7 @@
         "createdTime": "2017-09-19T23:40:41.000Z",
         "fields": {
             "placeLookup": "atroth-shophan_119",
-            "displayTitle": "Атроф Шофан",
+            "displayTitle": "Атроф, Шофан",
             "featureType": "Город",
             "precision": "Приблизительно",
             "latitude": "31.591311",
@@ -5519,8 +5521,8 @@
                 "recImaSN6auMzYHMA"
             ],
             "modified": "2026-11-24T20:53:57.000Z",
-            "kjvName": "Атроф Шофан",
-            "esvName": "Атроф Шофан",
+            "kjvName": "Атроф, Шофан",
+            "esvName": "Атроф, Шофан",
             "openBibleLat": "31.591311",
             "openBibleLong": "35.68742",
             "alphaGroup": "А",
@@ -7121,7 +7123,7 @@
         "createdTime": "2017-09-19T23:40:41.000Z",
         "fields": {
             "placeLookup": "babylonia_152",
-            "displayTitle": "Вавилония",
+            "displayTitle": "Вавилон (страна)",
             "featureType": "Регион",
             "latitude": "32.53650369",
             "longitude": "44.42088287",
@@ -7142,7 +7144,7 @@
             "recogitoLabel": "Вавилония",
             "recogitoUID": "28bad064-00a3-4883-bb36-959673c63cd9",
             "modified": "2026-11-14T17:47:33.000Z",
-            "kjvName": "Вавилония",
+            "kjvName": "Вавилон",
             "esvName": "Вавилония",
             "openBibleLat": "32.53650369",
             "openBibleLong": "44.42088287",
@@ -7156,7 +7158,8 @@
             "pleiadesUri": "https://pleiades.stoa.org/places/912816",
             "openBibleUri": "https://www.openbible.info/geo/ancient/a8394b8",
             "sourceLat": "32.53650369",
-            "sourceLon": "44.42088287"
+            "sourceLon": "44.42088287",
+            "aliases": "Вавилония"
         }
     },
     {
@@ -7833,7 +7836,8 @@
             ],
             "openBibleUri": "https://www.openbible.info/geo/ancient/a70e842",
             "sourceLat": "30.687500",
-            "sourceLon": "34.333333"
+            "sourceLon": "34.333333",
+            "aliases": "Лахай-рой"
         }
     },
     {
@@ -7886,7 +7890,7 @@
         "createdTime": "2017-09-19T23:40:41.000Z",
         "fields": {
             "placeLookup": "beeroth_bene-jaakan_169",
-            "displayTitle": "Беероф сыновей Иаакана",
+            "displayTitle": "Беероф детей Иаакана",
             "precision": "Приблизительно",
             "latitude": "30.791764",
             "longitude": "34.472522",
@@ -7901,8 +7905,8 @@
                 "recHx9DOE1ZuqtCzC"
             ],
             "modified": "2026-11-24T21:26:44.000Z",
-            "kjvName": "Беероф сыновей Иаакана",
-            "esvName": "Беероф сыновей Иаакана",
+            "kjvName": "Беероф детей Иаакана",
+            "esvName": "Беероф детей Иаакана",
             "openBibleLat": "30.791764",
             "openBibleLong": "34.472522",
             "alphaGroup": "Б",
@@ -8243,7 +8247,7 @@
         "createdTime": "2017-09-19T23:40:41.000Z",
         "fields": {
             "placeLookup": "benjamins_gate_437",
-            "displayTitle": "Ворота Вениамина",
+            "displayTitle": "Ворота Вениаминовы",
             "precision": "В пределах связанного места",
             "latitude": "31.777444",
             "longitude": "35.234935",
@@ -8252,8 +8256,8 @@
             "recogitoStatus": "UNVERIFIED",
             "recogitoUID": "9d798744-1f46-45e0-8b33-034b9df88198",
             "modified": "2026-10-23T04:46:00.000Z",
-            "kjvName": "Ворота Вениамина",
-            "esvName": "Ворота Вениамина",
+            "kjvName": "Ворота Вениаминовы",
+            "esvName": "Ворота Вениаминовы",
             "openBibleLat": "31.777444",
             "openBibleLong": "35.234935",
             "alphaGroup": "В",

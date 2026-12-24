@@ -632,6 +632,16 @@
               "@id": "https://www.openbible.info/geo/ancient/abffcaa"
             }
           ]
+        },
+        {
+          "toponym": "Авел-веф-мааха",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "БКИ 2025, 2 Цар. 15:29",
+              "@id": "https://kingjames.ru/2kgs15"
+            }
+          ]
         }
       ],
       "links": [
@@ -2474,7 +2484,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/adami-nekeb.json",
       "properties": {
-        "title": "Адами и Некев",
+        "title": "Адами, Некев",
         "fclasses": [
           "P"
         ]
@@ -2506,7 +2516,7 @@
       },
       "names": [
         {
-          "toponym": "Адами и Некев",
+          "toponym": "Адами, Некев",
           "lang": "ru",
           "citations": [
             {
@@ -11100,7 +11110,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/ashtaroth.json",
       "properties": {
-        "title": "Аштароф",
+        "title": "Аштарофы",
         "fclasses": [
           "P"
         ]
@@ -11132,7 +11142,7 @@
       },
       "names": [
         {
-          "toponym": "Аштароф",
+          "toponym": "Аштарофы",
           "lang": "ru",
           "citations": [
             {
@@ -12731,7 +12741,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/atroth-shophan.json",
       "properties": {
-        "title": "Атроф Шофан",
+        "title": "Атроф, Шофан",
         "fclasses": [
           "P"
         ]
@@ -12763,7 +12773,7 @@
       },
       "names": [
         {
-          "toponym": "Атроф Шофан",
+          "toponym": "Атроф, Шофан",
           "lang": "ru",
           "citations": [
             {
@@ -15713,7 +15723,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/babylonia.json",
       "properties": {
-        "title": "Вавилония",
+        "title": "Вавилон (страна)",
         "fclasses": [
           "L"
         ]
@@ -15738,7 +15748,7 @@
       },
       "names": [
         {
-          "toponym": "Вавилония",
+          "toponym": "Вавилон",
           "lang": "ru",
           "citations": [
             {
@@ -16841,6 +16851,16 @@
               "@id": "https://www.openbible.info/geo/ancient/a70e842"
             }
           ]
+        },
+        {
+          "toponym": "Лахай-рой",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "БКИ 2025, Ген. 24:62",
+              "@id": "https://kingjames.ru/gen24"
+            }
+          ]
         }
       ],
       "relations": [
@@ -17384,7 +17404,7 @@
           ]
         },
         {
-          "toponym": "Беероф сыновей Иаакана",
+          "toponym": "Беероф детей Иаакана",
           "lang": "ru",
           "citations": [
             {
@@ -125366,7 +125386,7 @@
           ]
         },
         {
-          "toponym": "Сирия-Цова",
+          "toponym": "Цова",
           "lang": "ru",
           "citations": [
             {
