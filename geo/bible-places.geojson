@@ -22442,7 +22442,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/beth-togarmah.json",
       "properties": {
-        "title": "Дом Тогарма",
+        "title": "Дом Тогармы",
         "fclasses": [
           "P"
         ]
@@ -22468,7 +22468,7 @@
       },
       "names": [
         {
-          "toponym": "Дом Тогарма",
+          "toponym": "Дом Тогармы",
           "lang": "ru",
           "citations": [
             {
@@ -51689,7 +51689,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/hall-of-the-throne.json",
       "properties": {
-        "title": "Престол",
+        "title": "Притвор для престола",
         "fclasses": [
           "S"
         ]
@@ -51721,7 +51721,7 @@
       },
       "names": [
         {
-          "toponym": "Престол",
+          "toponym": "Притвор для престола",
           "lang": "ru",
           "citations": [
             {
@@ -51739,7 +51739,7 @@
           ]
         },
         {
-          "toponym": "Престол",
+          "toponym": "Притвор для престола",
           "lang": "ru",
           "citations": [
             {
@@ -54968,7 +54968,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/hazor-hadattah.json",
       "properties": {
-        "title": "Хацор Хадатта",
+        "title": "Хацор, Хадатта",
         "fclasses": [
           "P"
         ]
@@ -55000,7 +55000,7 @@
       },
       "names": [
         {
-          "toponym": "Хацор Хадатта",
+          "toponym": "Хацор, Хадатта",
           "lang": "ru",
           "citations": [
             {
@@ -57852,7 +57852,7 @@
           }
         },
         {
-          "toponym": "Ливан",
+          "toponym": "Дом из леса ливанского",
           "lang": "ru",
           "citations": [
             {
@@ -57878,7 +57878,7 @@
           }
         },
         {
-          "toponym": "Ливан",
+          "toponym": "Дом из леса ливанского",
           "lang": "ru",
           "citations": [
             {
@@ -68008,7 +68008,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/kerioth-hezron.json",
       "properties": {
-        "title": "Кериоф Хецрон",
+        "title": "Кериоф, Хецрон",
         "fclasses": [
           "P",
           "S"
@@ -68041,7 +68041,7 @@
       },
       "names": [
         {
-          "toponym": "Кериоф Хецрон",
+          "toponym": "Кериоф, Хецрон",
           "lang": "ru",
           "citations": [
             {
@@ -101227,7 +101227,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/second-quarter.json",
       "properties": {
-        "title": "Второй квартал",
+        "title": "Колледж (Иерусалим)",
         "fclasses": [
           "L"
         ]
@@ -101259,7 +101259,7 @@
       },
       "names": [
         {
-          "toponym": "Второй квартал",
+          "toponym": "Колледж",
           "lang": "ru",
           "citations": [
             {
@@ -118149,7 +118149,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/plain-of-aven.json",
       "properties": {
-        "title": "Равнина Авен",
+        "title": "Долина Авен",
         "fclasses": [
           "T"
         ]
@@ -118181,7 +118181,7 @@
       },
       "names": [
         {
-          "toponym": "Равнина Авен",
+          "toponym": "Долина Авен",
           "lang": "ru",
           "citations": [
             {
@@ -118207,7 +118207,7 @@
           }
         },
         {
-          "toponym": "Равнина Авен",
+          "toponym": "Долина Авен",
           "lang": "ru",
           "citations": [
             {
@@ -125448,7 +125448,7 @@
           }
         },
         {
-          "toponym": "Цова и Хамаф",
+          "toponym": "Цова",
           "lang": "ru",
           "citations": [
             {
