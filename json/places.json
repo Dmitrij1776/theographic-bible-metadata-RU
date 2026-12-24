@@ -3600,7 +3600,7 @@
             "recogitoUri": "http://sws.geonames.org/2810716",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение, укрепление",
-            "recogitoLabel": "Apulum | Apulum, Alba Юлия | Wertheim | Lykeio | Arrianá | Comigo | San Giustino Valdarno | Chianni | Certosa di Pavia | Mazzano | Арлате | Мазара II | Васлуи | Сулина | Сучава | Сибиу | Сфанту-Георге | Рамничу Vâlcea | Reşiţa | Piteşti | Moreni | Hârşova | Focşani | Flămânzi | Flämânzy | Ferbinţi-Târg | Dej | Kraiova | Constanţa | Cluj-Napoca | Buftea | Braşov | Brăila | Bistriţa | Baia Mare | Арад | Bacău | Alba Iulia | Sighişoara | Sighobozia | Oyskhara | Novikovo | Bolaman",
+            "recogitoLabel": "Апулум|Апулум, Алба-Юлия|Вертхайм|Ликио|Арриана|Скомиго|Сан-Джустино-Вальдарно|Кьянни|Чертоза-ди-Павия|Маццано|Арлате|Мадзара II|Васлуй|Тимишоара|Сулина|Сучава|Сибиу|Сфынту-Георге|Рымнику-Вылча|Решица|Питешти|Петрошани|Морени|Хыршова|Фокшани|Флэмынзи|Фьербинци-Тырг|Деж|Дева|Крайова|Констанца|Клуж-Напока|Буфтя|Брашов|Брэила|Бистрица|Бая-Маре|Арад|Бакэу|Александрия|Алба-Юлия|Сигишоара|Слобозия|Ойсхара|Новиково|Боламан",
             "recogitoUID": "d465a1ec-d049-4890-bae3-c494c1ffdd63",
             "eastons": [
                 "rec6iNmlexPq7pr6V"
@@ -12728,7 +12728,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/851753991",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "курган, поселение, гробница, укрепление",
-            "recogitoLabel": "Скажи Джераблусу Татани",
+            "recogitoLabel": "Телль-Джераблус-Тахтани",
             "recogitoUID": "de08f101-d3ee-4ec2-9e19-094f7c9abf35",
             "eastons": [
                 "recpVn3x6C955jrQo"
@@ -12797,7 +12797,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28339",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Chermela | Чермела, Эль Кармил",
+            "recogitoLabel": "Хермела|Хермела, эль-Кармиль",
             "recogitoUID": "baefc389-0a28-4b8c-8ebb-56b9c4be99f2",
             "eastons": [
                 "reckEH2tSffkKcHw1"
@@ -12880,7 +12880,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21953",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, порт",
-            "recogitoLabel": "Кенхрей / Kenchreai | Кенхрей, Кехрис",
+            "recogitoLabel": "Кенхрея|Кенхрея, Кехриес",
             "recogitoUID": "ad467366-6642-4b37-86ad-43aea9c69d46",
             "eastons": [
                 "recfQgcmk8kmhU5ff"
@@ -13516,7 +13516,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/41343",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "остров",
-            "recogitoLabel": "Хиос (остров) — Хиос Ins.",
+            "recogitoLabel": "Хиос (остров)|остров Хиос, Хиос",
             "recogitoUID": "6f7c7087-993c-43ad-ad18-4b2a05fa01d0",
             "eastons": [
                 "recVYn5hQi1a2NnlP"
@@ -13749,7 +13749,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/41496",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "остров",
-            "recogitoLabel": "Каудос (остров) | Каудос Инс., Гавдос",
+            "recogitoLabel": "Каудос (остров)|остров Каудос, Гавдос",
             "recogitoUID": "58e9110b-3edd-4b1f-bde7-33c254199f90",
             "eastons": [
                 "reci9jA8hmuAn3sSs"
@@ -13798,7 +13798,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21190",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Книд | CniduS | Knidos / Cnidu, Tekir | Cnidos, Burgaz örenyeri",
+            "recogitoLabel": "Книд|Книд|Книд/Книд, Текир|Книд, Бургаз-Оренъери",
             "recogitoUID": "2e31d2d6-5b99-412d-a4a9-e18872a0ce9f",
             "eastons": [
                 "recEFtnvIjw6nQ3nX"
@@ -13845,7 +13845,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/638811",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Колоссы / Колоссы / Колоссей / Хоназ",
+            "recogitoLabel": "Колоссы|Колоссы/Колоссай, Хоназ",
             "recogitoUID": "10d90b39-8e72-466b-bed4-631b97e3cc02",
             "eastons": [
                 "recHD3ofeoWFPexpN"
@@ -13896,7 +13896,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/41156",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "остров",
-            "recogitoLabel": "Кос/Кос (остров) / Кос/Кос, Кос",
+            "recogitoLabel": "Кос/Кос (остров)|Кос/Кос, Кос",
             "recogitoUID": "f16b50da-b34e-4e6b-aa1b-fde4815bb61d",
             "eastons": [
                 "recXSGiQ7z6W6fKpa"
@@ -13954,7 +13954,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/17070",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "святилище, поселение, укрепление",
-            "recogitoLabel": "Акрокоринтос | Коринтус / Коринтос / Коринфос, Коринтош | Акрокоринфос / Акрокоринтос",
+            "recogitoLabel": "Акрокоринф|Коринф/Коринфос|Коринф/Коринфос, Коринфос|Акрокоринф, Акрокоринф",
             "recogitoUID": "575d9b60-cf98-49c4-a437-88e98e3eac12",
             "eastons": [
                 "recjh6spsTuwS0UIB"
@@ -14006,7 +14006,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/967060333",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "укрепление",
-            "recogitoLabel": "Milecastle 30 (известняковый угол) | Milecastl 30, известняковые углы",
+            "recogitoLabel": "Малый форт № 30 (Лаймстоун-Корнер)|Малый форт № 30, Лаймстоун-Корнер",
             "recogitoUID": "4705223e-3886-4cf7-b2fd-2b4588d718cb",
             "modified": "2026-11-14T17:50:47.000Z",
             "kjvName": "Угловые ворота",
@@ -14182,7 +14182,7 @@
             ],
             "recogitoUri": "http://maps.cga.harvard.edu/tgaz/placename/hvd_134770",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Сяоцюнь",
+            "recogitoLabel": "Сяшуцунь (Xia叔cun)",
             "recogitoUID": "25f1c13e-448f-4205-a073-4e13187684d9",
             "eastons": [
                 "recHvP1VwDq7YDj59"
@@ -14756,7 +14756,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21087",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, храм, мечеть",
-            "recogitoLabel": "Дамаск / Дамаск, Дамаск",
+            "recogitoLabel": "Дамаск|Дамаск, Дамаск",
             "recogitoUID": "c4ac5210-ad5f-4512-9ad6-0bf19aea8443",
             "eastons": [
                 "recro2Ns7YWnLDcEn"
@@ -14824,7 +14824,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/33287",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Дан, Тель Дан / Телль эль Кади",
+            "recogitoLabel": "Дан|Дан, Тель-Дан/Телль-эль-Кади",
             "recogitoUID": "28f29272-a3e2-4b19-96ab-e330f15b89d1",
             "eastons": [
                 "recxDlVubG4fKephU"
@@ -15017,7 +15017,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/284486",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Азе Зехирийя",
+            "recogitoLabel": "Аз-Захирия",
             "recogitoUID": "aaf468df-3bc3-463b-bce7-bf52be14bfd2",
             "eastons": [
                 "recfqo9Qa44a3R6D3"
@@ -15058,7 +15058,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/284486",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Азе Зехирийя",
+            "recogitoLabel": "Аз-Захирия",
             "recogitoUID": "4b2c4895-b782-403e-8839-abddcdad6b5b",
             "modified": "2026-11-24T21:26:44.000Z",
             "kjvName": "Девир",
@@ -15104,7 +15104,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678224",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Капитолий, Бейт Рас",
+            "recogitoLabel": "Капитолиас|Капитолиас, Бейт-Рас",
             "recogitoUID": "8c1601a2-6ddd-451f-8bb0-4fbeddf14624",
             "eastons": [
                 "recqyVJZLlX3ISveq"
@@ -15158,7 +15158,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/25193",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Дедан/аль-Ула / Дедан, аль-Ула",
+            "recogitoLabel": "Дедан/аль-Ула|Дедан, аль-Ула",
             "recogitoUID": "aa61536b-b49b-4633-a219-47aa3c6bf7af",
             "modified": "2026-11-25T03:05:06.000Z",
             "kjvName": "Дедан",
@@ -15201,7 +15201,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21521",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Дервия/Клаудиодербе |Дервия/Клодиодербе, Керти Хююк",
+            "recogitoLabel": "Дервия/Клаудиодербе|Дервия/Клаудиодербе, Керти-Хююк",
             "recogitoUID": "69e2dedb-9035-4a1f-896d-6893fea20ba2",
             "eastons": [
                 "recyf2y3QCFFp68Yx"
@@ -15299,7 +15299,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28390",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Дивон / Дивон, Dhiban",
+            "recogitoLabel": "Дивон|Дивон, Дибан",
             "recogitoUID": "d934f91f-ac12-49aa-8459-16f90ca88d07",
             "eastons": [
                 "recvJMLbtsRRKvLOw"
@@ -15352,7 +15352,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/697654",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Дивон / Дивон, Dhiban",
+            "recogitoLabel": "Дивон|Дивон, Дибан",
             "recogitoUID": "2b32b9b6-c085-4833-9ee8-222928c1f21c",
             "eastons": [
                 "recNNemvT36Y5Tqev"
@@ -15468,7 +15468,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/285704",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Как Салимийя",
+            "recogitoLabel": "Ас-Салимия",
             "recogitoUID": "009c536d-3fe9-4e6e-ab40-69be8d5de129",
             "eastons": [
                 "recCPyhkazkzXKfH6"
@@ -15705,7 +15705,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678121",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Дор (а) / Дора / Дор, Тель-Дор / Хирбет эль-Бурдж",
+            "recogitoLabel": "Дор(а)|Дора/Дор, Тель-Дор/Хирбет-эль-Бурдж",
             "recogitoUID": "109eb606-753e-436c-b708-510e2f593061",
             "eastons": [
                 "recjgvvXroBOF62I3"
@@ -15953,7 +15953,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/893989",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Дура, Аль-Дур?",
+            "recogitoLabel": "Дура|Дура, ад-Даур?",
             "recogitoUID": "5ec8e518-8da7-44a0-a1a8-2fe2ac6a81ca",
             "eastons": [
                 "recWjWrVmMXN8617H"
@@ -16305,7 +16305,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/903021",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Ахмета/Хагматана/Ахмета/Эпифанея/Ахмадан |Экбатана/Гагматана/Ахмета/Эпифанея/Агмадан",
+            "recogitoLabel": "Экбатаны/Хагматана/Ахмета/Эпифанея/Ахмадан|Экбатаны/Хагматана/Ахмета/Эпифанея/Ахмадан, Хамадан",
             "recogitoUID": "7af7827f-5af7-44fc-8777-21dfb0dfbd8e",
             "eastons": [
                 "recuUymrE7YROJqqb"
@@ -16417,7 +16417,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/2958438",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Адлендорф",
+            "recogitoLabel": "Аллендорф",
             "recogitoUID": "3e6dbfd1-ef65-4387-bcf2-260d0ca845cd",
             "eastons": [
                 "rec4Jb3C4Cpo2WifK"
@@ -16459,7 +16459,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/2958438",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Адлендорф",
+            "recogitoLabel": "Аллендорф",
             "recogitoUID": "872e27e5-f761-4f56-ab1b-c9265c813af2",
             "eastons": [
                 "recsPr5yUoBmGZFbV"
@@ -17543,7 +17543,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/750429666",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Tineida | Tineida, в египетском Дахле",
+            "recogitoLabel": "Тинейда|Тинейда, в египетском оазисе Дахла",
             "recogitoUID": "882017ae-5231-408d-b73b-e365669a9f80",
             "modified": "2026-10-23T04:46:27.000Z",
             "kjvName": "Египет",
@@ -17602,7 +17602,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28341",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Екрон/Аккарон |Екрон/Акварон, Тель-Микне/Хирбат эль-Муканна'",
+            "recogitoLabel": "Екрон/Аккарон|Екрон/Аккарон, Тель-Микне/Хирбат-эль-Муканна",
             "recogitoUID": "ddf7d386-0939-40d7-a3d5-bb8314e5c793",
             "eastons": [
                 "recRvd3VvJDHFluII"
@@ -17874,7 +17874,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/697658",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Елеале (Елеале, el-'Al)",
+            "recogitoLabel": "Елеале|Елеале, эль-Аль",
             "recogitoUID": "d53b910f-32d0-494e-be57-a15e29747dd7",
             "eastons": [
                 "rec7SAERpQ5rKB5oE"
@@ -18693,7 +18693,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/687895",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "En Риммон, Horvat Риммон/Khirbet Umm er Rumamin",
+            "recogitoLabel": "Ен-риммон|Ен-риммон, Хорват-Риммон/Хирбет-Умм-эр-Румамин",
             "recogitoUID": "568b10e9-f774-46ec-b644-cb75ea6ed32f",
             "modified": "2026-11-24T21:26:35.000Z",
             "kjvName": "Ен-риммон",
@@ -18965,7 +18965,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28342",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Энгаддай / Engaddai, En Gedi",
+            "recogitoLabel": "Энгаддай|Энгаддай, Эн-Геди",
             "recogitoUID": "31475928-f1ec-4c14-a3ec-556eca13b1a0",
             "eastons": [
                 "rec0kwJbyD8YqGNWP"
@@ -19105,7 +19105,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21155",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "театр, поселение, храм, архитектурный комплекс",
-            "recogitoLabel": "Эфес/Arsinoe(ia) | Эфес/Эфес/Арсинойя/Арсиноя, Эфес, Сельчук",
+            "recogitoLabel": "Эфес/Арсиноэ(ия)|Эфес/Эфес/Арсиноэя/Арсиноэ, Эфес, Сельчук",
             "recogitoUID": "27766449-97f3-4ed1-9e7f-b8522b2c8c35",
             "eastons": [
                 "recYdu80xR1fud67B"
@@ -19155,7 +19155,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/687896",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Ефрем/Афераим | Ефрем / Афераим и Тайибе",
+            "recogitoLabel": "Ефрем/Афераима|Ефрем/Афераима, эт-Тайибе",
             "recogitoUID": "23a3e0a2-2019-49f4-9092-aed1c157e7da",
             "modified": "2026-11-24T21:26:35.000Z",
             "kjvName": "Ефрем",
@@ -19339,7 +19339,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678157",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Gephrous/Ефрон | Gephrus/Ефрон, et-Taiyibe?",
+            "recogitoLabel": "Гефрус/Ефрон|Гефрус/Ефрон, эт-Тайибе?",
             "recogitoUID": "537079c1-c61c-4e78-9945-b8706e429172",
             "modified": "2026-11-24T21:26:44.000Z",
             "kjvName": "Ефрон",
@@ -19380,7 +19380,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678157",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Gephrous/Ефрон | Gephrus/Ефрон, et-Taiyibe?",
+            "recogitoLabel": "Гефрус/Ефрон|Гефрус/Ефрон, эт-Тайибе?",
             "recogitoUID": "b40263cb-690a-4257-b5cd-9d0bd5c002e2",
             "modified": "2026-11-26T03:29:25.000Z",
             "kjvName": "Ефраин",
@@ -19425,7 +19425,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/912986",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение, город",
-            "recogitoLabel": "Uruk/Orchoe/Эрех/Orikut | Урук/Orche/Erch/Orikut",
+            "recogitoLabel": "Урук/Орхоя/Эрех/Орикут|Урук/Орхоя/Эрех/Орикут, Варка",
             "recogitoUID": "c938a311-a57f-4383-9c8f-77c2ea9f510a",
             "eastons": [
                 "rechy2ScMYDrDbYAv"
@@ -19650,7 +19650,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/284583",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Как Самуи",
+            "recogitoLabel": "Ас-Саму",
             "recogitoUID": "61008720-c9bf-4c78-9c78-efa1724e622d",
             "eastons": [
                 "recUhfeQsM7A8TIEX"
@@ -20147,7 +20147,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21749",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, порт",
-            "recogitoLabel": "Aelana/Aila | Aelana / Aila, Aqaba",
+            "recogitoLabel": "Элана/Айла|Элана/Айла, Акаба",
             "recogitoUID": "9549829b-250f-4b6b-b3e0-33cb67d53756",
             "eastons": [
                 "recUtDpiwlh63YhT9"
@@ -21552,7 +21552,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/668216",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение, порт",
-            "recogitoLabel": "Byblos / Библос / Библс",
+            "recogitoLabel": "Библ|Библ, Библ/Джбейль",
             "recogitoUID": "2eaba53e-d96c-458b-b812-cfd8301f0730",
             "eastons": [
                 "recRYKnpO57DiN6j8"
@@ -21977,7 +21977,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28350",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Герар, Тель-Хаор / Скажи Абу Хурейра",
+            "recogitoLabel": "Герар|Герар, Тель-Харор/Телль-Абу-Хурейра",
             "recogitoUID": "c03c7ca1-ab73-4690-bef5-697dc7975713",
             "eastons": [
                 "recP74ajsDnsHkGsk"
@@ -22178,7 +22178,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28348",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Газара | Газара, скажите Иецеру",
+            "recogitoLabel": "Газара|Газара, Телль-Джезер",
             "recogitoUID": "2a6dbe93-7142-4004-a1b7-bc9858818b88",
             "eastons": [
                 "recX8cF1PDotwJBzW"
@@ -22525,7 +22525,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/687900",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Габаон / Gabaon, el Jib",
+            "recogitoLabel": "Гаваон|Гаваон, эль-Джиб",
             "recogitoUID": "b23ad5c7-d015-4ea4-924d-e6c7c916067d",
             "eastons": [
                 "recM5Vtyk1TehOrFU"
@@ -22808,7 +22808,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "объект с названием",
             "recogitoComments": "Должно быть дальше к югу. Координаты Pleiades недостаточно точны. Использовать местоположение OpenBible. Альтернативное название найдено в Logos 7.",
-            "recogitoLabel": "Гала(а)-дитис",
+            "recogitoLabel": "Гала(а)дитис",
             "recogitoUID": "fdfa9c21-7895-4d9f-b595-2aa209e81370",
             "eastons": [
                 "recU5ZngnXWBhPidL"
@@ -23168,7 +23168,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/217058",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Викус «Ver(gob)rittiani» / Викус \"Verrittiani\", Cius",
+            "recogitoLabel": "Викус «Вер(гоб)риттиани»|Викус «Вергобриттиани»/Викус «Верриттиани», Киус",
             "recogitoUID": "97799a91-a14e-480a-9da7-5e9bed548f98",
             "eastons": [
                 "recGhUXwGTGvUJns3"
@@ -23281,7 +23281,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678330",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "озеро",
-            "recogitoLabel": "Файал Лимне",
+            "recogitoLabel": "Озеро Фиала",
             "recogitoUID": "ec24c51b-509b-49c9-87a4-5d49431b1e3d",
             "eastons": [
                 "recc4Vw6tit6Sdm0D"
@@ -23612,7 +23612,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "открытая вода",
             "recogitoComments": "Именно восточная часть Средиземного моря, определяющая границы Израиля в Чис. 34, Иошуа и других книгах.",
-            "recogitoLabel": "Интернум Маре",
+            "recogitoLabel": "Внутреннее море",
             "recogitoUID": "06b8b6cf-b791-4d74-b901-6e8b9a9d1b53",
             "eastons": [
                 "rechrkInoSCVK2CJr"
@@ -23754,7 +23754,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/922617",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "городская стена, поселение",
-            "recogitoLabel": "Ардашир-Хурра/Гур/[Фирузабад] | Ардашир -Хурра /Гур, Фирузабад",
+            "recogitoLabel": "Ардашир-Хурра/Гур/[Фирузабад]|Ардашир-Хурра/Гур, Фирузабад",
             "recogitoUID": "b9f88d6f-ceaf-4250-8adf-2890640ed7f7",
             "eastons": [
                 "recgfN1OPpQ5HqYQp"
@@ -23996,7 +23996,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/687913",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Хадид/Ад(d)ida | Хадид / Аддида / Адида, Тель Хадид",
+            "recogitoLabel": "Хадид/Ад(д)ида|Хадид/Аддида/Адида, Тель-Хадид",
             "recogitoUID": "54bcd9d1-7e8e-4bf2-97c4-ac91cd1357d4",
             "eastons": [
                 "recTTD07s2myk5EJv"
@@ -24222,7 +24222,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/283806",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "alūl",
+            "recogitoLabel": "Хальхуль",
             "recogitoUID": "ef8345e1-8376-4633-af33-f943da594ccc",
             "eastons": [
                 "recD9ui3NVX34mJBH"
@@ -24413,7 +24413,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21720",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Амафея/Эпифанея | Амафе/Эпифания, Хама",
+            "recogitoLabel": "Амате/Эпифанея|Амате/Эпифанея, Хама",
             "recogitoUID": "c9ce3c14-9b5c-47c5-9b6a-10b46d4d9c7b",
             "eastons": [
                 "recXFJSRsLIZ4WxRj"
@@ -24507,7 +24507,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678172",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "купальня",
-            "recogitoLabel": "Хаммаф/Ammathous | Хаммаф / Ammatous, el Hzammam",
+            "recogitoLabel": "Хаммаф/Аммафус|Хаммаф/Аммафус, эль-Хзаммам",
             "recogitoUID": "0a91ee96-f601-4f54-a62c-323ae6f86d8b",
             "eastons": [
                 "rec4MXCw3sGIBBPgR"
@@ -24560,7 +24560,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678173",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Хаммон (Хаммон, Umm el-'Amed)",
+            "recogitoLabel": "Хаммон|Хаммон, Умм-эль-Амед",
             "recogitoUID": "2136a4c4-16c5-43a3-8f4e-2a5bf19d399d",
             "eastons": [
                 "recJL8mwfmwJtKtzZ"
@@ -24687,7 +24687,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/736920",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Гераклеополис / Гераклеопполис / Геркулес Оппидум / Ханес, Инася эль-Медина",
+            "recogitoLabel": "Гераклеополь|Гераклеополь/Гераклео/Город Геркулеса/Ханес, Ихнасия-эль-Медина",
             "recogitoUID": "92e64e18-6bd7-4c1a-9ace-2306710399fd",
             "eastons": [
                 "recI2gFUn9UTJHi33"
@@ -24934,7 +24934,7 @@
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/26197",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Квм Нант, Св. Дворец, Поуи",
+            "recogitoLabel": "Кум-Нант, Сент-Хармон, Поуис",
             "recogitoUID": "09f24db6-d582-44e5-bcf3-646c0d565b6e",
             "modified": "2026-11-25T03:21:22.000Z",
             "kjvName": "Дворец",
@@ -25907,7 +25907,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28353",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Хеврон | Хеврон, Эль Халиль",
+            "recogitoLabel": "Хеврон|Хеврон, эль-Халиль",
             "recogitoUID": "a44e3ef5-e4d4-42bd-818d-07e6d9f4fd49",
             "eastons": [
                 "recNsv5uyuDUNx5pR"
@@ -26145,7 +26145,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/727117",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Веф-шемеш / Helius / Heliu / Solis Oppidum",
+            "recogitoLabel": "Гелиополь|Гелиополь/Гелиус/Гелиу/Город Солнца, Телль-Хисн",
             "recogitoUID": "18ebced2-9b91-4c34-bcf2-3cd388fa62da",
             "modified": "2026-11-20T22:17:29.000Z",
             "kjvName": "Веф-шемеш",
@@ -26404,7 +26404,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/41235",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "гора",
-            "recogitoLabel": "Ермон М. Ермон Монс, Иавал аль-Шейх",
+            "recogitoLabel": "Гора Ермон|Гора Ермон, Джабаль-эш-Шейх",
             "recogitoUID": "b8ac71e3-0f01-45c1-b75d-393daa38895b",
             "eastons": [
                 "reckFVOU6HnBRJX5E"
@@ -26487,7 +26487,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/249095",
             "recogitoStatus": "VERIFIED",
-            "recogitoLabel": "Исбан",
+            "recogitoLabel": "Хисбан",
             "recogitoUID": "e0414074-9eac-42f9-8782-26258b76efe6",
             "eastons": [
                 "recW5gb8Gn1Qfk9Gy"
@@ -26697,7 +26697,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/7262515",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "West Side Highway",
+            "recogitoLabel": "Уэст-Сайд-Хайвей",
             "recogitoUID": "34bd2364-2156-4110-92bf-0fb005a3134a",
             "modified": "2026-11-24T20:54:44.000Z",
             "kjvName": "Царская большая дорога",
@@ -26841,7 +26841,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/294751",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "olon",
+            "recogitoLabel": "Холон",
             "recogitoUID": "e0860803-a0d6-41b7-991a-a9083380f351",
             "modified": "2026-11-25T03:21:01.000Z",
             "kjvName": "Холон",
@@ -26881,7 +26881,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/294751",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "olon",
+            "recogitoLabel": "Холон",
             "recogitoUID": "ce06dae2-c3fb-47ea-b674-5525d2012648",
             "modified": "2026-11-24T21:07:56.000Z",
             "kjvName": "Холон",
@@ -27064,7 +27064,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "церковь",
             "recogitoComments": "Это то же место, что гора Синай (координаты в таблице также одинаковы).",
-            "recogitoLabel": "Хорив Монс, Монс Хорив, Монс Хорив",
+            "recogitoLabel": "Гора Хорив|Гора Хорив, гора Хорив",
             "recogitoUID": "b727e7a0-7629-4d7a-a91f-5e3ce4e9d6f3",
             "eastons": [
                 "rec3RgvgPxin78kaZ"
@@ -27530,7 +27530,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21444",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Икония/Клаудиконий |Лаодикея (Катакекаумен)/Клаудиолаодикея |Лаодикия (Катакекаумен), Клаудиолаодикеа, Ладик/Конья |Икония/Иконион/Клаудикониум, Конья",
+            "recogitoLabel": "Икония/Клавдикония|Лаодикия (Катакекаумена)/Клавдиолаодикия|Лаодикия (Катакекаумена)/Клавдиолаодикия, Ладик/Конья|Икония/Иконион/Клавдикония, Конья",
             "recogitoUID": "f6c110d6-24ae-4eae-9a52-27c6ecb2578f",
             "eastons": [
                 "recIY8SnlFx6rhrn6"
@@ -29477,7 +29477,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/687917",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Иерихон / Hierichous, Иерихон",
+            "recogitoLabel": "Иерихун|Иерихун, Иерихон",
             "recogitoUID": "2b6aa469-b842-4d60-a06e-0e990b4ecb00",
             "eastons": [
                 "recKiNWjOBf0uKsm5"
@@ -30407,7 +30407,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/15896",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "церковь, поселение, храм",
-            "recogitoLabel": "Иерусалим/Иеросолима/Кол. Aelia Capitolina | Иерусалим / Иеросолима / Кол. Аэлия Капитолина, Иерусалим",
+            "recogitoLabel": "Иерусалим/Иеросолима/колония Элия Капитолина|Иерусалим/Иеросолима/колония Элия Капитолина, Иерусалим",
             "recogitoUID": "377645f9-2992-4632-acf3-dec1e07062d3",
             "eastons": [
                 "recFoDoSDqAKkMCtw"
@@ -30829,7 +30829,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "амфитеатр, театр, поселение",
             "recogitoComments": "OpenBible различает эту запись и запись 644; Logos не проводит между ними различия.",
-            "recogitoLabel": "Скифополис/Ныса |Байтсан/Скитополис/Ниса, Бейт-Шеан",
+            "recogitoLabel": "Скифополь/Ниса|Байтсан/Скифополь/Ниса, Бейт-Шеан",
             "recogitoUID": "cb7b9b30-93e0-476e-b9c4-a7cd866c62d1",
             "eastons": [
                 "recXAVoZwBAsJMRlu"
@@ -30896,7 +30896,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "амфитеатр, театр, поселение",
             "recogitoComments": "Не сам Изреель, а условные координаты в долине Изрееля.",
-            "recogitoLabel": "Скифополис/Ныса |Байтсан/Скитополис/Ниса, Бейт-Шеан",
+            "recogitoLabel": "Скифополь/Ниса|Байтсан/Скифополь/Ниса, Бейт-Шеан",
             "recogitoUID": "ab564060-ceb2-4a85-abc9-40c05235691e",
             "eastons": [
                 "rec4uCUbiOmjSnDJC"
@@ -30948,7 +30948,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678378",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "амфитеатр, театр, поселение",
-            "recogitoLabel": "Скифополис/Ныса |Байтсан/Скитополис/Ниса, Бейт-Шеан",
+            "recogitoLabel": "Скифополь/Ниса|Байтсан/Скифополь/Ниса, Бейт-Шеан",
             "recogitoUID": "eb0601db-5aa9-43b7-9c19-7154905680cf",
             "modified": "2026-11-24T21:26:35.000Z",
             "kjvName": "Изреель",
@@ -31273,7 +31273,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21683",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, порт",
-            "recogitoLabel": "Ioppe | Ioppe, Яффа",
+            "recogitoLabel": "Иоппия|Иоппия, Яффа",
             "recogitoUID": "6e884a2c-ffd5-44c3-a3c2-c66758f8af56",
             "eastons": [
                 "recDFjsDLMvKN65XM"
@@ -32099,7 +32099,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/22035",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "оазис",
-            "recogitoLabel": "Кадес Барнеа / Cadesh Barnea, Tell el-Qudeirat",
+            "recogitoLabel": "Кадеш-варня|Кадеш-варня, Телль-эль-Кудейрат",
             "recogitoUID": "d699b3aa-d829-41eb-8a81-a183fc27b8b3",
             "eastons": [
                 "rec27TeHPVfiR7nA1"
@@ -32196,7 +32196,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/22035",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "оазис",
-            "recogitoLabel": "Кадес Барнеа / Cadesh Barnea, Tell el-Qudeirat",
+            "recogitoLabel": "Кадеш-варня|Кадеш-варня, Телль-эль-Кудейрат",
             "recogitoUID": "86141d76-a602-4e7a-bde6-e72726068b7d",
             "eastons": [
                 "rec27TeHPVfiR7nA1"
@@ -32753,7 +32753,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/33327",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Кадаса | Кадаса, Тель-Кедеш",
+            "recogitoLabel": "Кадаса|Кадаса, Тель-Кедеш",
             "recogitoUID": "0ff225b7-5e83-4f4a-81bb-ff855d6e326d",
             "eastons": [
                 "rec8607BlPlCdfyTN"
@@ -33324,7 +33324,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/250624",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Цир Моав",
+            "recogitoLabel": "Кир-Моав",
             "recogitoUID": "027bc24c-4344-4fdc-ab02-36e5eff384e6",
             "eastons": [
                 "recul91roN4U1ChZA"
@@ -33412,7 +33412,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28353",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Хеврон | Хеврон, Эль Халиль",
+            "recogitoLabel": "Хеврон|Хеврон, эль-Халиль",
             "recogitoUID": "a3955801-f504-43f1-8d0a-be0eb9183af4",
             "modified": "2026-11-14T17:52:05.000Z",
             "kjvName": "Кириаф-арба",
@@ -33883,7 +33883,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/491704",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Pydna/Китрон | Pidna/Китрон, Китрос",
+            "recogitoLabel": "Пидна/Китрон|Пидна/Китрон, Китрос",
             "recogitoUID": "3c89c0fc-a508-4957-b5e0-7fafef04b4ae",
             "eastons": [
                 "recI9A9hAfL0LHeGu"
@@ -34121,7 +34121,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28359",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Лахиш, скажи Эд-Дюверу",
+            "recogitoLabel": "Лахиш|Лахиш, Телль-эд-Дувейр",
             "recogitoUID": "bfb3e5a0-4e5c-4b20-815b-56407f3b229c",
             "eastons": [
                 "recku9stbAlx5KKAG"
@@ -34324,7 +34324,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21162",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "театр, поселение",
-            "recogitoLabel": "Лаодикия ad Lycum/Diospolis/Roas |Лаодикия Ad Lycum / Diospolis / Roas, Eskihisar, Denizli",
+            "recogitoLabel": "Лаодикия на Лике/Диосполь/Роас|Лаодикия на Лике/Диосполь/Роас, Эскихисар, Денизли",
             "recogitoUID": "db021451-16ea-421b-ad27-c2285ff38075",
             "eastons": [
                 "rec4mX2CYW58DT1V2"
@@ -34713,7 +34713,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/44506",
             "recogitoStatus": "VERIFIED",
             "recogitoComments": "Не вполне ясно. Это должно быть Лабве, но точного совпадения нет. Возможно, также Хемаф.",
-            "recogitoLabel": "Скажите Касру Лабве",
+            "recogitoLabel": "Телль-Каср-Лабве",
             "recogitoUID": "24e049be-8a2c-4db1-b118-31185c742245",
             "modified": "2026-11-24T21:26:35.000Z",
             "kjvName": "Вход Хамафа",
@@ -35007,7 +35007,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/991375",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "провинция",
-            "recogitoLabel": "Ливия наверху",
+            "recogitoLabel": "Верхняя Ливия",
             "recogitoUID": "af99a92b-dba7-4ace-9604-0756c602c3ae",
             "eastons": [
                 "rec7qDsrxPF2T07HF"
@@ -35467,7 +35467,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21685",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Лидда/Диосполис/Георгиуполис/Лидда/Дисполис/Гиоргиуполь/Лод",
+            "recogitoLabel": "Лидда/Диосполь/Георгиуполь|Лидда/Диосполь/Георгиуполь, Лод",
             "recogitoUID": "562159b3-e276-4ea4-8bce-f78f1a8ba27a",
             "eastons": [
                 "rec8xjjhZLjL4XIs4"
@@ -35526,7 +35526,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21522",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Листра/Кол. Юлия Феликс Близнецы / Листра / Col. Юлия Феликс Близнецы, Хатунсарай",
+            "recogitoLabel": "Листра/колония Юлия Феликс Гемина|Листра/колония Юлия Феликс Гемина, Хатунсарай",
             "recogitoUID": "752621f3-211f-4362-a9db-5651872ac4a7",
             "eastons": [
                 "recsJLElJwSGv5LIR"
@@ -36004,7 +36004,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/3035313",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Бэйнвилл-сюр-Мадон",
+            "recogitoLabel": "Бенвиль-сюр-Мадон",
             "recogitoUID": "ac56b4ed-6dd4-4a30-abd0-66ee19b59323",
             "eastons": [
                 "recbGVOTthMdFFpt3"
@@ -36045,7 +36045,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/2123628",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Магдала",
+            "recogitoLabel": "Магадан",
             "recogitoUID": "da03aa08-a3b5-4ab2-8759-04a6e105e870",
             "eastons": [
                 "recKzGhbTzxHlEYCM"
@@ -36455,7 +36455,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/687965",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Маон / Маон, Khirbet Ma'in",
+            "recogitoLabel": "Маон|Маон, Хирбет-Маин",
             "recogitoUID": "087dc2f0-1696-4dd4-bb10-2775794d834d",
             "eastons": [
                 "rec2WmB8HbTwKaj2x"
@@ -36508,7 +36508,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/746778",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "станция",
-            "recogitoLabel": "Мара, Мара, Абу Мерейр",
+            "recogitoLabel": "Мара|Мара, Абу-Мерейр",
             "recogitoUID": "f64aa725-5001-4037-b6f8-22563181a755",
             "eastons": [
                 "rec8CNGftgDv4blVZ"
@@ -36598,7 +36598,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21689",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "святилище, поселение, пещера",
-            "recogitoLabel": "Мариса (Marisa) — Мариса",
+            "recogitoLabel": "Мариса|Мариса, Мариса",
             "recogitoUID": "0d8f1b14-baeb-4509-9684-ee54711702f0",
             "eastons": [
                 "recVLPWJx6mwkxNAv"
@@ -37020,7 +37020,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/903080",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "область",
-            "recogitoLabel": "Мидия/Мад(айя)",
+            "recogitoLabel": "Мидия/Мад(ая)",
             "recogitoUID": "8fc67902-e884-4cce-a7d2-b20436ef782e",
             "eastons": [
                 "recqptIDidB3AE7NO"
@@ -37075,7 +37075,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21660",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Legio/Caporcotani/Maximianopolis | Legio / Caporcotano/Maximonopolis, Мегиддо",
+            "recogitoLabel": "Легио/Капоркотани/Максимианополь|Легио/Капоркотани/Максимианополь, Тель-Мегиддо",
             "recogitoUID": "4732ccfd-01bb-4c97-ba9e-48d41723dc2d",
             "eastons": [
                 "rec4CLTB2FDWCZCqD"
@@ -37132,7 +37132,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/25440",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "вилла, неизвестно, святилище, остров, поселение",
-            "recogitoLabel": "Галос | Мелита / Мелита (остров) | Мелита/Мелита, Мелита | Мелита, Мдина, Рабат | Тас-Сил | Тас -Силь | Гаулос, Виктория",
+            "recogitoLabel": "Гаулос|Мелита|Мелита/Мальта (остров)|Мелита/Мальта, Мальта|Мелита, Мдина, Рабат|Тас-Сильдж|Тас-Сильдж|Гаулос, Виктория",
             "recogitoUID": "42873f63-320d-4701-b083-888732077792",
             "eastons": [
                 "rec1qVvDY9SFiDloi"
@@ -37187,7 +37187,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21137",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, город",
-            "recogitoLabel": "Ноф / Ноф, Mit Rahina",
+            "recogitoLabel": "Мемфис|Мемфис, Мит-Рахина",
             "recogitoUID": "541b9d0f-a1c1-4135-b967-601f02c01e27",
             "eastons": [
                 "reclFQ88DrhoHgKhI"
@@ -37803,7 +37803,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28361",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Макмос | Махмы, Мухмы",
+            "recogitoLabel": "Махмас|Махмас, Мухмас",
             "recogitoUID": "01c92ac6-d5e1-4b75-9e0a-c720fe7f79da",
             "eastons": [
                 "recKD5hdI8VuO1TJ0"
@@ -37889,7 +37889,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/697708",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Миддин (Миддин)",
+            "recogitoLabel": "Миддин|Миддин",
             "recogitoUID": "75b1629a-bc1c-4745-b062-050134917681",
             "eastons": [
                 "recL1pFr6XIZvNI8S"
@@ -37985,7 +37985,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "объект с названием",
             "recogitoComments": "Точка находится не на суше. Она недостаточно точна; вместо нее использовать точку OpenBible.",
-            "recogitoLabel": "Мадиана/Мидиана",
+            "recogitoLabel": "Мадиана/Мадиан",
             "recogitoUID": "d72bcf93-f827-4a83-ba5e-aa504a3a6f05",
             "eastons": [
                 "recsbAIGXpH4fTPVF"
@@ -38124,7 +38124,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
             "recogitoComments": "Logos и OpenBible помещают это место дальше к югу.",
-            "recogitoLabel": "Магдолос / Мигдол/Магдоло, скажи эль-Хейру?",
+            "recogitoLabel": "Магдолос|Мигдол/Магдолос/Магдоло, Телль-эль-Хейр?",
             "recogitoUID": "a757aa8b-fa7c-42f8-8bd4-f6abd97ea36b",
             "eastons": [
                 "reckHjdvmKXDf3aSQ"
@@ -38215,7 +38215,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21166",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "театр, поселение, порт",
-            "recogitoLabel": "Милит (Miletos/Милит, Milet, Balat, Didim)",
+            "recogitoLabel": "Милит|Милетос/Милит, Милет, Балат, Дидим",
             "recogitoUID": "13f47f72-6c31-4b91-bb0a-6af98b7d53bf",
             "eastons": [
                 "rectXH8McY9dspif2"
@@ -38530,7 +38530,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/256866",
             "recogitoStatus": "VERIFIED",
-            "recogitoLabel": "Митилен",
+            "recogitoLabel": "Митилина",
             "recogitoUID": "28b6e459-a982-4048-bb95-b9f6973e6bec",
             "eastons": [
                 "reco0BmAMb7vi0IzQ"
@@ -39421,7 +39421,7 @@
             "recogitoUri": "http://sws.geonames.org/5812604",
             "recogitoStatus": "UNVERIFIED",
             "recogitoComments": "Запись следует переименовать в «Святейшее место»; она дублирует следующую запись.",
-            "recogitoLabel": "Солнечный",
+            "recogitoLabel": "Саннисайд",
             "recogitoUID": "586352f0-2f79-4d22-b612-3eef945675b6",
             "modified": "2026-10-23T04:48:10.000Z",
             "kjvName": "Святейшее",
@@ -39451,7 +39451,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/24997",
             "recogitoStatus": "UNVERIFIED",
             "recogitoComments": "Следует объединить с предыдущей записью.",
-            "recogitoLabel": "Место Сен-Ламберт, Льеж",
+            "recogitoLabel": "Площадь Сен-Ламбер, Льеж|Льеж",
             "recogitoUID": "c5e66314-8b73-42e7-8d24-dcd9da6d19e0",
             "modified": "2026-10-23T04:48:10.000Z",
             "kjvName": "Святейшее место",
@@ -39771,7 +39771,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678147",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "храм",
-            "recogitoLabel": "Гаризеин М. | Гаризеина Монс / Геризим Монс, Гора Геризим",
+            "recogitoLabel": "Гора Гаризеин|Гора Гаризеин/гора Геризим, гора Геризим",
             "recogitoUID": "c8c0ad97-a1ed-4dfa-984b-c74f299f5efb",
             "eastons": [
                 "recntNUrOKNLVZcRw"
@@ -39973,7 +39973,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/41235",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "гора",
-            "recogitoLabel": "Ермон М. Ермон Монс, Иавал аль-Шейх",
+            "recogitoLabel": "Гора Ермон|Гора Ермон, Джабаль-эш-Шейх",
             "recogitoUID": "b0d7c73d-0bce-469b-8c24-f93f09af7a1e",
             "modified": "2026-11-14T17:42:29.000Z",
             "kjvName": "Гора Ермон",
@@ -40034,7 +40034,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
             "recogitoComments": "Город используется как условное местоположение горы.",
-            "recogitoLabel": "Петра (Petra) — Петра, Петра",
+            "recogitoLabel": "Петра|Петра, Петра",
             "recogitoUID": "263886ea-935f-46ed-a627-82ddb9fb73fd",
             "eastons": [
                 "recDhbhCDu9FOG5nR"
@@ -40079,7 +40079,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/697725",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Петра (Petra) — Петра, Петра",
+            "recogitoLabel": "Петра|Петра, Петра",
             "recogitoUID": "26a80f1e-abdb-44c6-8ea9-fbfd6d722ef2",
             "eastons": [
                 "recDV9ZlbaTkBxYkI"
@@ -40644,7 +40644,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "гора",
             "recogitoComments": "То же, что Синай, Хорив и гора Хорив.",
-            "recogitoLabel": "Сина М.",
+            "recogitoLabel": "Гора Синай",
             "recogitoUID": "afbc6dc0-1174-4140-9220-34e163336818",
             "eastons": [
                 "rec2vHQ58ycchYl9u"
@@ -40739,7 +40739,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678419",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "гора",
-            "recogitoLabel": "Табор М. Тебор Монс, гора Тавор",
+            "recogitoLabel": "Гора Фавор|Гора Фавор, гора Тавор",
             "recogitoUID": "656c7726-a045-4a7d-9cb0-699eb0a08ef6",
             "modified": "2026-11-14T17:52:05.000Z",
             "kjvName": "Гора Тавор",
@@ -40886,7 +40886,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "церковь, поселение, храм",
             "recogitoComments": "То же, что Иерусалим.|То же, что Сион; не уверен, что это в точности Иерусалим. В Писании они употребляются как синонимы, но, возможно, Сион следует выделить как отдельное место, поскольку Иерусалим простирался также на Мориа (храмовую гору).",
-            "recogitoLabel": "Иерусалим/Иеросолима/Кол. Aelia Capitolina | Иерусалим / Иеросолима / Кол. Аэлия Капитолина, Иерусалим",
+            "recogitoLabel": "Иерусалим/Иеросолима/колония Элия Капитолина|Иерусалим/Иеросолима/колония Элия Капитолина, Иерусалим",
             "recogitoUID": "1bb074b2-fcda-44bc-95e8-e0998c42a879",
             "eastons": [
                 "recZxZ4LLDtezvPJT"
@@ -40981,7 +40981,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21455",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Мира (Мира, Myra, Demre)",
+            "recogitoLabel": "Мира|Мира, Демре",
             "recogitoUID": "e8d83c12-3cd5-46dc-acb9-4e5af2670814",
             "eastons": [
                 "recWNoyDOEXhUWVDO"
@@ -41662,7 +41662,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/22899",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Назарет / Назарет, Назарет",
+            "recogitoLabel": "Назарет|Назарет, Назарет",
             "recogitoUID": "1f7f2866-4113-4a79-85aa-9812b95aa99b",
             "eastons": [
                 "recIblkI6GS90sPa8"
@@ -41886,7 +41886,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21145",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "церковь",
-            "recogitoLabel": "Нево Монс / Нево Mons",
+            "recogitoLabel": "Гора Нево|Гора Нево, гора Нево",
             "recogitoUID": "e3f2147c-12ef-4427-b26a-59aef902553c",
             "eastons": [
                 "reclNCzFbLX8lxkNu"
@@ -41931,7 +41931,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/697721",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "церковь",
-            "recogitoLabel": "Нево Монс / Нево Mons",
+            "recogitoLabel": "Гора Нево|Гора Нево, гора Нево",
             "recogitoUID": "80e4f65f-d758-4afa-86c9-bb8b27b606d3",
             "eastons": [
                 "recLEICpFVpJumMSV"
@@ -42439,7 +42439,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/727172",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "река",
-            "recogitoLabel": "Нилус (река)",
+            "recogitoLabel": "Нил (река)",
             "recogitoUID": "d1411187-068d-4be4-993c-7dcf6dcb6385",
             "eastons": [
                 "rec7Gxjk3I7pxejMi"
@@ -42628,7 +42628,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/874621",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Ниневия/Нинос | Наби Юнус | Ниневия/Нинос, Куйюнцзик, Мосул",
+            "recogitoLabel": "Ниневия/Нинос|Наби-Юнус|Ниневия/Нинос, Куюнджик, Мосул",
             "recogitoUID": "41dceada-bd4e-4688-8476-c3bfde786e76",
             "eastons": [
                 "recdz09xGZFllAjk5"
@@ -42992,7 +42992,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/967060256",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "укрепление",
-            "recogitoLabel": "Milecastle 59 (Старая стена) — Milecastles 59, Старая стена",
+            "recogitoLabel": "Малый форт № 59 (Олд-Уолл)|Малый форт № 59, Олд-Уолл",
             "recogitoUID": "327c30ba-d4a0-44f2-99c9-e19286ad2eea",
             "eastons": [
                 "recSQfsPe5VMQHMCO"
@@ -43041,7 +43041,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/599943",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "мыс",
-            "recogitoLabel": "Sounion Pr. | Sounion, on Paros | Soun Union Pr.",
+            "recogitoLabel": "Мыс Сунион|Мыс Сунион, на Паросе|Мыс Сунион, на Паросе",
             "recogitoUID": "23495a16-b2fd-4bb0-9e5b-612a191b7f27",
             "eastons": [
                 "rec48IQIvHWXVQuvR"
@@ -43267,7 +43267,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/284559",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Ац айба",
+            "recogitoLabel": "Ат-Тайба",
             "recogitoUID": "a36cdc83-9972-4c5e-9597-89182656cdfe",
             "modified": "2026-11-14T17:53:17.000Z",
             "kjvName": "Офра",
@@ -43310,7 +43310,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/284559",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Ац айба",
+            "recogitoLabel": "Ат-Тайба",
             "recogitoUID": "b07d3a89-0a0b-4abe-8816-2f204690b7a9",
             "eastons": [
                 "recoJyEzlP1SnACNH"
@@ -43557,7 +43557,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/22716",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "(Неа) Паф | (Палай) Паф | Палайпафос / Паф / Паф, Куклия | Неа Паф/ Паф",
+            "recogitoLabel": "(Новый) Паф|(Старый) Паф|Палеопафос/Паф/Палефатус, Куклия|Неа-Пафос/Паф/Бафо, Като-Пафос",
             "recogitoUID": "8821f010-915e-4c5a-832c-7bc7039d8d2c",
             "eastons": [
                 "recLtKNfIRSL0SqDF"
@@ -43657,7 +43657,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/23395",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Фаран, Фаран, Фейран",
+            "recogitoLabel": "Фаран|Фаран, Фейран",
             "recogitoUID": "405d01be-d66e-49cb-b956-eb87f0ce2f31",
             "eastons": [
                 "recTFNpqE8MJLsWao"
@@ -43804,7 +43804,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21460",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "архитектурный комплекс, порт, городские ворота, акведук, поселение",
-            "recogitoLabel": "Патара/Арсиноэ | Патара/ Арсиноэ, Гелемиш",
+            "recogitoLabel": "Патара/Арсиноэ|Патара/Арсиноэ, Гелемиш",
             "recogitoUID": "0b8bb2b1-fbb0-48dd-ba2a-9a76de56863b",
             "eastons": [
                 "rec1cgy6XsJnWlitq"
@@ -43895,7 +43895,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/599871",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Патмос / Патмос Ins., Патмос/ Патмос",
+            "recogitoLabel": "Патмос|Остров Патмос, Патмос|Патмос, на Патмосе",
             "recogitoUID": "5a6b6820-58d9-43f7-b383-2294855e8a21",
             "eastons": [
                 "recNI133VHD7DbVb4"
@@ -44073,7 +44073,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/727192",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "театр, поселение, укрепление, порт",
-            "recogitoLabel": "Син / Син, скажите эль-Фараме",
+            "recogitoLabel": "Пелусий|Пелусий/Пелусиум, Телль-эль-Фарама",
             "recogitoUID": "e3afc706-159a-44c8-b1d4-b68b60b6eb58",
             "eastons": [
                 "rec2bi3X3AzzhoWjq"
@@ -44328,7 +44328,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21450",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "театр, поселение, стадион",
-            "recogitoLabel": "Перж, Перж, Аксу",
+            "recogitoLabel": "Перга|Перга, Аксу",
             "recogitoUID": "bd5e98cf-cf28-46c3-a645-9c1b3d1c1fd8",
             "eastons": [
                 "recDmfbAyhH7cGEtY"
@@ -44382,7 +44382,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/550812",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "театр, святилище, поселение, храм",
-            "recogitoLabel": "Пергам / Пергам, Бергама, Измир",
+            "recogitoLabel": "Пергам|Пергам/Пергамум, Бергама, Измир",
             "recogitoUID": "ede4afc9-00d6-4843-8f57-4a4163243d42",
             "eastons": [
                 "recbkIApV5YCvdCDa"
@@ -44627,7 +44627,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678334",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "область",
-            "recogitoLabel": "Финикийский",
+            "recogitoLabel": "Финикия",
             "recogitoUID": "617a91c8-06c6-4840-9f2b-695ac9b3a6cb",
             "eastons": [
                 "recgzCM7nZwFMEl5j"
@@ -44727,7 +44727,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21892",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "театр, поселение",
-            "recogitoLabel": "Кренидес/Филиппы/Кол. Августа Юлия Филиппенис | Филиппы/Кренидес/Кол. Августа Юлия Филиппенисис, Кренид",
+            "recogitoLabel": "Крениды/Филиппы/колония Августа Юлия Филиппенсис|Филиппы/Крениды/колония Августа Юлия Филиппенсис, Крениды",
             "recogitoUID": "70909d3c-f845-47a1-adb7-e04befa60f04",
             "eastons": [
                 "rec93keMY9ZqVjXtH"
@@ -44973,7 +44973,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/658511",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "арка, памятник",
-            "recogitoLabel": "Кодригай, «Столпы Иона», Сарысеки",
+            "recogitoLabel": "Кодригай|Кодригай, «Столпы Ионы», Сарысеки",
             "recogitoUID": "e588ea1e-b175-43cd-8cbf-2900cdfd6658",
             "modified": "2026-11-14T17:53:59.000Z",
             "kjvName": "Притвор из столбов",
@@ -45185,7 +45185,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/727124",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Герунполис / Патумос / Пифом, Телль-эль-Масхута",
+            "recogitoLabel": "Героонполь|Патумос/Пифом, Телль-эль-Масхута",
             "recogitoUID": "a32b3278-b3e1-4042-9171-e108161d2a3d",
             "eastons": [
                 "recLmnehdGtMlYgsT"
@@ -45229,7 +45229,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/24997",
             "recogitoStatus": "UNVERIFIED",
             "recogitoComments": "То же, что Голгофа, Череп и Место Черепа.",
-            "recogitoLabel": "Место Сен-Ламберт, Льеж",
+            "recogitoLabel": "Площадь Сен-Ламбер, Льеж|Льеж",
             "recogitoUID": "bc471305-ecd3-40b7-bc88-4b4d84512a89",
             "modified": "2026-11-26T03:06:03.000Z",
             "kjvName": "Место черепа",
@@ -45271,7 +45271,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/24997",
             "recogitoStatus": "UNVERIFIED",
             "recogitoComments": "То же, что Голгофа и Череп.",
-            "recogitoLabel": "Место Сен-Ламберт, Льеж",
+            "recogitoLabel": "Площадь Сен-Ламбер, Льеж|Льеж",
             "recogitoUID": "6a36cebd-bbc7-4ff2-b483-03211ab0d4e1",
             "modified": "2026-11-26T03:06:03.000Z",
             "kjvName": "Место черепа",
@@ -45474,7 +45474,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/2640102",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Бассейн",
+            "recogitoLabel": "Пул",
             "recogitoUID": "8ac5a13a-fe3c-41a8-9524-5639a5586dbb",
             "modified": "2026-11-26T03:06:03.000Z",
             "kjvName": "Царский водоем",
@@ -45516,7 +45516,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/2640102",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Бассейн",
+            "recogitoLabel": "Пул",
             "recogitoUID": "be8c87de-442c-481d-8521-66327d8aabca",
             "eastons": [
                 "recvTbCGhTFWixBv3"
@@ -45603,7 +45603,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21662",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, храм",
-            "recogitoLabel": "Ake/Птолемаис | Ake/ Ptolemaies, Acre",
+            "recogitoLabel": "Акка/Птолемаида|Акка/Птолемаида, Акка",
             "recogitoUID": "c280f34c-46b7-448e-a282-9cb74f8fff45",
             "eastons": [
                 "rec7CrVzS8RwX3Mep"
@@ -45739,7 +45739,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/2246606",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Щекотать",
+            "recogitoLabel": "Пу (Pout)",
             "recogitoUID": "de4312b9-1fee-4cb4-acf6-e83187975361",
             "eastons": [
                 "rectEUHGYqQw4pEVK"
@@ -45788,7 +45788,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/16721",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "амфитеатр, поселение, архитектурный комплекс, стадион",
-            "recogitoLabel": "Dikaiarcheia/Путеол |Путеол/Dikaiarcheya, Pozzuoli",
+            "recogitoLabel": "Дикеархия/Путеолы|Путеолы/Дикеархия, Поццуоли",
             "recogitoUID": "d3b5a6c3-0e6d-493b-a108-06b16b75defc",
             "eastons": [
                 "recSKzeNuM2D220w3"
@@ -46335,7 +46335,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
             "recogitoComments": "Местоположение отличается от данных Logos и OpenBible, однако альтернативное название совпадает.",
-            "recogitoLabel": "Рамафаим/Ариматхайя | Раматайм/Ариматия, Рентис",
+            "recogitoLabel": "Рамафаим/Аримафея|Рамафаим/Аримафея, Рентис",
             "recogitoUID": "6a883c6f-586f-4d3a-9df9-81502c735ebb",
             "eastons": [
                 "recBz4Lbnij0G7HY0"
@@ -46858,7 +46858,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/39290",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "открытая вода",
-            "recogitoLabel": "Арабский Синус/Эритр(аэум/Рубрум Маре)",
+            "recogitoLabel": "Аравийский залив/Эритрейское море/Красное море",
             "recogitoUID": "8934a32d-2c7c-45ba-8bc9-0af4dea7c9ca",
             "eastons": [
                 "rectOXLouaNr2fjc3"
@@ -47160,7 +47160,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/109193",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "вилла",
-            "recogitoLabel": "Нирхаарен-Рекем | Нирхарен, Рекем",
+            "recogitoLabel": "Нерхарен-Рекем|Нерхарен, Рекем",
             "recogitoUID": "8d2b408c-ae9d-4bcb-a8da-7550918a6627",
             "eastons": [
                 "recVB6HmXk8Yuirbz"
@@ -47292,7 +47292,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/746805",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "церковь",
-            "recogitoLabel": "Рефидим | Rephidm, Джебель Тахуна",
+            "recogitoLabel": "Рефидим|Рефидим, Джебель-Тахуна",
             "recogitoUID": "2e0f867e-0ed9-4970-a3d2-209c461f393f",
             "eastons": [
                 "recpLHmhzFodixt2x"
@@ -47486,7 +47486,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/16556",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "святилище, поселение, архитектурный комплекс",
-            "recogitoLabel": "Район сакра Гризо-Лабоксетта, Реджо ди Калабрия | Регион / Регион | Региона / Региум / Регий, Реджио ди Калабрия | Реджо Калабрия",
+            "recogitoLabel": "Священный участок Гризо-Лабоччетта, Реджо-ди-Калабрия|Регий/Регий|Регий/Регий, Реджо-ди-Калабрия|Реджо-Калабрия",
             "recogitoUID": "23947625-3d4f-4176-a624-fd5a9858644e",
             "eastons": [
                 "rec3NLDi64ZRcFP7G"
@@ -47541,7 +47541,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/22218",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "остров, поселение, храм, стадион",
-            "recogitoLabel": "Kamiros |Аполлон Эретимиос, T. | Ialysos | Ialysus / Ialysos, Trianda, Ialysos → Линдос / Линдос, Линдос | Аполлон Эретимиос, Аполлон Эрэтимиос | Родос (остров) | Родос | Родоз | Родос, Родос | Камирос / Камирус, Камирос, Калаварда",
+            "recogitoLabel": "Камирос|Храм Аполлона Эретимиоса|Иалисос|Иалисус/Иалисос, Трианда, Иалисос|Линдос|Линдос/Линдус, Линдос|Аполлон Эретимиос, Аполлон Эретимиос|Родос (остров)|Остров Родос, Родос|Родос|Родос, Родос|Камирос/Камирус, Камирос, Калаварда",
             "recogitoUID": "7aaed972-6267-4271-9b0b-afdee3f9f023",
             "eastons": [
                 "recGp0tXjpRbA5xqN"
@@ -48173,7 +48173,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/716642",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "остров",
-            "recogitoLabel": "Тиндарейои (острова) | Tyndareioi Inss., Ишайла рокс",
+            "recogitoLabel": "Тиндареи (острова)|Острова Тиндареи, скалы Ишайла",
             "recogitoUID": "efe8c469-ec95-4837-a647-f5f3701df5a1",
             "modified": "2026-11-25T03:20:34.000Z",
             "kjvName": "Скалы диких коз",
@@ -48269,7 +48269,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/1438",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, город",
-            "recogitoLabel": "Рома (Roma) — Рим (Roma), Рим",
+            "recogitoLabel": "Рим|Рим, Рим|Рим",
             "recogitoUID": "ca566ff5-f56a-4c84-9b18-63b1eec55b15",
             "eastons": [
                 "rec7Qv4zXq0cJXt03"
@@ -48357,7 +48357,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/71273",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Саухар",
+            "recogitoLabel": "Сахар",
             "recogitoUID": "c37848fe-8242-4840-8486-c67a0da53f3c",
             "modified": "2026-11-25T03:21:01.000Z",
             "kjvName": "Сахар",
@@ -48396,7 +48396,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21562",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Саламис/Констанция | Саламис / Констанция, Саламис, Фамагуста",
+            "recogitoLabel": "Саламис/Константия|Саламис/Константия, Саламис, Фамагуста",
             "recogitoUID": "bc59d4bf-2c2b-477f-b2b2-e5f735f9af8c",
             "eastons": [
                 "rec12J7y3VcSDD2I6"
@@ -48542,7 +48542,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/412800",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Шабах как Салим",
+            "recogitoLabel": "Сабах-ас-Салим",
             "recogitoUID": "ab44b5d3-9669-4048-86ef-7a8941b2a3c3",
             "eastons": [
                 "recp2nGBurfD8I0yu"
@@ -48590,7 +48590,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/31060",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Салмоне | Салмон, у источника Lestinitsa",
+            "recogitoLabel": "Салмоне|Салмоне, у источника Лестиница",
             "recogitoUID": "ecf22b66-e28d-46fa-94be-ea0c4175ba08",
             "eastons": [
                 "recgoGedSodYu1GXy"
@@ -48639,7 +48639,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/3110983",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "соль",
+            "recogitoLabel": "Салт",
             "recogitoUID": "1943d83f-f553-48e0-bbd4-21af56be9d20",
             "eastons": [
                 "recFsfeoP7mWqmPyW"
@@ -48693,7 +48693,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/697709",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "озеро",
-            "recogitoLabel": "Мортуум Маре/Асфальтит L.",
+            "recogitoLabel": "Мертвое море/Асфальтовое озеро",
             "recogitoUID": "a8f13f59-889b-4d7b-a09c-4ab62768a1ad",
             "eastons": [
                 "reclMLJGoNrbuzjh7"
@@ -48977,7 +48977,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/41142",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "остров, святилище, поселение, храм",
-            "recogitoLabel": "Самос | Самос | Остров (остров) | Самос Ins. / Самос Ins., Самос | Самос | Гераион | Гераон, Гераион",
+            "recogitoLabel": "Самос|Самос (остров)|Остров Самос/остров Самус, Самос|Самос, Самос|Герайон|Герайон, Герайон",
             "recogitoUID": "f1d0b1a2-b366-4698-a610-ba743b6e6fe8",
             "eastons": [
                 "recPIfQ3YL4Z7Oujh"
@@ -49026,7 +49026,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/22854",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "остров, святилище, поселение, храм",
-            "recogitoLabel": "Самофракия (остров) | Мегалой Теой, Т. | Мегалой Теой, T. | Меголой Теой, Палеаполи | Самофракия | Самофракия, Палаеаполий, Камариитисса | Самофрагменты Ins., Самофракия",
+            "recogitoLabel": "Самофракия (остров)|Храм Великих богов|Храм Великих богов|Великие боги, Палеаполи|Самофракия|Самофракия, Палеаполи, Камариотисса|Остров Самофракия, Самофракия",
             "recogitoUID": "6d653691-233f-4b2d-a134-e8e9ce4c8fba",
             "eastons": [
                 "recsuWxjxfyMwx1bv"
@@ -49117,7 +49117,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/550867",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Сардис/Гайд? / Сардис/Хайд? /Сардис/Гайде?",
+            "recogitoLabel": "Сардис/Хида?|Сардис/Хида?, Сарт",
             "recogitoUID": "93a0c45c-3ddd-4850-9b2f-69dfbd8b13fc",
             "eastons": [
                 "recKCKGeRlzag3PPo"
@@ -49334,7 +49334,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678430",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "озеро, внутренние воды",
-            "recogitoLabel": "Тибериадис Маре/Геннесар Лакус",
+            "recogitoLabel": "Тивериадское море/Геннисаретское озеро",
             "recogitoUID": "e73b049c-bc0d-447a-8fe4-72f9870ef058",
             "eastons": [
                 "recQR8aKnVLfyB7sm"
@@ -49465,7 +49465,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/589716",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "гора",
-            "recogitoLabel": "Asterousia M. | AsterousIA Mons, Asterousa",
+            "recogitoLabel": "Гора Астерусия|Гора Астерусия, Астерусия",
             "recogitoUID": "34ef8dc9-48cb-4e3a-83b9-72b1f698c1dc",
             "modified": "2026-11-14T17:44:22.000Z",
             "kjvName": "Море равнины",
@@ -49509,7 +49509,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678430",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "озеро, внутренние воды",
-            "recogitoLabel": "Тибериадис Маре/Геннесар Лакус",
+            "recogitoLabel": "Тивериадское море/Геннисаретское озеро",
             "recogitoUID": "2fc33212-bbe9-4ecb-9e91-5ada62b11360",
             "modified": "2026-11-14T17:52:42.000Z",
             "kjvName": "Тивериадское море",
@@ -49674,7 +49674,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/433094",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "вилла",
-            "recogitoLabel": "С. Рокко. Рокко",
+            "recogitoLabel": "Сан-Рокко|Сан-Рокко",
             "recogitoUID": "601ca517-0977-4f31-85a7-473dfc0178ec",
             "eastons": [
                 "recgyMVX5aKxgVJRK"
@@ -49938,7 +49938,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21501",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, порт",
-            "recogitoLabel": "Hydatos Potamoi/Seleukeia Pieria |Seleukia PierIA/HydatosPotamoi, Çevlik",
+            "recogitoLabel": "Гидатос-Потамой/Селевкия-Пиерия|Селевкия-Пиерия/Гидатос-Потамой, Чевлик",
             "recogitoUID": "236e2eb5-1572-4895-b3ff-5d126e86a404",
             "eastons": [
                 "recMzCw5B07URnfBD"
@@ -51254,7 +51254,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/1256343",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Сифор",
+            "recogitoLabel": "Сихор",
             "recogitoUID": "41e69734-9dca-40c1-848a-9384e781700b",
             "eastons": [
                 "recDvjSlDL0Rg7wd9"
@@ -51408,7 +51408,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/3488540",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Силоа",
+            "recogitoLabel": "Силоах",
             "recogitoUID": "574650fc-c9ab-4c4d-a410-f0c98c60cd0c",
             "modified": "2026-11-24T21:26:46.000Z",
             "kjvName": "Силоам",
@@ -51478,7 +51478,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28376",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Сило, Шило, Хирбет Сейлун",
+            "recogitoLabel": "Сило|Сило, Шило, Хирбет-Сейлун",
             "recogitoUID": "fe287cc5-6262-4b28-8b53-85d4500cc06a",
             "eastons": [
                 "recrCDMhdfx2e3hv0"
@@ -51521,7 +51521,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678392",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Шимрон/Симонияс | Шимрон / Симонияс, Хирбет Семмуние",
+            "recogitoLabel": "Шимрон/Симония|Шимрон/Симония, Хирбет-Семмуние",
             "recogitoUID": "025fdd70-9a3f-4e87-8773-7714c41d7cfd",
             "eastons": [
                 "rec7wkLoIyi29dJuY"
@@ -51993,7 +51993,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21115",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Сидон/Кол. Аурелия Пиа / Сидон / Кол. Аурелия Пия, Саида (Сидон)",
+            "recogitoLabel": "Сидон/колония Аврелия Пиа|Сидон/колония Аврелия Пиа, Сайда (Сидон)",
             "recogitoUID": "8361b015-5046-4c78-bce8-773a93bb30f0",
             "modified": "2026-11-14T17:49:31.000Z",
             "kjvName": "Зидон",
@@ -52069,7 +52069,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21115",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Сидон/Кол. Аурелия Пиа / Сидон / Кол. Аурелия Пия, Саида (Сидон)",
+            "recogitoLabel": "Сидон/колония Аврелия Пиа|Сидон/колония Аврелия Пиа, Сайда (Сидон)",
             "recogitoUID": "f363a5b7-f626-4740-85e0-0a8cad7800c6",
             "eastons": [
                 "recApbNiYmak8tndL"
@@ -52125,7 +52125,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21115",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Сидон/Кол. Аурелия Пиа / Сидон / Кол. Аурелия Пия, Саида (Сидон)",
+            "recogitoLabel": "Сидон/колония Аврелия Пиа|Сидон/колония Аврелия Пиа, Сайда (Сидон)",
             "recogitoUID": "ecf9692b-8d40-4968-a000-86bc6d5e8818",
             "modified": "2026-11-14T17:54:35.000Z",
             "kjvName": "Зидон",
@@ -52214,7 +52214,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/4131116",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Силоам Спрингс",
+            "recogitoLabel": "Источники Силоама",
             "recogitoUID": "71f07a2b-50c9-46c5-995e-f778f8f2eb4a",
             "eastons": [
                 "recj6E9c7GaXJVMhJ"
@@ -52273,7 +52273,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/668373",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Син? — Син? — Сэн? — Синь?",
+            "recogitoLabel": "Син?|Син?, Чин",
             "recogitoUID": "3aaa626e-3357-43a0-8349-15d6cf9527ad",
             "eastons": [
                 "recwOLwF6JsBHm4EQ"
@@ -52588,7 +52588,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/550893",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Смирна/Евридикея | Смирна / Евридикеи, Измир",
+            "recogitoLabel": "Смирна/Эвридикея|Смирна/Эвридикея, Измир",
             "recogitoUID": "a67c8959-95b8-41ff-b587-a27de27a22bc",
             "eastons": [
                 "reckDQYESjSBJyzPD"
@@ -52884,7 +52884,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/3337406",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "южный",
+            "recogitoLabel": "Юг",
             "recogitoUID": "c4200417-78a1-4a14-838d-2e63ba510279",
             "modified": "2026-11-26T03:29:31.000Z",
             "kjvName": "Юг",
@@ -53242,7 +53242,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/22221",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Шушан/Селевкия ад Елаэум |Шушан/Шуша/Суса/Селевкия ад Елаеум/Шуш-и ер-Кар, Шуш",
+            "recogitoLabel": "Сузы/Селевкия на Эвлее|Шушан/Шуша/Сузы/Селевкия на Эвлее/Шуш-и-эр-Кар, Шуш",
             "recogitoUID": "624bf0d6-9d2d-48d5-9bb1-ad0cba8312fa",
             "eastons": [
                 "recKaEibkV7EHSEli"
@@ -53343,7 +53343,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/786123",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Элефантин | Сиене | Сиена, Асуан | Элефант, Гезирет Ассуан",
+            "recogitoLabel": "Элефантина|Сиена|Сиена, Асуан|Элефантина, Гезирет-Асуан",
             "recogitoUID": "a1d65ade-68c4-429d-ae4a-7ec24cfe095d",
             "eastons": [
                 "rec0OioHMI0b7qail"
@@ -53391,7 +53391,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/16570",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Сиракузы / Сиракузы | Сиракузы/ Сиракузы, Сиракузы",
+            "recogitoLabel": "Сиракузы/Сиракусы|Сиракузы/Сиракусы, Сиракуза|Сиракуза",
             "recogitoUID": "82e40746-87d4-4c8f-b2e1-01f8d2bf2f24",
             "eastons": [
                 "recxBLFpkGU4xsujl"
@@ -53559,7 +53559,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/344491",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "открытая вода",
-            "recogitoLabel": "Сиртис Майор",
+            "recogitoLabel": "Большой Сирт",
             "recogitoUID": "8df57fb9-1c00-48ee-93da-a7d0ca0ea838",
             "eastons": [
                 "recN1n2CQYpjiR75k"
@@ -53614,7 +53614,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28298",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Та'анах / Tha'anach, Tell Ti'innik",
+            "recogitoLabel": "Таанах|Таанах, Телль-Тиинник",
             "recogitoUID": "552c897a-c924-43f8-863a-f471f0e2dac7",
             "eastons": [
                 "reciD1ZcFXZhYJxvQ"
@@ -53779,7 +53779,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/43281",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "гора",
-            "recogitoLabel": "Табор М. Тебор Монс, гора Тавор",
+            "recogitoLabel": "Гора Фавор|Гора Фавор, гора Тавор",
             "recogitoUID": "98e94ce6-7ffc-43b7-8e19-b40aa7f453e2",
             "eastons": [
                 "recZEloz5mF5v7Wi6"
@@ -54025,7 +54025,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/79704",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "река",
-            "recogitoLabel": "Тамарос (река) / Тамарос / Тамарис, Тамарь",
+            "recogitoLabel": "Тамарос (река)|Тамарос/Тамарис, Тамар",
             "recogitoUID": "18419404-ed6f-44f5-9e56-a8e00596813c",
             "modified": "2026-11-24T21:26:35.000Z",
             "kjvName": "Тадмор",
@@ -54069,7 +54069,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/79704",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "река",
-            "recogitoLabel": "Тамарос (река) / Тамарос / Тамарис, Тамарь",
+            "recogitoLabel": "Тамарос (река)|Тамарос/Тамарис, Тамар",
             "recogitoUID": "518e9189-f7f2-4a3b-ac4e-32c88436f6db",
             "modified": "2026-11-25T03:20:17.000Z",
             "kjvName": "Тамар",
@@ -54291,7 +54291,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21245",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Тарс/Антиохия ad Cydnum | Тарс /Антиоха ad Cydnu, Гезлю Куле",
+            "recogitoLabel": "Тарс/Антиохия на Кидне|Тарс/Антиохия на Кидне, Гезлю-Куле",
             "recogitoUID": "6b57ce6e-e3e0-4c54-94ed-8aba39ee9cd0",
             "eastons": [
                 "rec1mutqZBXZbM9MT"
@@ -54385,7 +54385,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28382",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Thekoa | Thekoa, Khirbet et Tuqu",
+            "recogitoLabel": "Фекоа|Фекоа, Хирбет-эт-Туку",
             "recogitoUID": "e5e4810c-0f5e-4bcd-afc2-81cada78fa1e",
             "eastons": [
                 "rec2rGa4fFxVuHM8B"
@@ -54431,7 +54431,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/464208933",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Туль вив",
+            "recogitoLabel": "Тель-Авив",
             "recogitoUID": "de8e185a-126f-428c-a814-a8b1f4978151",
             "eastons": [
                 "recIOHAvLVUebSyFJ"
@@ -54789,7 +54789,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/541138",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "святилище, поселение",
-            "recogitoLabel": "Тебай / Тебай | Кабейрион | Кабейрион, Кабейрий | Тебай, Тива",
+            "recogitoLabel": "Фивы/Фивы|Кабейрион|Кабейрион, Кабейрион|Фивы, Тива",
             "recogitoUID": "2e588de9-cda3-4c76-9373-2ea060e03ed3",
             "modified": "2026-11-25T03:05:06.000Z",
             "kjvName": "Но",
@@ -54905,7 +54905,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/17068",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "храм, гробница, арка, церковь, поселение, купальня",
-            "recogitoLabel": "Фессалоника — Фессалоники, Thesselonica, Салоники",
+            "recogitoLabel": "Фессалоника|Фессалоника, Салоники",
             "recogitoUID": "f08afa91-faa5-44d9-b828-26d32180e361",
             "eastons": [
                 "reckGjZhwmNW0VPuu"
@@ -55003,7 +55003,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/739470591",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "архитектурный комплекс",
-            "recogitoLabel": "Престол зал во Дворце Миноса",
+            "recogitoLabel": "Тронный зал во дворце Миноса",
             "recogitoUID": "b206b5b9-aaa1-4678-adc4-61414f9da466",
             "modified": "2026-11-14T17:45:36.000Z",
             "kjvName": "Притвор для престола",
@@ -55047,7 +55047,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21159",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Тиатейра | Тиатеира, Ахисар",
+            "recogitoLabel": "Фиатира|Фиатира, Акхисар",
             "recogitoUID": "55ccecfc-c496-4f21-b8a9-bb9e4ba039cf",
             "eastons": [
                 "rec10PjBvme6b0xpq"
@@ -55179,7 +55179,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/874545",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение, река",
-            "recogitoLabel": "Кентриты/Хиддекель/Цирмы",
+            "recogitoLabel": "Кентрит/Тигр/Зирмас",
             "recogitoUID": "91faad7a-5e04-468d-ae30-9218fdceb938",
             "eastons": [
                 "recj5e0u6ycm0Nvpm"
@@ -55272,7 +55272,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/746825",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "рудник",
-            "recogitoLabel": "Тимнафа (Тимнафа)",
+            "recogitoLabel": "Тимнафа|Тимнафа",
             "recogitoUID": "eb684dc4-e8be-48cd-a8e2-0714cef4d42b",
             "eastons": [
                 "recB3j8us3k5DktMZ"
@@ -55698,7 +55698,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/250198",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Ац афила",
+            "recogitoLabel": "Ат-Тафила",
             "recogitoUID": "b597792f-22a6-491d-b4f7-d2c2f1652a34",
             "eastons": [
                 "rec2YYBHQLWdal1Ap"
@@ -55924,7 +55924,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678434",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "объект с названием",
-            "recogitoLabel": "Трахон (ит)",
+            "recogitoLabel": "Трахон(итида)",
             "recogitoUID": "3cdc9f4e-e2e1-438d-b630-6f3cb14b890f",
             "eastons": [
                 "recuwPWJglEABxxnC"
@@ -55975,7 +55975,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21154",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Антигония/(Кол. Августа) Александрия Троаз |Антигония/(Кол. Августа) Александрия Троаз, Далаянкой",
+            "recogitoLabel": "Антигония/(колония Августа) Александрия Троада|Антигония/(колония Августа) Александрия Троада, Дальянкей",
             "recogitoUID": "7b031841-dc1b-4587-b4d3-37545bdf9d29",
             "eastons": [
                 "recdIxhlOBkxBWXjF"
@@ -56030,7 +56030,7 @@
             "recogitoUri": "https://pleiades.stoa.org/places/599991",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "мыс, выступ берега",
-            "recogitoLabel": "Дипбурну (Dip Burnu: турецкий, 1900 - 2099), Трогилия Ора (Trogilia (ora): латынь, 30 до н.э. - 300 н.э), TRρωγίλιον (Trogillion: древнегреческий, неопределенный диапазон дат), TRωγγύλιοNS κρον (Тронгилион акрон: древнегр., 30 до нашей эры - 300 н, TRρογίλίος κα (Troyilios akra: древнегрец, 30 до Р.э. – 300 н. э.)",
+            "recogitoLabel": "Дипбурну (Dip Burnu: турецкий, 1900–2099 гг. н. э.), Trogilia ora (Trogilia (ora): латинский, 30 г. до н. э. – 300 г. н. э.), Τρωγίλιον (Trogilion: древнегреческий, период не указан), Τρωγγύλιον ἄκρον (Trongylion akron: древнегреческий, 30 г. до н. э. – 300 г. н. э.), Τρωγίλιος ἄκρα (Troyilios akra: древнегреческий, 30 г. до н. э. – 300 г. н. э.)",
             "recogitoUID": "f2fc5e8c-4d14-4a1d-8a00-b33fc834fd6f",
             "eastons": [
                 "recOQpig13F6Uy1DN"
@@ -56166,7 +56166,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21116",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "цирк, поселение",
-            "recogitoLabel": "Тайрус/Кол. Септимия Севера (Septimia Severa) — Тирус/Кол. Септимия Севера, Тира (Тайрус)",
+            "recogitoLabel": "Тир/колония Септимия Севера|Тир/колония Септимия Севера, Тир (Tyrus)",
             "recogitoUID": "00479afc-7d07-4fea-b777-2a7f8690ffbb",
             "eastons": [
                 "recjAb0vQR17Yk2Tg"
@@ -56422,7 +56422,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, город, храм",
             "recogitoComments": "Следует добавить альтернативное название «Ур халдеев».",
-            "recogitoLabel": "Ур(i) | Ури/Ур, Tell Muqayyar",
+            "recogitoLabel": "Ур(и)|Ури/Ур, Телль-Мукайяр",
             "recogitoUID": "9cc72ca8-87d7-43b7-b0c8-c3e97992a96f",
             "eastons": [
                 "rectLfuCuL0GQIPjl"
@@ -57084,7 +57084,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/687917",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Иерихон / Hierichous, Иерихон",
+            "recogitoLabel": "Иерихун|Иерихун, Иерихон",
             "recogitoUID": "628da31c-5f04-4aa4-b967-e37ba889e722",
             "modified": "2026-11-14T17:50:12.000Z",
             "kjvName": "Долина Иерихона",
@@ -57792,7 +57792,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/190648274",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "архитектурный комплекс",
-            "recogitoLabel": "Западные ворота Аполлонии",
+            "recogitoLabel": "Так называемые западные ворота Аполлонии",
             "recogitoUID": "271f81b7-389c-4d69-897e-bdb28babf9e6",
             "eastons": [
                 "recaojSMjGlIWToZA"
@@ -57967,7 +57967,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678452",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoLabel": "Ирон | Ирон, Yarun",
+            "recogitoLabel": "Ирон|Ирон, Ярун",
             "recogitoUID": "c2e20cb5-eb0d-41e7-8214-5688b3065a4f",
             "modified": "2026-11-14T17:55:49.000Z",
             "kjvName": "Ирон",
@@ -58636,7 +58636,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/5377985",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoLabel": "Нортхард",
+            "recogitoLabel": "Нортридж",
             "recogitoUID": "18e7b36f-3188-4b61-9acc-cb5c02b9882c",
             "modified": "2026-11-14T17:52:42.000Z",
             "kjvName": "Целцах",
@@ -58827,7 +58827,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/697766",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "река",
-            "recogitoLabel": "Зеред (река)",
+            "recogitoLabel": "Заред (река)",
             "recogitoUID": "662ef9a0-e4a5-4928-bb58-18889bedd45d",
             "eastons": [
                 "recdmsfzMP6eSIEtq"
@@ -59400,7 +59400,7 @@
             "recogitoStatus": "VERIFIED",
             "recogitoType": "церковь, поселение, храм",
             "recogitoComments": "То же, что Иерусалим.|Как указано в комментарии к горе Сион, она не охватывает весь Иерусалим. Поэтому, возможно, неверно считать ее полным синонимом Иерусалима (ведь существует также гора Мориа). Почти всегда это обозначение самого Иерусалима, а не собственно горы.",
-            "recogitoLabel": "Иерусалим/Иеросолима/Кол. Aelia Capitolina | Иерусалим / Иеросолима / Кол. Аэлия Капитолина, Иерусалим",
+            "recogitoLabel": "Иерусалим/Иеросолима/колония Элия Капитолина|Иерусалим/Иеросолима/колония Элия Капитолина, Иерусалим",
             "recogitoUID": "36d57469-266e-4688-b8ff-75602394dbf8",
             "eastons": [
                 "recZxZ4LLDtezvPJT"
@@ -59663,7 +59663,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/462410",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "современное поселение, поселение",
-            "recogitoLabel": "Pan(h)ormus | Панхормус/Панормус, Палермо",
+            "recogitoLabel": "Пан(х)ормус|Панхормус/Панормус, Палермо",
             "recogitoUID": "c6f81e99-2366-4952-ab85-c02702ffb078",
             "eastons": [
                 "recee4dwrbjaUYOFn"
