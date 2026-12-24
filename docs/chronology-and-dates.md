@@ -1,115 +1,126 @@
-# Chronology and Dates
+<a id="chronology-and-dates"></a>
+# Хронология и даты
 
-This page explains where Theographic's dates come from and how to read every date-bearing field in the dataset. Read it before you build a timeline, sort records by year, or compare a person's dates with event dates.
+На этой странице объясняется, откуда берутся даты Theographic и как читать каждое поле с датой в наборе данных. Прочтите его, прежде чем строить временную шкалу, сортировать записи по годам или сравнивать даты человека с датами событий.
 
-## Table of Contents
-- [Source: Dr. Floyd Nolen Jones](#source-dr-floyd-nolen-jones)
-- [Anchor dates](#anchor-dates)
-- [Year numbering conventions](#year-numbering-conventions)
-- [Events timeline fields](#events-timeline-fields)
-- [People dates](#people-dates)
-- [Verse years (`yearNum`)](#verse-years-yearnum)
-- [Book dates (`yearWritten`)](#book-dates-yearwritten)
-- [Corrections log](#corrections-log)
+<a id="table-of-contents"></a>
+## Оглавление
+- [Источник: доктор Флойд Нолен Джонс](#source-dr-floyd-nolen-jones)
+- [Даты привязки](#anchor-dates)
+- [Соглашения о нумерации лет](#year-numbering-conventions)
+- [Поля хронологии событий](#events-timeline-fields)
+- [Даты людей](#people-dates)
+- [Годы стихов (`yearNum`)](#verse-years-yearnum)
+- [Даты книги (`yearWritten`)](#book-dates-yearwritten)
+- [Журнал исправлений](#corrections-log)
 
-## Source: Dr. Floyd Nolen Jones
+<a id="source-dr-floyd-nolen-jones"></a>
+## Источник: доктор Флойд Нолен Джонс
 
-The timeline in Theographic's **events** table and the birth and death years in the **people** table follow the chronology of **Dr. Floyd Nolen Jones** (Th.D., Ph.D.):
+Временная шкала в таблице **событий** Theographic, а также годы рождения и смерти в таблице **люди** соответствуют хронологии **д-ра. Флойд Нолен Джонс** (Th.D., Ph.D.):
 
-> Jones, Floyd Nolen. *The Chronology of the Old Testament: A Return to the Basics.* Green Forest, AR: Master Books. First edition 1993; Master Books edition 2004 (LCCN 2004106969); 23rd edition 2026 (ISBN 978-1-61458-210-6, digital).
+> Джонс, Флойд Нолен. *Хронология Старого Завета: Возвращение к основам.* Грин Форест, Арканзас: Master Books. Первое издание 1993 г.; Master Books, издание 2004 г. (LCCN 2004106969); 23-е издание, 2026 г. (ISBN 978-1-61458-210-6, цифровой).
 
-- Free PDF from the author's ministry: [The Chronology of the Old Testament (PDF)](https://floydnolenjonesministries.com/wp-content/uploads/2026/07/floydnolenjonesministries_com_files_131144963.pdf)
-- Jones's chronology charts and related studies: [floydnolenjonesministries.com/chronology](https://floydnolenjonesministries.com/chronology/)
+- Бесплатный PDF-файл из служения автора: [Хронология Старого Завета (PDF)](https://floydnolenjonesministries.com/wp-content/uploads/2026/07/floydnolenjonesministries_com_files_131144963.pdf)
+- Хронологические диаграммы Джонса и связанные исследования: [floydnolenjonesministries.com/хронология](https://floydnolenjonesministries.com/chronology/)
 
-Jones builds on Archbishop James Ussher's *Annals of the World* (1650–54) and works only from the biblical text (Authorized/King James Version). For most of the Old Testament he agrees with Ussher to within a year. Where the two differ, Theographic's events and people follow Jones.
+Джонс основывается на «Анналах мира» архиепископа Джеймса Ашера (1650–1654 гг.) и работает только на основе библейского текста (авторизованной версии/версии короля Иакова). По большей части Старого Завета он соглашается с Ашером с точностью до года. Там, где их даты различаются, данные о событиях и людях Theographic следуют Джонсу.
 
-**New Testament.** Gospel events use the same framework: Jesus's birth around 4 BC and the crucifixion in AD 30, both as Jones gives them. Event dates in the **Book of Acts** come from timelines provided by **Todd Atwood, ThM**, and use the same AD 30 crucifixion anchor. If you want Jones's own treatment of Acts, see his *Acts Chronology* on the chronology page linked above.
+**Новый Завет.** События Евангелия используют одну и ту же структуру: рождение Иисуса около 4 г. до н. э. и распятие в 30 г. н. э., как их описывает Джонс. Даты событий в **Книге Деяний** взяты из временной шкалы, предоставленной **Тоддом Этвудом, ThM**, и используют тот же якорь распятия 30 года нашей эры. Если вам нужна собственная трактовка Деяний Джонсом, см. его *Хронологию Деяний* на странице хронологии, указанной выше.
 
-## Anchor dates
+<a id="anchor-dates"></a>
+## Даты привязки
 
-Use the dates below to check whether a record follows Jones. Each one appears in Jones's text and matches the `events` table.
+Используйте приведенные ниже даты, чтобы проверить, следует ли запись за Джонсом. Каждый из них появляется в тексте Джонса и соответствует таблице `events`.
 
-| Event | Jones | `events.startDate` (ISO) |
+| Событие | Джонс | `events.startDate` (ISO) |
 |---|---|---|
-| Creation | 4004 BC | `-4003` |
-| The Flood begins | 2348 BC | `-2347` |
-| Birth of Isaac | 1896 BC | `-1895` |
-| Exodus from Egypt | 1491 BC | `-1490` |
-| Construction of Solomon's Temple begins | 1012 BC | `-1011` |
-| Death of Solomon | 975 BC | `-974` |
-| Crucifixion and Burial | AD 30 | `0030-04-04` |
+| Сотворение | 4004 до н. э. | `-4003` |
+| Начало Потопа | 2348 до н. э. | `-2347` |
+| Рождение Исаака | 1896 до н. э. | `-1895` |
+| Исход из Египта | 1491 до н. э. | `-1490` |
+| Начало строительства храма Соломона | 1012 до н. э. | `-1011` |
+| Смерть Соломона | 975 до н. э. | `-974` |
+| Распятие и погребение | 30 н. э. | `0030-04-04` |
 
-## Year numbering conventions
+<a id="year-numbering-conventions"></a>
+## Правила нумерации лет
 
-Every year field in Theographic uses **ISO 8601 astronomical year numbering**, which includes a year 0:
+В поле каждого года в Theographic используется **ISO 8601 астрономическая нумерация года**, которая включает год 0:
 
-| Year | Stored as |
+| Год | Сохраняется как |
 |---|---|
-| 4004 BC | `-4003` |
-| 1 BC | `0` |
-| AD 1 | `1` |
-| AD 30 | `30` (or `0030-…` in a calendar date) |
+| 4004 до н. э. | `-4003` |
+| 1 до н. э. | `0` |
+| 1 н. э. | `1` |
+| 30 н. э. | `30` (или `0030-…` в календарной дате) |
 
-This applies to `events.startDate`, `events.sortKey`, `people.birthYear`, `people.deathYear`, `people.minYear`, `people.maxYear`, and `verses.yearNum`. Since October 2026, people and verse years can be compared directly with event dates.
+Это относится к `events.startDate`, `events.sortKey`, `people.birthYear`, `people.deathYear`, `people.minYear`, `people.maxYear` и `verses.yearNum`. С октября 2026 года люди и стихийные годы можно напрямую сравнивать с датами событий.
 
-### Converting
+<a id="converting"></a>
+### Преобразование
 
-**ISO → BC/AD:** for a value ≤ 0, the BC year is `1 - value` (`-4003 → 4004 BC`, `0 → 1 BC`). A positive value is already an AD year.
+**ISO → годы до н. э. и н. э.:** для значения ≤ 0 год до нашей эры равен `1 - value` (`-4003 → 4004 до н. э.`, `0 → 1 до н. э.`). Положительное значение — год нашей эры.
 
-**BC → ISO:** `1 - BC year` (`1571 BC → -1570`).
+**Год до н. э. → ISO:** `1 - год до н. э.` (`1571 до н. э. → -1570`).
 
 ```python
 def iso_to_label(year: int) -> str:
-    return f"{1 - year} BC" if year <= 0 else f"AD {year}"
+    return f"{1 - year} до н. э." if year <= 0 else f"{year} н. э."
 
 def bc_to_iso(bc_year: int) -> int:
     return 1 - bc_year
 ```
 
-> **Data exported before October 2026** stored people's `birthYear`/`deathYear` and `verses.yearNum` as BC years with a minus sign (`-4004` = 4004 BC). If you have an older copy, add 1 to its negative values to convert.
+> **Данные, экспортированные до октября 2026 года**, сохранили `birthYear`/`deathYear` и `verses.yearNum` людей как годы до нашей эры со знаком минус (`-4004` = 4004 до н.э.). Если у вас более старая копия, прибавьте 1 к ее отрицательным значениям для конвертации.
 
-## Events timeline fields
+<a id="events-timeline-fields"></a>
+## Поля временной шкалы событий
 
-The **events** table (`json/events.json`, `CSV/Events.csv`) holds 450 events: 247 in the Old Testament and 203 in the New, including 81 from Acts. Every event has a `startDate`.
+Таблица **events** (`json/events.json`, `CSV/Events.csv`) содержит 501 событие. Каждое событие имеет `startDate`.
 
-| Field | Format | Notes |
+| Поле | Формат | Примечания |
 |---|---|---|
-| `startDate` | string | One of two forms: an ISO astronomical **year** (`"-4003"`, `"-974"`, `"9"`) or an ISO **calendar date** `YYYY-MM-DD` (`"0030-04-04"`). Calendar dates are used where the text supports a specific day, mostly in the Passion Week and Acts. |
-| `duration` | string | A number followed by a unit: `D` days, `W` weeks, `M` months, `Y` years. Examples: `"7D"`, `"40Y"`. |
-| `predecessor` | array of record IDs | The event this one follows. Together with `lag` and `lagType`, these fields define the dependency chain the dates were calculated from. |
-| `lag` | string | Time between the predecessor and this event, in the same format as `duration` (for example, `"130Y"`). |
-| `lagType` | string | `FS` (finish-to-start): this event starts `lag` after the predecessor **finishes**. `SS` (start-to-start): it starts `lag` after the predecessor **starts**. |
-| `partOf` | array of record IDs | Parent event, for events nested inside a larger narrative such as a lifetime or a journey. |
-| `rangeFlag` | boolean | `true` when the year is an approximation rather than a fixed date. Six events currently carry this flag, including the Tower of Babel. |
-| `sortKey` | float | Chronological sort key: the start year plus a verse-order fraction, so events in the same year sort in canonical order. In Airtable it is calculated as `INT(year) + INT(verseSort)/100000000`. |
-| `verseSort` | string | `verseID` of the event's first verse (`BBCCCVVV`). |
+| `startDate` | строка | Одна из двух форм: ISO астрономический **год** (`"-4003"`, `"-974"`, `"9"`) или ISO **календарная дата** `YYYY-MM-DD` (`"0030-04-04"`). Календарные даты используются там, где текст поддерживает конкретный день, чаще всего в Страстной седмице и Деяниях. |
+| `duration` | строка | Число, за которым следует единица: `D` дни, `W` недели, `M` месяцы, `Y` годы. Примеры: `"7D"`, `"40Y"`. |
+| `predecessor` | массив идентификаторов записей | Непосредственно предшествующее событие. Вместе с `lag` и `lagType` эти поля определяют цепочку зависимостей, на основе которой были рассчитаны даты. |
+| `lag` | строка | Время между предшественником и этим событием в том же формате, что и `duration` (например, `"130Y"`). |
+| `lagType` | строка | `FS` (от завершения до начала): это событие начинается с `lag` после **завершения** предыдущего события. `SS` (начало-начало): `lag` запускается после **запуска** предыдущего. |
+| `partOf` | массив идентификаторов записей | Родительское событие для событий, вложенных в более крупное повествование, например жизнь или путешествие. |
+| `rangeFlag` | логическое значение | `true`, когда год является приблизительным, а не фиксированной датой. В настоящее время этот флаг несут шесть событий, включая Вавилонскую башню. |
+| `sortKey` | float | Ключ хронологической сортировки: год начала плюс дробь в порядке стиха, поэтому события одного года сортируются в каноническом порядке. В Airtable он рассчитывается как `INT(year) + INT(verseSort)/100000000`. |
+| `verseSort` | строка | `verseID` первого стиха события (`BBCCCVVV`). |
 
-**Computing an end date:** add `duration` to `startDate`. Durations given in years or months are approximate by nature, so treat the computed end date as a timeline position, not an exact date.
+**Вычисление даты окончания:** добавьте `duration` к `startDate`. Продолжительность, указанная в годах или месяцах, является приблизительной по своей природе, поэтому расценивайте вычисленную дату окончания как позицию на временной шкале, а не точную дату.
 
-## People dates
+<a id="people-dates"></a>
+## Даты людей
 
-| Field | Coverage | Notes |
+| Поле | Охват | Примечания |
 |---|---|---|
-| `birthYear` | 70 of 3,067 people | String in JSON/CSV; the GraphQL API returns an `Int` |
-| `deathYear` | 61 of 3,067 people | |
-| `minYear` / `maxYear` | All people | Working fields rolled up from the `yearNum` of the verses that mention the person, used to align people with the timeline. They are not birth or death dates. |
+| `birthYear` | 71 из 3068 человек | Строка в JSON/CSV; GraphQL API возвращает `Int` |
+| `deathYear` | 61 из 3068 человек | |
+| `minYear` / `maxYear` | Все люди | Рабочие поля, собранные из `yearNum` стихов, в которых упоминается человек, используются для выравнивания людей по временной шкале. Это не даты рождения или смерти. |
 
-Birth and death years come from Jones, Appendix F. They are recorded only where his chronology fixes them: the patriarchs, Moses and Aaron, the judges' era, and the kings. For example, David has `birthYear: "-1084"` and `deathYear: "-1014"`, which are Jones's 1085 BC and 1015 BC. Every person's years equal the dates of their *Birth of…* and *Death of…* events.
+Годы рождения и смерти взяты из Джонса, Приложение F. Они записаны только там, где их фиксирует его хронология: патриархи, Моисей и Аарон, эпоха судей и цари. Например, у Давида есть `birthYear: "-1084"` и `deathYear: "-1014"`, которые соответствуют 1085 г. до н.э. и 1015 г. до н.э. Джонса. Годы каждого человека равны датам его событий *Рождения…* и *Смерти…*.
 
-**Kings' death years** that Appendix F does not list explicitly are set to the successor's accession year from Appendix F. Under the accession-year method Jones uses, a king's last year is his successor's accession year.
+**Годы смерти царей**, которые явно не указаны в Приложении F, устанавливаются как год вступления на престол преемника из Приложения F. Согласно методу года вступления на престол, который использует Джонс, последний год царя является годом вступления на престол его преемника.
 
-## Verse years (`yearNum`)
+<a id="verse-years-yearnum"></a>
+## Годы стихов (`yearNum`)
 
-`verses.yearNum` assigns an approximate year to 28,024 of 31,102 verses (`Gen.1.1 → -4003`). It comes from the marginal dates in *Torrey's Treasury of Scripture Knowledge*, which follow **Ussher**, not Jones.
+`verses.yearNum` присваивает приблизительный год 28 024 из 31 102 стихов (`Gen.1.1 → -4003`). Оно происходит от дат на полях *Сокровищницы знаний Священного Писания Торри*, которые следуют за **Ашером**, а не за Джонсом.
 
-Because the source is Ussher, `yearNum` can differ from the events timeline. The largest difference is in the New Testament: `Acts.2.1` has `yearNum: 33` (Ussher's crucifixion year), but the Pentecost event is dated AD 30. Use `yearNum` for rough placement of passages, and use the events table when the timeline needs to follow Jones.
+Поскольку источником является Ussher, `yearNum` может отличаться от временной шкалы событий. Самое большое отличие наблюдается в Новом Завете: в `Acts.2.1` есть `yearNum: 33` (год распятия Ашера), но событие Пятидесятницы датировано 30 годом нашей эры. Используйте `yearNum` для приблизительного размещения отрывков и используйте таблицу событий, когда временная шкала должна соответствовать Джонсу.
 
-## Book dates (`yearWritten`)
+<a id="book-dates-yearwritten"></a>
+## Даты написания книг (`yearWritten`)
 
-`books.yearWritten` is a string year (for example, Romans → `"57"`). It is populated for 21 of the 66 books. It is an approximate composition date and not part of the Jones events timeline.
+`books.yearWritten` — строковый год (например, Romans → `"57"`). Он заполнен для 21 из 66 книг. Это приблизительная дата создания, а не часть графика событий Джонса.
 
-## Corrections log
+<a id="corrections-log"></a>
+## Журнал исправлений
 
-Corrections to dates, and to every other part of the data, are listed in the repository-wide [corrections log](../data-quality/corrections-log.md).
+Исправления дат и других данных перечислены в [журнале исправлений](../data-quality/corrections-log.md).
 
-Found something that still doesn't match Jones? [Open a data correction issue](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml).
+Нашли что-то, что все еще не соответствует Джонсу? [Открыть проблему с исправлением данных](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml).

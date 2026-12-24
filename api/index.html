@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Theographic Bible Metadata - GraphQL API</title>
+  <title>Theographic — библейские метаданные, GraphQL API</title>
   <link href="https://unpkg.com/graphiql@3.0.9/graphiql.min.css" rel="stylesheet" />
   <style>
     body {
@@ -38,12 +38,12 @@
     root.render(
       React.createElement(GraphiQL, {
         fetcher: fetcher,
-        defaultQuery: `# Welcome to the Theographic Bible Metadata GraphQL API!
+        defaultQuery: `# Добро пожаловать в GraphQL API библейских метаданных Theographic!
 #
-# This API provides access to biblical data including books, chapters,
-# verses, people, places, events, and more.
+# API предоставляет доступ к данным о книгах, главах, стихах,
+# людях, местах, событиях и других библейских объектах.
 #
-# Try some example queries below:
+# Попробуйте примеры запросов ниже:
 
 query GetBooks {
   books {
@@ -65,7 +65,7 @@ query SearchVerse {
 }
 
 query SearchPerson {
-  searchPeople(input: "Moses") {
+  searchPeople(input: "Моисей") {
     name
     slug
     gender
@@ -75,7 +75,7 @@ query SearchPerson {
 }
 
 query SearchPlace {
-  searchPlaces(input: "Jerusalem") {
+  searchPlaces(input: "Иерусалим") {
     kjvName
     displayTitle
     latitude

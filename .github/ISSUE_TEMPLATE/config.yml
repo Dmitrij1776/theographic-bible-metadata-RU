@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Documentation
-    url: https://github.com/robertrouse/theographic-bible-metadata/tree/master/docs
-    about: Field definitions, formats, chronology, API, and Neo4j guides
-  - name: Email
+  - name: Документация
+    url: https://github.com/Dmitrij1776/theographic-bible-metadata-RU/tree/master/docs
+    about: Описание полей, форматов, хронологии, API и Neo4j
+  - name: Электронная почта
     url: mailto:robert@viz.bible
-    about: Questions that don't fit an issue
+    about: Вопросы, не подходящие для обращения

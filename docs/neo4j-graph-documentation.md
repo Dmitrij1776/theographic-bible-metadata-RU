@@ -1,66 +1,74 @@
-# Theographic Bible Metadata - Neo4j Graph Documentation
+<a id="theographic-bible-metadata---neo4j-graph-documentation"></a>
+# Theographic Библейские метаданные — Neo4j Документация по графам
 
-This documentation provides a reference for the structure, nodes, and relationships of the Neo4j graph database implementation of Theographic.
+В этой документации представлены ссылки на структуру, узлы и связи реализации Theographic графовой базы данных Neo4j.
 
-[Neo4j](https://neo4j.com/) is a graph database built for following connections through data, such as ancestry, social networks, and influence. Queries are written in [Cypher](https://neo4j.com/docs/cypher-manual/current/), which describes a pattern of nodes and relationships to match. In Theographic, one query can find everything connected to a passage (people, places, events) or trace a person's complete ancestry.
+[Neo4j](https://neo4j.com/) — это графовая база данных, созданная для отслеживания связей через данные, такие как происхождение, социальные сети и влияние. Запросы написаны в [Cypher](https://neo4j.com/docs/cypher-manual/current/), который описывает шаблон узлов и связей, которым необходимо сопоставить. В Theographic одним запросом можно найти все, что связано с отрывком (людей, мест, событий) или проследить полную родословную человека.
 
-## Table of Contents
-- [Environment & Setup](#environment--setup)
-- [Import Instructions](#import-instructions)
-- [Graph Data Model](#graph-data-model)
-- [Example Queries](#example-queries)
-- [Helpful Resources](#helpful-resources)
+<a id="table-of-contents"></a>
+## Оглавление
+- [Среда и настройка](#environment--setup)
+- [Инструкции по импорту](#import-instructions)
+- [Модель данных графа](#graph-data-model)
+- [Примеры запросов](#example-queries)
+- [Полезные ресурсы](#helpful-resources)
 
-## Environment & Setup
+<a id="environment--setup"></a>
+## Среда и настройка
 
-The queries and schema documented here were created and tested on:
-- **Neo4j Kernel**: 2025.10.1 (Enterprise Edition)
-- **Cypher Language**: Cypher 5
+Задокументированные здесь запросы и схемы были созданы и протестированы на:
+- **Neo4j Ядро**: 2025.10.1 (Enterprise Edition)
+- **Cypher Язык**: Cypher 5
 
-For beginners looking to set up their Neo4j environment, please refer to the official [Neo4j GraphAcademy](https://graphacademy.neo4j.com/) or the [Neo4j Deployment Center](https://neo4j.com/deployment-center/) for installation guides (ex. Desktop, Docker, or AuraDB).
+Новичкам, желающим настроить среду Neo4j, обратитесь к официальной [Neo4j GraphAcademy](https://graphacademy.neo4j.com/) или [Neo4j Центр развертывания](https://neo4j.com/deployment-center/) для получения руководств по установке (например, Desktop, Docker или AuraDB).
 
-**Requirements:**
-- The **APOC** plugin (`apoc.load.json` and `apoc.periodic.iterate` are used by every import script).
-- Outbound internet access from the database server. The scripts load JSON directly from `https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/master/json/`, so imports always use the latest published data on the `master` branch. To import a local or pinned copy, edit the URL at the top of each script.
+**Требования:**
+- Плагин **APOC** (`apoc.load.json` и `apoc.periodic.iterate` используется каждым скриптом импорта).
+- Исходящий доступ в Интернет с сервера базы данных. Скрипты загружают JSON непосредственно из `https://raw.githubusercontent.com/Dmitrij1776/theographic-bible-metadata-RU/master/json/`, поэтому при импорте используются последние опубликованные данные ветки `master` этого форка. Чтобы импортировать локальную или закрепленную копию, измените адрес в верхней части каждого скрипта.
 
-## Import Instructions
+<a id="import-instructions"></a>
+## Инструкции по импорту
 
-### Manual Import
+<a id="manual-import"></a>
+### Импорт вручную
 
-*This guide is for manual import that involves running multiple individual files.
-For automated import, see the [Automated Import](#automated-import) section below.*
+*Это руководство предназначено для импорта вручную, который предполагает запуск нескольких отдельных файлов.
+Для автоматического импорта см. раздел [Автоматический импорт](#automated-import) ниже.*
 
-To manually run the import scripts, **scripts must be executed in the following specific order.** While the order of files *within* a folder (e.g., which node type is imported first) does not matter, **the folder order is critical.**
+Чтобы вручную запустить сценарии импорта, **сценарии должны выполняться в следующем определенном порядке.** Хотя порядок файлов *внутри* папки (например, какой тип узла импортируется первым) не имеет значения, **порядок папок имеет решающее значение.**
 
-1.  **Schema & Indexes**: Run `neo4j/import/index.cypher` first. This sets up constraints and indexes which significantly speed up the subsequent data import. **Crucially, this also creates Full-Text Indexes**, which enable advanced search capabilities across text fields like names, descriptions, and verse text.
-2.  **Nodes**: Run all scripts in `neo4j/import/nodes/`. These create the entities (People, Places, Books, etc.) without connecting them yet.
-3.  **Relationships**: Run all scripts in `neo4j/import/relationships/`. These scripts match existing nodes and create the edges (relationships) between them.
+1. **Схема и индексы**: сначала запустите `neo4j/import/index.cypher`. При этом устанавливаются ограничения и индексы, которые значительно ускоряют последующий импорт данных. **Важно отметить, что при этом также создаются полнотекстовые индексы**, которые обеспечивают расширенные возможности поиска по текстовым полям, таким как имена, описания и текст стихов.
+2. **Узлы**: Запустите все сценарии в `neo4j/import/nodes/`. Они создают объекты (Люди, Места, Книги и т. д.), еще не соединяя их.
+3. **Взаимосвязи**: Запустите все сценарии в `neo4j/import/relationships/`. Эти сценарии сопоставляют существующие узлы и создают ребра (отношения) между ними.
 
-> **⚠️ Important Note**: Some of the import scripts may time out. Running with parallel: false (the default setting in the scripts) reduces the chance of failure, but occasional retries and minor troubleshooting may still be necessary. If an import fails, re-run the failed step; repeated runs are safe because the scripts use idempotent patterns (ex. MERGE) and will resume by filling in what's missing.
+> **⚠️ Важное примечание**: время ожидания некоторых скриптов импорта может истечь. Запуск с параметром «parallel: false» (настройка по умолчанию в сценариях) снижает вероятность сбоя, но периодические повторные попытки и незначительное устранение неполадок все равно могут потребоваться. Если импорт не удался, повторите неудачный шаг; повторные запуски безопасны, поскольку сценарии используют идемпотентные шаблоны (например, MERGE) и возобновляют работу, заполняя недостающие элементы.
 
 ---
 
-### Automated Import
+<a id="automated-import"></a>
+### Автоматический импорт
 
-As an alternative to manually running the Cypher scripts, you can use the provided Python script to automate the entire import process. The script is located at `neo4j/import/neo4j_import.py`.
+В качестве альтернативы ручному запуску сценариев Cypher вы можете использовать предоставленный сценарий Python для автоматизации всего процесса импорта. Скрипт находится по адресу `neo4j/import/neo4j_import.py`.
 
-#### Prerequisites
+<a id="prerequisites"></a>
+#### Предварительные требования
 
-1. **Python 3.7+**: Ensure you have Python installed. You can verify by running:
+1. **Python 3.7+**: убедитесь, что у вас установлен Python. Вы можете проверить, запустив:
    ```bash
    python --version
    ```
 
-2. **Neo4j Python Driver**: Install the official Neo4j driver:
+2. **Драйвер Neo4j Python**: Установите официальный драйвер Neo4j:
    ```bash
    pip install neo4j
    ```
 
-3. **Running Neo4j Instance**: Make sure your Neo4j database is running and accessible.
+3. **Запуск экземпляра Neo4j**: убедитесь, что ваша база данных Neo4j работает и доступна.
 
-#### Configuration
+<a id="configuration"></a>
+#### Конфигурация
 
-Before running the script, open `neo4j/import/neo4j_import.py` and update the connection settings at the top of the file:
+Перед запуском сценария откройте `neo4j/import/neo4j_import.py` и обновите параметры подключения в верхней части файла:
 
 ```python
 DB_PATH = "bolt://localhost:7687"  # Your Neo4j Bolt URI
@@ -68,37 +76,40 @@ DB_USER = "neo4j"                   # Your database username
 DB_PASSWORD = "ChangeMyPassword"    # Your database password
 ```
 
-- **DB_PATH**: The Bolt connection URI. For local installations, this is typically `bolt://localhost:7687`. For AuraDB or remote instances, use the connection string provided by your Neo4j service.
-- **DB_USER**: Your Neo4j username (default is `neo4j`).
-- **DB_PASSWORD**: Your Neo4j password. Replace `"ChangeMyPassword"` with your actual password.
+- **DB_PATH**: URI соединения Bolt. Для локальных установок это обычно `bolt://localhost:7687`. Для AuraDB или удаленных экземпляров используйте строку подключения, предоставленную вашей службой Neo4j.
+- **DB_USER**: ваше имя пользователя Neo4j (по умолчанию — `neo4j`).
+- **DB_PASSWORD**: ваш пароль Neo4j. Замените `"ChangeMyPassword"` своим действительным паролем.
 
-#### Running the Script
+<a id="running-the-script"></a>
+#### Запуск сценария
 
-Navigate to the `neo4j/import/` directory and run:
+Перейдите в каталог `neo4j/import/` и запустите:
 
 ```bash
 cd neo4j/import
 python neo4j_import.py
 ```
 
-The script will automatically:
-1. Execute the `index.cypher` file to create constraints and indexes
-2. Import all node files from the `nodes/` directory
-3. Import all relationship files from the `relationships/` directory
+Сценарий автоматически:
+1. Выполнит файл `index.cypher` для создания ограничений и индексов
+2. Импортирует все файлы узлов из каталога `nodes/`
+3. Импортирует все файлы взаимосвязей из каталога `relationships/`
 
-> **Note**: The script runs all import operations in the correct order. If any statement fails, it will print an error message but continue with the remaining statements. You can safely re-run the script if needed.
+> **Примечание**. Скрипт выполняет все операции импорта в правильном порядке. Если какой-либо оператор завершится неудачно, он выведет сообщение об ошибке, но продолжит выполнение остальных операторов. При необходимости вы можете безопасно перезапустить скрипт.
 
 ---
 
-## Graph Data Model
+<a id="graph-data-model"></a>
+## Модель данных графа
 
-The import scripts turn the JSON tables into a connected graph. Below, each node label lists the properties and relationships the scripts in `neo4j/import/` actually create. Arrows (`->`) show relationship direction.
+Сценарии импорта превращают таблицы JSON в связный граф. Ниже под каждой меткой узла перечислены свойства и отношения, которые фактически создают сценарии в `neo4j/import/`. Стрелки (`->`) показывают направление связи.
 
-> **IDs:** `id` on every node except `Dictionary` is the 17-character Airtable record ID (e.g. `recRAcqtgn28zXm1a`). It matches `id` in the JSON files.
+> **ID:** `id` на каждом узле, кроме `Dictionary`, представляет собой 17-значный идентификатор записи Airtable (например, `recRAcqtgn28zXm1a`). Он соответствует `id` в файлах JSON.
 >
-> **Years:** `Person.birthYear` and `deathYear` are imported as **strings**, and `Event.startDate` is a string year or date. All of them use ISO 8601 astronomical years following Jones (`"-4003"` = 4004 BC). Use `toInteger()` for numeric comparisons. See [Chronology and Dates](chronology-and-dates.md).
+> **Годы:** `Person.birthYear` и `deathYear` импортируются как **строки**, а `Event.startDate` — это строковый год или дата. Все они используют ISO 8601 астрономический год после Джонса (`"-4003"` = 4004 г. до н. э.). Используйте `toInteger()` для числовых сравнений. См. [Хронология и даты](chronology-and-dates.md).
 
-### Overview
+<a id="overview"></a>
+### Обзор
 
 ```
 (:Testament)-[:CONTAINS]->(:Division)-[:CONTAINS]->(:Book)-[:CONTAINS]->(:Chapter)-[:CONTAINS]->(:Verse)
@@ -117,70 +128,74 @@ The import scripts turn the JSON tables into a connected graph. Below, each node
 (:Event)-[:OCCURRED_IN]->(:Place)
 (:Event)-[:PRECEEDS]->(:Event)           (:Event)-[:FOLLOWS]->(:Event)
 
-(:Dictionary)   // standalone; no relationships are imported yet
+(:Dictionary)   // отдельные записи; связи пока не импортируются
 ```
 
 ---
 
-### Node: `Testament` and `Division`
-Grouping nodes created from `books.testament` (e.g. "Old Testament") and `books.bookDiv` (e.g. "Pentateuch", "Pauline Epistles").
+<a id="node-testament-and-division"></a>
+### Узел: `Testament` и `Division`
+Группирующие узлы, созданные на основе `books.testament` (например, «Старый Завет») и `books.bookDiv` (например, «Пятикнижие», «Послания Павла»).
 
-**Properties:** `title`
+**Свойства:** `title`
 
-**Relationships:**
+**Связи:**
 - `(:Testament)-[:CONTAINS]->(:Division)`
 - `(:Testament)-[:CONTAINS]->(:Book)`
 - `(:Division)-[:CONTAINS]->(:Book)`
 
 ---
 
-### Node: `Book`
-One of the 66 books of the Protestant canon.
+<a id="node-book"></a>
+### Узел: `Book`
+Одна из 66 книг протестантского канона. Свойство
 
-| Property | Source field | Description |
+|  | Исходное поле | Описание |
 | :--- | :--- | :--- |
-| `id` | `id` | Airtable record ID |
-| `title` | `bookName` | Full English name, e.g. "Genesis" |
-| `osisRef` | `osisName` | OSIS abbreviation, e.g. "Gen" |
-| `shortName` | `shortName` | Shortest abbreviation, e.g. "Ge" |
-| `slug` | `slug` | URL-friendly slug |
-| `bookOrder` | `bookOrder` | Canonical order (1–66) |
+| `id` | `id` | Airtable Идентификатор записи |
+| `title` | `bookName` | Полное английское имя, например, «Генезис» |
+| `osisRef` | `osisName` | OSIS Аббревиатура, например, «Поколение» |
+| `shortName` | `shortName` | Самое короткое сокращение например, "Ge" |
+| `slug` | `slug` | URL-адресный ярлык |
+| `bookOrder` | `bookOrder` | Канонический порядок (1–66) |
 
-**Relationships:**
+**Связи:**
 - `(:Testament)-[:CONTAINS]->(:Book)`
 - `(:Division)-[:CONTAINS]->(:Book)`
 - `(:Book)-[:CONTAINS]->(:Chapter)`
 
 ---
 
-### Node: `Chapter`
+<a id="node-chapter"></a>
+### Узел: `Chapter`
 
-| Property | Source field | Description |
+| Свойство | Исходное поле | Описание |
 | :--- | :--- | :--- |
-| `id` | `id` | Airtable record ID |
-| `osisRef` | `osisRef` | e.g. "Gen.1" |
-| `chapterNum` | `chapterNum` | Chapter number |
-| `slug` | `slug` | e.g. "gen_1" |
+| `id` | `id` | Airtable Идентификатор записи |
+| `osisRef` | `osisRef` | например, "Gen.1" |
+| `chapterNum` | `chapterNum` | Номер главы |
+| `slug` | `slug` | например, "gen_1" |
 
-**Relationships:**
+**Связи:**
 - `(:Book)-[:CONTAINS]->(:Chapter)`
 - `(:Chapter)-[:CONTAINS]->(:Verse)`
 - `(:Person)-[:WROTE]->(:Chapter)`
 
 ---
 
-### Node: `Verse`
+<a id="node-verse"></a>
+### Узел: `Verse`
 
-| Property | Source field | Description |
+| Свойство | Исходное поле | Описание |
 | :--- | :--- | :--- |
-| `id` | `id` | Airtable record ID |
-| `osisRef` | `osisRef` | e.g. "Gen.1.1" |
-| `verseId` | `verseID` | Sortable ID `BBCCCVVV`, e.g. "01001001" |
-| `verseNum` | `verseNum` | Verse number (string) |
-| `verseText` | `verseText` | KJV text |
-| `mdText` | `mdText` | KJV text with Markdown links to people and places |
+| `id` | `id` | Airtable Идентификатор записи |
+| `osisRef` | `osisRef` | например, «Gen.1.1» |
+| `verseId` | `verseID` | Сортируемый идентификатор `BBCCCVVV`, например, "01001001" |
+| `verseNum` | `verseNum` | Номер стиха (строка) |
+| `verseText` | `verseText` | KJV текст |
+| `mdText` | `mdText` | KJV Текст со ссылками Markdown на людей и места |
 
-**Relationships:**
+**Связи:**
 - `(:Chapter)-[:CONTAINS]->(:Verse)`
 - `(:Verse)-[:MENTIONS]->(:Person)`
 - `(:Verse)-[:MENTIONS]->(:Place)`
@@ -188,25 +203,26 @@ One of the 66 books of the Protestant canon.
 
 ---
 
-### Node: `Person`
+<a id="node-person"></a>
+### Узел: `Person`
 
-| Property | Source field | Description |
+| Свойство | Исходное поле | Описание |
 | :--- | :--- | :--- |
-| `id` | `id` | Airtable record ID |
-| `personId` | `personID` | Integer ID; also the suffix of the slug |
-| `name` | `name` | Primary KJV name |
-| `title` | `displayTitle` | Disambiguated title, e.g. "Joseph (son of Jacob)" |
-| `alsoCalled` | `alsoCalled` | Alternate names |
-| `gender` | `gender` | "Male" or "Female" |
-| `description` | `dictionaryText` | Easton's Bible Dictionary text |
-| `birthYear` | `birthYear` | String, ISO 8601 year (Jones) |
-| `deathYear` | `deathYear` | String, ISO 8601 year (Jones) |
-| `slug` | `slug` | e.g. "moses_2108" |
-| `status` | `status` | Record validation status |
+| `id` | `id` | Airtable идентификатор записи |
+| `personId` | `personID` | Целочисленный идентификатор; также суффикс идентификатора |
+| `name` | `name` | Первичное имя KJV |
+| `title` | `displayTitle` | Название с неоднозначными значениями, например, «Иосиф (сын Иакова)» |
+| `alsoCalled` | `alsoCalled` | Альтернативные имена |
+| `gender` | `gender` | «Мужчина» или «Женский» |
+| `description` | `dictionaryText` | Текст библейского словаря Истона |
+| `birthYear` | `birthYear` | Строка, ISO 8601 год (Джонс) |
+| `deathYear` | `deathYear` | Строка, ISO 8601 год (Джонс) |
+| `slug` | `slug` | например, "moses_2108" |
+| `status` | `status` | Статус проверки записи |
 
-**Relationships:**
-- `(:Person)-[:CHILD_OF]->(:Person)` and the reverse `(:Person)-[:PARENT_OF]->(:Person)`, from `mother`, `father`, and `children`
-- `(:Person)-[:PARTNER_OF]->(:Person)`, created in both directions
+**Связи:**
+- `(:Person)-[:CHILD_OF]->(:Person)` и обратный `(:Person)-[:PARENT_OF]->(:Person)`, от `mother`, `father` и `children`
+- `(:Person)-[:PARTNER_OF]->(:Person)`, созданные в обоих направлениях
 - `(:Person)-[:MEMBER_OF]->(:PeopleGroup)`
 - `(:Person)-[:BORN_IN]->(:Place)`
 - `(:Person)-[:DIED_IN]->(:Place)`
@@ -216,202 +232,213 @@ One of the 66 books of the Protestant canon.
 
 ---
 
-### Node: `Place`
+<a id="node-place"></a>
+### Узел: `Place`
 
-| Property | Source field | Description |
+| Свойство | Поле источника | Описание |
 | :--- | :--- | :--- |
-| `id` | `id` | Airtable record ID |
-| `placeId` | `placeID` | Integer ID; also the suffix of the slug |
-| `name` | `displayTitle` | Disambiguated display name |
-| `latitude` | `latitude` | String; best available latitude |
-| `longitude` | `longitude` | String; best available longitude |
-| `precision` | `precision` | Geolocation precision note |
-| `featureType` | `featureType` | e.g. "City", "Region", "Water" |
-| `description` | `dictionaryText` | Easton's Bible Dictionary text |
-| `comment` | `comment` | OpenBible.info comment |
-| `slug` | `slug` | e.g. "jerusalem_636" |
-| `startYear` | `startYear` | Integer, ISO 8601 year; set on places that existed for a period, such as kingdoms |
-| `endYear` | `endYear` | Integer, ISO 8601 year |
+| `id` | `id` | Airtable идентификатор записи |
+| `placeId` | `placeID` | Целочисленный идентификатор; также суффикс идентификатора |
+| `name` | `displayTitle` | Понятное отображаемое имя |
+| `latitude` | `latitude` | Строка; наилучшая доступная широта |
+| `longitude` | `longitude` | Строка; наилучшая доступная долгота |
+| `precision` | `precision` | Примечание о точности геолокации |
+| `featureType` | `featureType` | например, «Город», «Регион», «Вода» |
+| `description` | `dictionaryText` | Текст библейского словаря Истона |
+| `comment` | `comment` | OpenBible.info комментарий |
+| `slug` | `slug` | например, "Иерусалим_636" |
+| `startYear` | `startYear` | Целое число, ISO 8601 год; устанавливается на места, существовавшие в течение определенного периода времени, например царства |
+| `endYear` | `endYear` | Целое число, ISO 8601 год |
 
-**Relationships:**
+**Отношения:**
 - `(:Verse)-[:MENTIONS]->(:Place)`
 - `(:Event)-[:OCCURRED_IN]->(:Place)`
 - `(:Person)-[:BORN_IN]->(:Place)`
 - `(:Person)-[:DIED_IN]->(:Place)`
-- `(:Place)-[:ALIAS_OF]->(:Place)`, from `canonicalPlace`: this record is another name of that place (Salem → Jerusalem)
-- `(:Place)-[:PART_OF]->(:Place)`, from `partOf`: a city in its tribal territory, a site in its city, a territory in its kingdom. A kingdom's `startYear` and `endYear` date the link.
-- `(:Place)-[:NEAR]->(:Place)`, from `near` (Gethsemane → Jerusalem)
+- `(:Place)-[:ALIAS_OF]->(:Place)`, из `canonicalPlace`: эта запись представляет собой другое название этого места (Салем → Иерусалим)
+- `(:Place)-[:PART_OF]->(:Place)`, из `partOf`: город на территории своего племени, участок в своем городе, территории в своем королевстве. `startYear` и `endYear` царства датируют ссылку.
+- `(:Place)-[:NEAR]->(:Place)`, из `near` (Гефсимания → Иерусалим)
 
-Example: every place in the Northern Kingdom, with the kingdom's dates.
+Пример: каждое место на Севере Королевство с датами царства.
 
 ```cypher
-MATCH (p:Place)-[:PART_OF*1..2]->(k:Place {name: "Northern Kingdom of Israel"})
+MATCH (p:Place)-[:PART_OF*1..2]->(k:Place {name: "Северное царство Израиля"})
 RETURN p.name, k.startYear, k.endYear
 ```
 
 ---
 
-### Node: `Event`
-An event on the Theographic timeline. Dates follow Dr. Floyd Nolen Jones; see [Chronology and Dates](chronology-and-dates.md).
+<a id="node-event"></a>
+### Узел: `Event`
+Событие на временной шкале Theographic. Даты следуют за доктором Флойдом Ноленом Джонсом; см. [Хронология и даты](chronology-and-dates.md).
 
-| Property | Source field | Description |
+| Свойство | Исходное поле | Описание |
 | :--- | :--- | :--- |
-| `id` | `id` | Airtable record ID |
-| `eventID` | `eventID` | Integer ID |
-| `title` | `title` | Event title |
-| `startDate` | `startDate` | ISO 8601 astronomical year or date (string) |
-| `duration` | `duration` | e.g. "7D", "40Y" |
-| `sortKey` | `sortKey` | Float for chronological ordering |
+| `id` | `id` | Airtable Идентификатор записи |
+| `eventID` | `eventID` | Целочисленный идентификатор |
+| `title` | `title` | Название события |
+| `startDate` | `startDate` | ISO 8601 астрономический год или дата (строка) |
+| `duration` | `duration` | например, "7D", "40Y" |
+| `sortKey` | `sortKey` | Плавающее число для хронологического порядка |
 
-**Relationships:**
-- `(:Event)-[:PRECEEDS]->(:Event)` and `(:Event)-[:FOLLOWS]->(:Event)`, from `predecessor`. Both carry `lag` and `lagType` properties. *(The relationship type is spelled `PRECEEDS` in the import scripts.)*
-- `(:Event)-[:OCCURRED_IN]->(:Place)`, built from both `events.places (from verses)` and `places.eventsHere`
+**Связи:**
+- `(:Event)-[:PRECEEDS]->(:Event)` и `(:Event)-[:FOLLOWS]->(:Event)`, из `predecessor`. Оба обладают свойствами `lag` и `lagType`. *(Тип связи в сценариях импорта пишется как `PRECEEDS`.) *
+- `(:Event)-[:OCCURRED_IN]->(:Place)`, созданный на основе `events.places (from verses)` и `places.eventsHere`
 - `(:Person)-[:PARTICIPATED_IN]->(:Event)`
 - `(:Verse)-[:DESCRIBES]->(:Event)`
 
 ---
 
-### Node: `PeopleGroup`
+<a id="node-peoplegroup"></a>
+### Узел: `PeopleGroup`
 
-| Property | Source field | Description |
+| Свойство | Исходное поле | Описание |
 | :--- | :--- | :--- |
-| `id` | `id` | Airtable record ID |
-| `name` | `groupName` | e.g. "Apostles (The Eleven)" |
+| `id` | `id` | Airtable Идентификатор записи |
+| `name` | `groupName` | например, «Апостолы (Одиннадцать)» |
 
-**Relationships:**
+**Связи:**
 - `(:Person)-[:MEMBER_OF]->(:PeopleGroup)`
 
 ---
 
-### Node: `Dictionary`
-An entry from Easton's Bible Dictionary.
+<a id="node-dictionary"></a>
+### Узел: `Dictionary`
+Запись из Библейского словаря Истона.
 
-| Property | Source field | Description |
+| Свойство | Исходное поле | Описание |
 | :--- | :--- | :--- |
-| `id` | `termID` | Position in the source XML, e.g. "a-p1.11". *(The import script overwrites the Airtable record ID with `termID`.)* |
-| `term` | `termLabel` | Dictionary headword |
-| `dictText` | `dictText` | Definition text |
+| `id` | `termID` | Позиция в исходном XML, например, «а-p1.11». *(Сценарий импорта перезаписывает идентификатор записи Airtable на `termID`.)* |
+| `term` | `termLabel` | Заголовок словаря |
+| `dictText` | `dictText` | Текст определения |
 
-**Relationships:** None are imported yet. To connect entries to people and places, use `easton.personLookup` / `easton.placeLookup` in the JSON, or `Person.description` / `Place.description` in the graph.
+**Связи:** Ни один из них пока не импортирован. Чтобы связать записи с людьми и местами, используйте `easton.personLookup`/`easton.placeLookup` в JSON или `Person.description`/`Place.description` в графе.
 
 ---
 
-## Example Queries
+<a id="example-queries"></a>
+## Примеры запросов
 
-This section demonstrates example cases of how to use the graph.
+В этом разделе показаны примеры использования графика.
 
-### 1. Ancestry & Family Trees
-**Find the father and grandfather of King David:**
+Примеры рассчитаны на импорт данных этого форка. Таблицы ответов ниже служат иллюстрацией формата; состав результатов и оценки поиска могут отличаться.
+
+<a id="1-ancestry--family-trees"></a>
+### 1. Родословная и семейные древа
+**Найдите отца и деда царя Давида:**
 ```cypher
-MATCH (david:Person {name: "David"})-[:CHILD_OF]->(father)-[:CHILD_OF]->(grandfather)
+MATCH (david:Person {name: "Давид"})-[:CHILD_OF]->(father)-[:CHILD_OF]->(grandfather)
 RETURN father.name, grandfather.name
 ```
 
-**Find the siblings of Moses:**
+**Найти братьев и сестер Моисея:**
 ```cypher
 MATCH (p1:Person)-[:CHILD_OF]->(parent)<-[:CHILD_OF]-(p2:Person)
-WHERE p1.name = "Moses" AND p1 <> p2
+WHERE p1.name = "Моисей" AND p1 <> p2
 RETURN DISTINCT p2.name AS Sibling
 ```
 
-### 2. Geography & Events
-**Find all events that happened in Jerusalem:**
+<a id="2-geography--events"></a>
+### 2. География и события
+**Найти все события, произошедшие в Иерусалиме:**
 ```cypher
-MATCH (e:Event)-[:OCCURRED_IN]->(p:Place {name: "Jerusalem"})
+MATCH (e:Event)-[:OCCURRED_IN]->(p:Place {name: "Иерусалим"})
 RETURN e.title, e.startDate
 ORDER BY e.sortKey
 ```
 
-**Find the place where Paul was born:**
+**Найти место, где родился Павел:**
 ```cypher
-MATCH (paul:Person {name: "Paul"})-[:BORN_IN]->(p:Place)
+MATCH (paul:Person {name: "Павел"})-[:BORN_IN]->(p:Place)
 RETURN paul.name, p.name, p.latitude, p.longitude;
 ```
 
-### 3. Events/Timeline Analysis
-**Find which events Moses was part of:**
+<a id="3-eventstimeline-analysis"></a>
+### 3. Анализ событий/хронологии
+**Найти в каких событиях участвовал Моисей:**
 ```cypher
-MATCH (p:Person {name: "Moses"})-[:PARTICIPATED_IN]->(e:Event)
+MATCH (p:Person {name: "Моисей"})-[:PARTICIPATED_IN]->(e:Event)
 RETURN e.title, e.startDate
 ORDER BY e.sortKey ASC
 LIMIT 10
 ```
 
-**Find who participated in the event called "The Great Flood begins":**
+**Найдите участников события «Начало великого потопа»:**
 ```cypher
-MATCH (e:Event {title: "The Great Flood begins"})<-[:PARTICIPATED_IN]-(p:Person)
+MATCH (e:Event {title: "Начало великого потопа"})<-[:PARTICIPATED_IN]-(p:Person)
 RETURN p.name
 ```
 
-### 4. Full-Text Search
-If you ran the `index.cypher` file during setup, you have access to powerful full-text search capabilities. This allows you to do things like:
-- **Phrase Search**: Find exact phrases like "River of Egypt".
-- **Boolean Search**: Combine required/optional/excluded terms with Lucene operators like AND, OR, and NOT.
-- **Proximity Search**: Find words that are near each other (e.g., "love" within 5 words of "hate").
-- **Fielded Search**: Search specific properties (e.g., `title:Prophet`).
-- **Range Search**: Find terms within a lexical range (e.g., `title:[king TO kinsman]`).
-- **Weighted Search (Boosting)**: Boost the relevance of certain terms or fields (e.g., `title:king AND title:Israel^2`).
+<a id="4-full-text-search"></a>
+### 4. Полнотекстовый поиск
+Если во время установки вы запустили файл `index.cypher`, у вас есть доступ к мощным возможностям полнотекстового поиска. Это позволяет вам делать такие вещи, как:
+- **Фразовый поиск**: находите точные фразы, например «Река Египта».
+- **Логический поиск**: Объедините обязательные/необязательные/исключенные условия с помощью операторов Lucene, таких как И, ИЛИ и НЕ.
+- **Поиск по близости**: найдите слова, которые находятся рядом друг с другом (например, «любовь» в пределах 5 слов от «ненависть»).
+- **Поиск по полям**: поиск по конкретным свойствам (например, `title:пророк`).
+- **Поиск по диапазону**: поиск терминов в пределах лексического диапазона (например, `title:[брат TO царь]`).
+- **Взвешенный поиск (повышение)**: повышение релевантности определенных терминов или полей (например, `title:царь AND title:Израиль^2`).
 
-The results will be ranked by how well they match the query.
+Результаты будут ранжированы по тому, насколько хорошо они соответствуют запросу.
 
-**Example 1: Boolean Search**
+**Пример 1: Логический поиск**
 
-Find people associated with both the terms "Prophet" and "Judge".
+Найдите людей, связанных как с терминами «Пророк», так и с «Судья».
 ```cypher
-CALL db.index.fulltext.queryNodes("person_fulltext", "Prophet AND Judge") 
+CALL db.index.fulltext.queryNodes("person_fulltext", "пророк AND судья")
 YIELD node, score 
 RETURN node.name, node.title, score LIMIT 5;
 ```
 
-**Returns:**
+**Возвращает:**
 <!-- The weird <span></span> wrapper around the "." is to stop github from automatically making it into a hyperlink. -->
-| node<span>.</span>name | node.title | score |
+| узел<span>.</span>имя | node.title | оценка |
 | :--- | :--- | :--- |
-| Jesus | Jesus Christ | 2.17 |
-| Samuel | Samuel | 1.74 |
+| Иисус | Иисус Христос | 2.17 |
+| Самуил | Самуил | 1.74 |
 
-**Example 2: Proximity Search**
+**Пример 2: Поиск по близости**
 
-Find verses where "love" and "hate" appear within 5 words of each other.
+Найдите стихи, в которых есть слова "любовь" и «ненависть» появляются в пределах 5 слов друг от друга.
 ```cypher
-CALL db.index.fulltext.queryNodes("verse_fulltext", "\"love hate\"~5") 
+CALL db.index.fulltext.queryNodes("verse_fulltext", "\"любовь ненависть\"~5")
 YIELD node, score 
 RETURN node.osisRef, node.verseText, score LIMIT 3;
 ```
 
-**Returns:**
-| node.osisRef | node.verseText | score |
+**Возврат:**
+| node.osisRef | node.verseText | счет |
 | :--- | :--- | :--- |
-| Ps.97.10 | Ye that love the LORD, hate evil... | 2.38 |
-| Prov.8.36 | ...all they that hate me love death. | 2.30 |
-| Matt.5.43 | ...Thou shalt love thy neighbour, and hate thine enemy. | 2.30 |
+| Ps.97.10 | Любящие Господа ненавидят зло... | 2.38 |
+| Prov.8.36 | ...все ненавидящие меня любят смерть. | 2.30 |
+| Matt.5.43 | ...возлюби ближнего твоего и возненавидь врага твоего. | 2.30 |
 
-**Example 3: Fielded Search**
+**Пример 3: Поиск по полям**
 
-Search only within the `title` property for "King".
+Искать только в пределах свойства `title` по запросу «Король».
 ```cypher
-CALL db.index.fulltext.queryNodes("person_fulltext", "title:King") 
+CALL db.index.fulltext.queryNodes("person_fulltext", "title:царь")
 YIELD node, score 
 RETURN node.name, node.title, score LIMIT 3;
 ```
 
-**Returns:**
-| node.name | node.title | score |
+**Возврат:**
+| node.name | node.title | оценка |
 | :--- | :--- | :--- |
-| Abimelech | Abimelech (King of Gerar) | 1.50 |
-| Arioch | Arioch (king of Ellasar) | 1.50 |
-| Jabin | Jabin (king of Hazor) | 1.50 |
+| Авимелех | Авимелех (царь Герара) | 1.50 |
+| Ариох | Ариох (король Элласара) | 1.50 |
+| Джабин | Джабин (царь Хацора) | 1.50 |
 
-**Example 4: Range Search**
+**Пример 4: Поиск диапазона**
 
-Find people whose `title` contains a word between "king" and "kinsman" alphabetically.
+Найдите людей, чей `title` содержит слово между «царь» и «родственник» в алфавитном порядке.
 ```cypher
-CALL db.index.fulltext.queryNodes("person_fulltext", "title:[king TO kinsman]")
+CALL db.index.fulltext.queryNodes("person_fulltext", "title:[брат TO царь]")
 YIELD node, score
 RETURN node.title, score LIMIT 3;
 ```
 
-For numeric ranges such as years, use an ordinary `WHERE` clause instead of the full-text index. People born between 1100 BC and 1000 BC (ISO `-1099` to `-999`):
+Для числовых диапазонов, таких как годы, используйте обычное предложение `WHERE` вместо полнотекстового индекса. Люди, родившиеся между 1100 и 1000 годами до нашей эры (от ISO от `-1099` до `-999`):
 ```cypher
 MATCH (p:Person)
 WHERE p.birthYear IS NOT NULL
@@ -420,31 +447,32 @@ RETURN p.title, p.birthYear
 ORDER BY toInteger(p.birthYear);
 ```
 
-**Example 5: Weighted Search (Boosting)**
+**Пример 5: Взвешенный поиск (повышение)**
 
-Find multiple figures called Joseph, but order them based on if their title contains "son of" or not.
+Найдите несколько фигур по имени Иосиф, но упорядочите их в зависимости от того, содержит ли их титул слово «сын» или нет.
 ```cypher
 CALL db.index.fulltext.queryNodes(
   "person_fulltext",
-  'name:joseph^3, title:"son of"^2'
+  'name:иосиф^3, title:"сын"^2'
 )
 YIELD node, score
 RETURN node.name, node.title, score ORDER BY score DESC LIMIT 4;
 ```
 
-**Returns:**
+**Возвращает:**
 <!-- The weird <span></span> wrapper around the "." is to stop github from automatically making it into a hyperlink. -->
 
-| node<span>.</span>name | node.title | score |
+| node<span>.</span>имя | node.title | оценка |
 | :--- | :--- | :--- |
-| Joseph | Joseph (son of Jacob) | 11.35 |
-| Joseph | Joseph (son of Asaph) | 11.35 |
-| Joseph | Joseph (son of Judah) | 11.35 |
-| Joseph | Joseph | 7.86 |
+| Иосиф | Иосиф (сын Иакова) | 11.35 |
+| Иосиф | Иосиф (сын Асаф) | 11.35 |
+| Иосиф | Иосиф (сын Иуды) | 11.35 |
+| Иосиф | Иосиф | 7.86 |
 
-## Helpful Resources
+<a id="helpful-resources"></a>
+## Полезные ресурсы
 
-- [Neo4j GraphAcademy](https://graphacademy.neo4j.com/): free courses, including an introduction to Neo4j and Cypher
-- [Cypher Cheat Sheet](https://neo4j.com/docs/cypher-manual/current/cheat-sheet/)
-- [Full-text index query syntax](https://neo4j.com/docs/cypher-manual/current/indexes/semantic-indexes/full-text-indexes/)
-- [Neo4j Sandbox](https://neo4j.com/sandbox/): free, temporary hosted databases with example use cases
+- [Neo4j GraphAcademy](https://graphacademy.neo4j.com/): бесплатные курсы, включая введение в Neo4j и Cypher
+- [Шпаргалка по Cypher](https://neo4j.com/docs/cypher-manual/current/cheat-sheet/)
+- [Синтаксис полнотекстового индексного запроса](https://neo4j.com/docs/cypher-manual/current/indexes/semantic-indexes/full-text-indexes/)
+- [Песочница Neo4j](https://neo4j.com/sandbox/): бесплатные временные размещенные базы данных с примерами использования

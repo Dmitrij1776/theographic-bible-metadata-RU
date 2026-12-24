@@ -1,28 +1,31 @@
-# Documentation
+<a id="documentation"></a>
+# Документация
 
-> Whether therefore ye eat, or drink, or whatsoever ye do, do all to the glory of God. (1 Corinthians 10:31) ← *including documentation!*
+> Поэтому едите ли, или пьете, или что бы вы ни делали, все делайте во славу Божью. (1-е Коринфянам 10:31) ← *в том числе и документацию!*
 
-Theographic is a knowledge graph of the Bible that links every verse of the King James Version to the people, places, events, and dictionary entries it mentions. These pages explain how to get the data and how to read it.
+Theographic — граф знаний о Библии, связывающий каждый стих Библии короля Иакова с упомянутыми в нем людьми, местами, событиями и словарными статьями. На этих страницах объясняется, как получить и использовать данные.
 
-## Start here
+<a id="start-here"></a>
+## С чего начать
 
-| If you want to… | Read |
+| Задача | Материал |
 |---|---|
-| Download the data and pick a format | [Data Formats and Downloads](other-data-formats-csv-json-etc.md) |
-| Understand every field in the JSON/CSV files | [JSON Fields Documentation](json-fields-documentation.md) |
-| Build a timeline or work with dates | [Chronology and Dates](chronology-and-dates.md) |
-| Query live without downloading anything | [GraphQL API](api-documentation.md) |
-| Load the data into a graph database | [Neo4j Graph Documentation](neo4j-graph-documentation.md) |
-| Make maps | [Geospatial Data](geospatial-data.md) |
-| Browse and filter in a spreadsheet | [View and Export Data with Airtable](view-and-export-data-with-airtable.md) |
-| Know where the data comes from | [Data Source Bibliography](data-source-bibliography.md) |
-| See known problems in the data and what has been fixed | [Data Quality Ledger](../data-quality/README.md) and [Corrections Log](../data-quality/corrections-log.md) |
-| Help out or report an error | [Contributing](contributing.md) |
+| Скачать данные и выбрать формат | [Форматы данных и скачивание](other-data-formats-csv-json-etc.md) |
+| Разобраться в полях JSON- и CSV-файлов | [Описание полей JSON](json-fields-documentation.md) |
+| Построить хронологию или работать с датами | [Хронология и даты](chronology-and-dates.md) |
+| Выполнять запросы без скачивания данных | [GraphQL API](api-documentation.md) |
+| Загрузить данные в графовую базу | [Документация графа Neo4j](neo4j-graph-documentation.md) |
+| Создать карты | [Геопространственные данные](geospatial-data.md) |
+| Просматривать и фильтровать данные в таблице | [Просмотр и экспорт данных в Airtable](view-and-export-data-with-airtable.md) |
+| Узнать об источниках данных | [Библиография источников](data-source-bibliography.md) |
+| Посмотреть известные проблемы и исправления | [Реестр качества данных](../data-quality/README.md) и [журнал исправлений](../data-quality/corrections-log.md) |
+| Помочь проекту или сообщить об ошибке | [Участие в проекте](contributing.md) |
 
-## Key facts
+<a id="key-facts"></a>
+## Основные сведения
 
-- **Text:** King James Version, 1769 Cambridge edition. 66 books, 1,189 chapters, 31,102 verses.
-- **Entities:** 3,067 people, 1,298 place records (1,030 distinct places once other names are merged; see [Geospatial Data](geospatial-data.md)), 450 events, 23 people groups, and 6,519 Easton's Bible Dictionary entries.
-- **Chronology:** Event dates and people's birth and death years follow Dr. Floyd Nolen Jones, *The Chronology of the Old Testament*. Year fields use two numbering conventions; see [Chronology and Dates](chronology-and-dates.md#year-numbering-conventions).
-- **Data quality:** Known problems are tracked in [`data-quality/issues.yaml`](../data-quality/issues.yaml), and fixes are summarized each month in the [corrections log](../data-quality/corrections-log.md).
-- **License:** [CC BY-SA 4.0](../LICENSE).
+- **Текст:** Библия короля Иакова на русском языке, БКИ 2025; основа исходного проекта — Кембриджское издание 1769 года. 66 книг, 1 189 глав, 31 102 стиха.
+- **Объекты:** 3 068 человек, 1 296 записей о местах (см. [геопространственные данные](geospatial-data.md)), 501 событие, 23 группы людей и 6 519 статей библейского словаря Истона.
+- **Хронология:** даты событий и годы рождения и смерти людей следуют работе Флойда Нолена Джонса *The Chronology of the Old Testament*. Годы записываются с астрономической нумерацией ISO 8601; см. [хронологию и даты](chronology-and-dates.md#year-numbering-conventions).
+- **Качество данных:** известные проблемы записываются в [`data-quality/issues.yaml`](../data-quality/issues.yaml), а исправления ежемесячно описываются в [журнале исправлений](../data-quality/corrections-log.md).
+- **Лицензия:** [CC BY-SA 4.0](../LICENSE).

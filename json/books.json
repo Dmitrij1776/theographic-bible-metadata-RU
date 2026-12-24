@@ -5,10 +5,10 @@
         "fields": {
             "osisName": "Gen",
             "bookOrder": 1,
-            "bookName": "Genesis",
-            "bookDiv": "Pentateuch",
-            "testament": "Old Testament",
-            "shortName": "Ge",
+            "bookName": "Генезис",
+            "bookDiv": "Пятикнижие",
+            "testament": "Старый Завет",
+            "shortName": "Ген.",
             "slug": "gen",
             "chapters": [
                 "recViIBdFQyyJQtzE",
@@ -1603,7 +1603,8 @@
             ],
             "writers": [
                 "moses_2108"
-            ]
+            ],
+            "fullName": "Первая книга Моисея. Генезис"
         }
     },
     {
@@ -1612,10 +1613,10 @@
         "fields": {
             "osisName": "Exod",
             "bookOrder": 2,
-            "bookName": "Exodus",
-            "bookDiv": "Pentateuch",
-            "testament": "Old Testament",
-            "shortName": "Ex",
+            "bookName": "Исход",
+            "bookDiv": "Пятикнижие",
+            "testament": "Старый Завет",
+            "shortName": "Исх.",
             "slug": "exod",
             "chapters": [
                 "rec1yPgl5iaGn05J8",
@@ -2880,7 +2881,8 @@
             ],
             "writers": [
                 "moses_2108"
-            ]
+            ],
+            "fullName": "Вторая книга Моисея. Исход"
         }
     },
     {
@@ -2889,10 +2891,10 @@
         "fields": {
             "osisName": "Lev",
             "bookOrder": 3,
-            "bookName": "Leviticus",
-            "bookDiv": "Pentateuch",
-            "testament": "Old Testament",
-            "shortName": "Le",
+            "bookName": "Левит",
+            "bookDiv": "Пятикнижие",
+            "testament": "Старый Завет",
+            "shortName": "Лев.",
             "slug": "lev",
             "chapters": [
                 "recPbcf8q1Q8v1vyT",
@@ -3790,7 +3792,8 @@
             ],
             "writers": [
                 "moses_2108"
-            ]
+            ],
+            "fullName": "Третья книга Моисея. Левит"
         }
     },
     {
@@ -3799,10 +3802,10 @@
         "fields": {
             "osisName": "Num",
             "bookOrder": 4,
-            "bookName": "Numbers",
-            "bookDiv": "Pentateuch",
-            "testament": "Old Testament",
-            "shortName": "Nu",
+            "bookName": "Числа",
+            "bookDiv": "Пятикнижие",
+            "testament": "Старый Завет",
+            "shortName": "Чис.",
             "slug": "num",
             "chapters": [
                 "rec02lZpELyizXrU2",
@@ -5138,7 +5141,8 @@
             ],
             "writers": [
                 "moses_2108"
-            ]
+            ],
+            "fullName": "Четвертая книга Моисея. Числа"
         }
     },
     {
@@ -5147,10 +5151,10 @@
         "fields": {
             "osisName": "Deut",
             "bookOrder": 5,
-            "bookName": "Deuteronomy",
-            "bookDiv": "Pentateuch",
-            "testament": "Old Testament",
-            "shortName": "Dt",
+            "bookName": "Второзаконие",
+            "bookDiv": "Пятикнижие",
+            "testament": "Старый Завет",
+            "shortName": "Втор.",
             "slug": "deut",
             "chapters": [
                 "recg0BgJlU23c03HG",
@@ -6155,7 +6159,8 @@
             ],
             "writers": [
                 "moses_2108"
-            ]
+            ],
+            "fullName": "Пятая книга Моисея. Второзаконие"
         }
     },
     {
@@ -6164,10 +6169,10 @@
         "fields": {
             "osisName": "Josh",
             "bookOrder": 6,
-            "bookName": "Joshua",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "Jos",
+            "bookName": "Иошуа",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "Иош.",
             "slug": "josh",
             "chapters": [
                 "recPDXtVWeiGPUqfO",
@@ -6861,7 +6866,8 @@
             ],
             "writers": [
                 "joshua_1727"
-            ]
+            ],
+            "fullName": "Книга Иошуа"
         }
     },
     {
@@ -6870,10 +6876,10 @@
         "fields": {
             "osisName": "Judg",
             "bookOrder": 7,
-            "bookName": "Judges",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "Jdg",
+            "bookName": "Судьи",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "Суд.",
             "slug": "judg",
             "chapters": [
                 "recQ9L6sfa0CWf8GS",
@@ -7524,7 +7530,8 @@
             ],
             "writers": [
                 "samuel_2469"
-            ]
+            ],
+            "fullName": "Книга Судей"
         }
     },
     {
@@ -7533,10 +7540,10 @@
         "fields": {
             "osisName": "Ruth",
             "bookOrder": 8,
-            "bookName": "Ruth",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "Ru",
+            "bookName": "Руфь",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "Руф.",
             "slug": "ruth",
             "chapters": [
                 "recPjfSkXwKJVsj3O",
@@ -7637,7 +7644,8 @@
             ],
             "writers": [
                 "samuel_2469"
-            ]
+            ],
+            "fullName": "Книга Руфи"
         }
     },
     {
@@ -7646,10 +7654,10 @@
         "fields": {
             "osisName": "1Sam",
             "bookOrder": 9,
-            "bookName": "1 Samuel",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "1Sa",
+            "bookName": "1-я Самуила",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "1 Сам.",
             "slug": "1sam",
             "chapters": [
                 "rec9G8e7trKJtRjM0",
@@ -8504,7 +8512,8 @@
                 "samuel_2469",
                 "gad_1263",
                 "nathan_2153"
-            ]
+            ],
+            "fullName": "Первая книга Самуила. (1-я книга царей)"
         }
     },
     {
@@ -8513,10 +8522,10 @@
         "fields": {
             "osisName": "2Sam",
             "bookOrder": 10,
-            "bookName": "2 Samuel",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "2Sa",
+            "bookName": "2-я Самуила",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "2 Сам.",
             "slug": "2sam",
             "chapters": [
                 "recn4ESCpiFjeGaCY",
@@ -9249,7 +9258,8 @@
                 "samuel_2469",
                 "gad_1263",
                 "nathan_2153"
-            ]
+            ],
+            "fullName": "Вторая книга Самуила. (2-я книга царей)"
         }
     },
     {
@@ -9258,10 +9268,10 @@
         "fields": {
             "osisName": "1Kgs",
             "bookOrder": 11,
-            "bookName": "1 Kings",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "1Ki",
+            "bookName": "1-я Царей",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "1 Цар.",
             "slug": "1kgs",
             "chapters": [
                 "rec4djrICdGSICvxX",
@@ -10111,7 +10121,8 @@
             ],
             "writers": [
                 "jeremiah_853"
-            ]
+            ],
+            "fullName": "Первая книга Царей (3-я книга царей)"
         }
     },
     {
@@ -10120,10 +10131,10 @@
         "fields": {
             "osisName": "2Kgs",
             "bookOrder": 12,
-            "bookName": "2 Kings",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "2Ki",
+            "bookName": "2-я Царей",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "2 Цар.",
             "slug": "2kgs",
             "chapters": [
                 "recaznGTmwKOSIzKw",
@@ -10879,7 +10890,8 @@
             ],
             "writers": [
                 "jeremiah_853"
-            ]
+            ],
+            "fullName": "Вторая книга Царей (4-я книга царей)"
         }
     },
     {
@@ -10888,10 +10900,10 @@
         "fields": {
             "osisName": "1Chr",
             "bookOrder": 13,
-            "bookName": "1 Chronicles",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "1Ch",
+            "bookName": "1-я Хроник",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "1 Хр.",
             "slug": "1chr",
             "chapters": [
                 "recRAcqtgn28zXm1a",
@@ -11874,7 +11886,8 @@
             ],
             "writers": [
                 "ezra_1245"
-            ]
+            ],
+            "fullName": "Первая книга Хроник"
         }
     },
     {
@@ -11883,10 +11896,10 @@
         "fields": {
             "osisName": "2Chr",
             "bookOrder": 14,
-            "bookName": "2 Chronicles",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "2Ch",
+            "bookName": "2-я Хроник",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "2 Хр.",
             "slug": "2chr",
             "chapters": [
                 "recgaZgmvFdgwgfzp",
@@ -12756,7 +12769,8 @@
             ],
             "writers": [
                 "ezra_1245"
-            ]
+            ],
+            "fullName": "Вторая книга Хроник"
         }
     },
     {
@@ -12765,10 +12779,10 @@
         "fields": {
             "osisName": "Ezra",
             "bookOrder": 15,
-            "bookName": "Ezra",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "Ezr",
+            "bookName": "Езра",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "Езр.",
             "slug": "ezra",
             "chapters": [
                 "rec8NRZuBuX6duX0i",
@@ -13070,7 +13084,8 @@
             ],
             "writers": [
                 "ezra_1245"
-            ]
+            ],
+            "fullName": "Езра"
         }
     },
     {
@@ -13079,10 +13094,10 @@
         "fields": {
             "osisName": "Neh",
             "bookOrder": 16,
-            "bookName": "Nehemiah",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "Ne",
+            "bookName": "Неемия",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "Неем.",
             "slug": "neh",
             "chapters": [
                 "recjHwBVHfYo4JY5D",
@@ -13513,7 +13528,8 @@
             ],
             "writers": [
                 "nehemiah_2172"
-            ]
+            ],
+            "fullName": "Книга Неемии"
         }
     },
     {
@@ -13522,10 +13538,10 @@
         "fields": {
             "osisName": "Esth",
             "bookOrder": 17,
-            "bookName": "Esther",
-            "bookDiv": "Historical",
-            "testament": "Old Testament",
-            "shortName": "Es",
+            "bookName": "Есфирь",
+            "bookDiv": "Исторические книги",
+            "testament": "Старый Завет",
+            "shortName": "Есф.",
             "slug": "esth",
             "chapters": [
                 "recpsbvzNqOs4mik2",
@@ -13714,7 +13730,8 @@
             ],
             "writers": [
                 "mordecai_2107"
-            ]
+            ],
+            "fullName": "Книга Есфири"
         }
     },
     {
@@ -13723,10 +13740,10 @@
         "fields": {
             "osisName": "Job",
             "bookOrder": 18,
-            "bookName": "Job",
-            "bookDiv": "Poetry-Wisdom",
-            "testament": "Old Testament",
-            "shortName": "Job",
+            "bookName": "Иов",
+            "bookDiv": "Поэзия и книги мудрости",
+            "testament": "Старый Завет",
+            "shortName": "Иов",
             "slug": "job",
             "chapters": [
                 "recaEis0tGGoX9S9m",
@@ -14850,7 +14867,8 @@
             ],
             "writers": [
                 "moses_2108"
-            ]
+            ],
+            "fullName": "Книга Иова"
         }
     },
     {
@@ -14859,10 +14877,10 @@
         "fields": {
             "osisName": "Ps",
             "bookOrder": 19,
-            "bookName": "Psalms",
-            "bookDiv": "Poetry-Wisdom",
-            "testament": "Old Testament",
-            "shortName": "Ps",
+            "bookName": "Псалмы",
+            "bookDiv": "Поэзия и книги мудрости",
+            "testament": "Старый Завет",
+            "shortName": "Пс.",
             "slug": "ps",
             "chapters": [
                 "recN5roZArs4UW8ij",
@@ -17490,7 +17508,8 @@
                 "heman_1488",
                 "ethan_1222",
                 "moses_2108"
-            ]
+            ],
+            "fullName": "Книга Псалмов"
         }
     },
     {
@@ -17499,10 +17518,10 @@
         "fields": {
             "osisName": "Prov",
             "bookOrder": 20,
-            "bookName": "Proverbs",
-            "bookDiv": "Poetry-Wisdom",
-            "testament": "Old Testament",
-            "shortName": "Pr",
+            "bookName": "Притчи",
+            "bookDiv": "Поэзия и книги мудрости",
+            "testament": "Старый Завет",
+            "shortName": "Прит.",
             "slug": "prov",
             "chapters": [
                 "rec6j5h8oblJDEU5Q",
@@ -18462,7 +18481,8 @@
                 "solomon_2762",
                 "agur_112",
                 "lemuel_1817"
-            ]
+            ],
+            "fullName": "Притчи"
         }
     },
     {
@@ -18471,10 +18491,10 @@
         "fields": {
             "osisName": "Eccl",
             "bookOrder": 21,
-            "bookName": "Ecclesiastes",
-            "bookDiv": "Poetry-Wisdom",
-            "testament": "Old Testament",
-            "shortName": "Ec",
+            "bookName": "Екклесиаст",
+            "bookDiv": "Поэзия и книги мудрости",
+            "testament": "Старый Завет",
+            "shortName": "Еккл.",
             "slug": "eccl",
             "chapters": [
                 "recuWzq6lVIM0Ik6Z",
@@ -18720,7 +18740,8 @@
             ],
             "writers": [
                 "solomon_2762"
-            ]
+            ],
+            "fullName": "Екклесиаст"
         }
     },
     {
@@ -18729,10 +18750,10 @@
         "fields": {
             "osisName": "Song",
             "bookOrder": 22,
-            "bookName": "Song of Solomon",
-            "bookDiv": "Poetry-Wisdom",
-            "testament": "Old Testament",
-            "shortName": "So",
+            "bookName": "Песнь Соломона",
+            "bookDiv": "Поэзия и книги мудрости",
+            "testament": "Старый Завет",
+            "shortName": "Песн.",
             "slug": "song",
             "chapters": [
                 "recVxN6RaimjF2UuX",
@@ -18869,7 +18890,8 @@
             ],
             "writers": [
                 "solomon_2762"
-            ]
+            ],
+            "fullName": "Песнь Соломона"
         }
     },
     {
@@ -18878,10 +18900,10 @@
         "fields": {
             "osisName": "Isa",
             "bookOrder": 23,
-            "bookName": "Isaiah",
-            "bookDiv": "Major Prophets",
-            "testament": "Old Testament",
-            "shortName": "Is",
+            "bookName": "Исаия",
+            "bookDiv": "Большие пророки",
+            "testament": "Старый Завет",
+            "shortName": "Ис.",
             "slug": "isa",
             "chapters": [
                 "recStU2XGk8b6PoYs",
@@ -20251,7 +20273,8 @@
             ],
             "writers": [
                 "isaiah_617"
-            ]
+            ],
+            "fullName": "Книга пророка Исаии"
         }
     },
     {
@@ -20260,10 +20283,10 @@
         "fields": {
             "osisName": "Jer",
             "bookOrder": 24,
-            "bookName": "Jeremiah",
-            "bookDiv": "Major Prophets",
-            "testament": "Old Testament",
-            "shortName": "Je",
+            "bookName": "Иеремия",
+            "bookDiv": "Большие пророки",
+            "testament": "Старый Завет",
+            "shortName": "Иер.",
             "slug": "jer",
             "chapters": [
                 "recPpD9bU4aQLXoZt",
@@ -21691,7 +21714,8 @@
             ],
             "writers": [
                 "jeremiah_853"
-            ]
+            ],
+            "fullName": "Книга пророка Иеремии"
         }
     },
     {
@@ -21700,10 +21724,10 @@
         "fields": {
             "osisName": "Lam",
             "bookOrder": 25,
-            "bookName": "Lamentations",
-            "bookDiv": "Poetry-Wisdom",
-            "testament": "Old Testament",
-            "shortName": "La",
+            "bookName": "Плач Иеремии",
+            "bookDiv": "Поэзия и книги мудрости",
+            "testament": "Старый Завет",
+            "shortName": "Плач",
             "slug": "lam",
             "chapters": [
                 "recdD0TKc7mI3uNCT",
@@ -21874,7 +21898,8 @@
             ],
             "writers": [
                 "jeremiah_853"
-            ]
+            ],
+            "fullName": "Плач Иеремии"
         }
     },
     {
@@ -21883,10 +21908,10 @@
         "fields": {
             "osisName": "Ezek",
             "bookOrder": 26,
-            "bookName": "Ezekiel",
-            "bookDiv": "Major Prophets",
-            "testament": "Old Testament",
-            "shortName": "Eze",
+            "bookName": "Иезекииль",
+            "bookDiv": "Большие пророки",
+            "testament": "Старый Завет",
+            "shortName": "Иез.",
             "slug": "ezek",
             "chapters": [
                 "rec9Id9FvFWZsCiP3",
@@ -23219,7 +23244,8 @@
             ],
             "writers": [
                 "ezekiel_1237"
-            ]
+            ],
+            "fullName": "Книга пророка Иезекииля"
         }
     },
     {
@@ -23228,10 +23254,10 @@
         "fields": {
             "osisName": "Dan",
             "bookOrder": 27,
-            "bookName": "Daniel",
-            "bookDiv": "Major Prophets",
-            "testament": "Old Testament",
-            "shortName": "Da",
+            "bookName": "Даниил",
+            "bookDiv": "Большие пророки",
+            "testament": "Старый Завет",
+            "shortName": "Дан.",
             "slug": "dan",
             "chapters": [
                 "recmLiaKC4BlBgcJ6",
@@ -23612,7 +23638,8 @@
             ],
             "writers": [
                 "daniel_975"
-            ]
+            ],
+            "fullName": "Книга Даниила"
         }
     },
     {
@@ -23621,10 +23648,10 @@
         "fields": {
             "osisName": "Hos",
             "bookOrder": 28,
-            "bookName": "Hosea",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Ho",
+            "bookName": "Осия",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Ос.",
             "slug": "hos",
             "chapters": [
                 "recbMqY9XC3iTy7Eo",
@@ -23847,7 +23874,8 @@
             ],
             "writers": [
                 "hosea_1555"
-            ]
+            ],
+            "fullName": "Осия"
         }
     },
     {
@@ -23856,10 +23884,10 @@
         "fields": {
             "osisName": "Joel",
             "bookOrder": 29,
-            "bookName": "Joel",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Joe",
+            "bookName": "Иоиль",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Иоил.",
             "slug": "joel",
             "chapters": [
                 "rechyIHsQA1aHYHvj",
@@ -23947,7 +23975,8 @@
             ],
             "writers": [
                 "joel_1660"
-            ]
+            ],
+            "fullName": "Иоиль"
         }
     },
     {
@@ -23956,10 +23985,10 @@
         "fields": {
             "osisName": "Amos",
             "bookOrder": 30,
-            "bookName": "Amos",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Am",
+            "bookName": "Амос",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Ам.",
             "slug": "amos",
             "chapters": [
                 "recMNsXEXZGhaUWxF",
@@ -24126,7 +24155,8 @@
             ],
             "writers": [
                 "amos_238"
-            ]
+            ],
+            "fullName": "Амос"
         }
     },
     {
@@ -24135,10 +24165,10 @@
         "fields": {
             "osisName": "Obad",
             "bookOrder": 31,
-            "bookName": "Obadiah",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Ob",
+            "bookName": "Овадия",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Овад.",
             "slug": "obad",
             "chapters": [
                 "recuRl2mIQ2E3O5ia"
@@ -24172,7 +24202,8 @@
             ],
             "writers": [
                 "obadiah_2226"
-            ]
+            ],
+            "fullName": "Овадия"
         }
     },
     {
@@ -24181,10 +24212,10 @@
         "fields": {
             "osisName": "Jonah",
             "bookOrder": 32,
-            "bookName": "Jonah",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Jon",
+            "bookName": "Иона",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Ион.",
             "slug": "jonah",
             "chapters": [
                 "recfQpq6IfbfPnvAw",
@@ -24248,7 +24279,8 @@
             ],
             "writers": [
                 "jonah_1689"
-            ]
+            ],
+            "fullName": "Иона"
         }
     },
     {
@@ -24257,10 +24289,10 @@
         "fields": {
             "osisName": "Mic",
             "bookOrder": 33,
-            "bookName": "Micah",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Mic",
+            "bookName": "Михей",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Мих.",
             "slug": "mic",
             "chapters": [
                 "recgtAFbPOHLarZPq",
@@ -24384,7 +24416,8 @@
             ],
             "writers": [
                 "micah_2053"
-            ]
+            ],
+            "fullName": "Михей"
         }
     },
     {
@@ -24393,10 +24426,10 @@
         "fields": {
             "osisName": "Nah",
             "bookOrder": 34,
-            "bookName": "Nahum",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Na",
+            "bookName": "Наум",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Наум",
             "slug": "nah",
             "chapters": [
                 "recH94xNn0RLK1KHF",
@@ -24458,7 +24491,8 @@
             ],
             "writers": [
                 "nahum_2145"
-            ]
+            ],
+            "fullName": "Наум"
         }
     },
     {
@@ -24467,10 +24501,10 @@
         "fields": {
             "osisName": "Hab",
             "bookOrder": 35,
-            "bookName": "Habakkuk",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Hab",
+            "bookName": "Аввакум",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Авв.",
             "slug": "hab",
             "chapters": [
                 "recy9m5h2HIVdqmtm",
@@ -24541,7 +24575,8 @@
             ],
             "writers": [
                 "habakkuk_1334"
-            ]
+            ],
+            "fullName": "Аввакум"
         }
     },
     {
@@ -24550,10 +24585,10 @@
         "fields": {
             "osisName": "Zeph",
             "bookOrder": 36,
-            "bookName": "Zephaniah",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Zep",
+            "bookName": "Зефания",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Зеф.",
             "slug": "zeph",
             "chapters": [
                 "recdpwqNwwulfFUzq",
@@ -24621,7 +24656,8 @@
             ],
             "writers": [
                 "zephaniah_3040"
-            ]
+            ],
+            "fullName": "Зефания"
         }
     },
     {
@@ -24630,10 +24666,10 @@
         "fields": {
             "osisName": "Hag",
             "bookOrder": 37,
-            "bookName": "Haggai",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Hag",
+            "bookName": "Аггей",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Агг.",
             "slug": "hag",
             "chapters": [
                 "recDmg4smCLEkR1ED",
@@ -24685,7 +24721,8 @@
             ],
             "writers": [
                 "haggai_1349"
-            ]
+            ],
+            "fullName": "Аггей"
         }
     },
     {
@@ -24694,10 +24731,10 @@
         "fields": {
             "osisName": "Zech",
             "bookOrder": 38,
-            "bookName": "Zechariah",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Zec",
+            "bookName": "Захария",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Зах.",
             "slug": "zech",
             "chapters": [
                 "recRFbcPnVUQNYnwL",
@@ -24934,7 +24971,8 @@
             ],
             "writers": [
                 "zechariah_3016"
-            ]
+            ],
+            "fullName": "Захария"
         }
     },
     {
@@ -24943,10 +24981,10 @@
         "fields": {
             "osisName": "Mal",
             "bookOrder": 39,
-            "bookName": "Malachi",
-            "bookDiv": "Minor Prophets",
-            "testament": "Old Testament",
-            "shortName": "Mal",
+            "bookName": "Малахия",
+            "bookDiv": "Малые пророки",
+            "testament": "Старый Завет",
+            "shortName": "Мал.",
             "slug": "mal",
             "chapters": [
                 "rec2OiKN1eC4I8Sd9",
@@ -25017,7 +25055,8 @@
             ],
             "writers": [
                 "malachi_1899"
-            ]
+            ],
+            "fullName": "Малахия"
         }
     },
     {
@@ -25026,10 +25065,10 @@
         "fields": {
             "osisName": "Matt",
             "bookOrder": 40,
-            "bookName": "Matthew",
-            "bookDiv": "Gospels",
-            "testament": "New Testament",
-            "shortName": "Mt",
+            "bookName": "Матфей",
+            "bookDiv": "Евангелия",
+            "testament": "Новый Завет",
+            "shortName": "Мф.",
             "slug": "matt",
             "yearWritten": "50",
             "chapters": [
@@ -26142,7 +26181,8 @@
             ],
             "writers": [
                 "matthew_1971"
-            ]
+            ],
+            "fullName": "Евангелие согласно Св. Матфею"
         }
     },
     {
@@ -26151,10 +26191,10 @@
         "fields": {
             "osisName": "Mark",
             "bookOrder": 41,
-            "bookName": "Mark",
-            "bookDiv": "Gospels",
-            "testament": "New Testament",
-            "shortName": "Mk",
+            "bookName": "Марк",
+            "bookDiv": "Евангелия",
+            "testament": "Новый Завет",
+            "shortName": "Мк.",
             "slug": "mark",
             "yearWritten": "67",
             "chapters": [
@@ -26862,7 +26902,8 @@
             ],
             "writers": [
                 "mark_1679"
-            ]
+            ],
+            "fullName": "Евангелие согласно Св. Марку"
         }
     },
     {
@@ -26871,10 +26912,10 @@
         "fields": {
             "osisName": "Luke",
             "bookOrder": 42,
-            "bookName": "Luke",
-            "bookDiv": "Gospels",
-            "testament": "New Testament",
-            "shortName": "Lu",
+            "bookName": "Лука",
+            "bookDiv": "Евангелия",
+            "testament": "Новый Завет",
+            "shortName": "Лк.",
             "slug": "luke",
             "yearWritten": "57",
             "chapters": [
@@ -28063,7 +28104,8 @@
             ],
             "writers": [
                 "luke_1836"
-            ]
+            ],
+            "fullName": "Евангелие согласно Св. Луке"
         }
     },
     {
@@ -28072,10 +28114,10 @@
         "fields": {
             "osisName": "John",
             "bookOrder": 43,
-            "bookName": "John",
-            "bookDiv": "Gospels",
-            "testament": "New Testament",
-            "shortName": "Jn",
+            "bookName": "Иоанн",
+            "bookDiv": "Евангелия",
+            "testament": "Новый Завет",
+            "shortName": "Ин.",
             "slug": "john",
             "chapters": [
                 "recRewBbXS7mVg3NN",
@@ -28987,7 +29029,8 @@
             ],
             "writers": [
                 "john_1677"
-            ]
+            ],
+            "fullName": "Евангелие согласно Св. Иоанну"
         }
     },
     {
@@ -28996,10 +29039,10 @@
         "fields": {
             "osisName": "Acts",
             "bookOrder": 44,
-            "bookName": "Acts",
-            "bookDiv": "Acts",
-            "testament": "New Testament",
-            "shortName": "Ac",
+            "bookName": "Деяния",
+            "bookDiv": "Деяния",
+            "testament": "Новый Завет",
+            "shortName": "Деян.",
             "slug": "acts",
             "yearWritten": "61",
             "chapters": [
@@ -30048,7 +30091,8 @@
             ],
             "writers": [
                 "luke_1836"
-            ]
+            ],
+            "fullName": "Деяния Апостолов"
         }
     },
     {
@@ -30057,10 +30101,10 @@
         "fields": {
             "osisName": "Rom",
             "bookOrder": 45,
-            "bookName": "Romans",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "Ro",
+            "bookName": "Римлянам",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "Рим.",
             "slug": "rom",
             "yearWritten": "57",
             "placeWritten": [
@@ -30526,7 +30570,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Послание к Римлянам"
         }
     },
     {
@@ -30535,10 +30580,10 @@
         "fields": {
             "osisName": "1Cor",
             "bookOrder": 46,
-            "bookName": "1 Corinthians",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "1Co",
+            "bookName": "1-е Коринфянам",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "1 Кор.",
             "slug": "1cor",
             "yearWritten": "56",
             "placeWritten": [
@@ -31008,7 +31053,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Первое послание к Коринфянам"
         }
     },
     {
@@ -31017,10 +31063,10 @@
         "fields": {
             "osisName": "2Cor",
             "bookOrder": 47,
-            "bookName": "2 Corinthians",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "2Co",
+            "bookName": "2-е Коринфянам",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "2 Кор.",
             "slug": "2cor",
             "yearWritten": "56",
             "placeWritten": [
@@ -31307,7 +31353,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Второе послание к Коринфянам"
         }
     },
     {
@@ -31316,10 +31363,10 @@
         "fields": {
             "osisName": "Gal",
             "bookOrder": 48,
-            "bookName": "Galatians",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "Ga",
+            "bookName": "Галатам",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "Гал.",
             "slug": "gal",
             "yearWritten": "49",
             "placeWritten": [
@@ -31491,7 +31538,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Послание к Галатам"
         }
     },
     {
@@ -31500,10 +31548,10 @@
         "fields": {
             "osisName": "Eph",
             "bookOrder": 49,
-            "bookName": "Ephesians",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "Eph",
+            "bookName": "Эфесянам",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "Эф.",
             "slug": "eph",
             "yearWritten": "61",
             "placeWritten": [
@@ -31681,7 +31729,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Послание к Эфесянам"
         }
     },
     {
@@ -31690,10 +31739,10 @@
         "fields": {
             "osisName": "Phil",
             "bookOrder": 50,
-            "bookName": "Philippians",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "Php",
+            "bookName": "Филиппийцам",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "Флп.",
             "slug": "phil",
             "yearWritten": "61",
             "placeWritten": [
@@ -31818,7 +31867,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Послание к Филиппийцам"
         }
     },
     {
@@ -31827,10 +31877,10 @@
         "fields": {
             "osisName": "Col",
             "bookOrder": 51,
-            "bookName": "Colossians",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "Col",
+            "bookName": "Колоссянам",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "Кол.",
             "slug": "col",
             "yearWritten": "61",
             "placeWritten": [
@@ -31946,7 +31996,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Послание к Колоссянам"
         }
     },
     {
@@ -31955,10 +32006,10 @@
         "fields": {
             "osisName": "1Thess",
             "bookOrder": 52,
-            "bookName": "1 Thessalonians",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "1Th",
+            "bookName": "1-е Фессалоникийцам",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "1 Фес.",
             "slug": "1thess",
             "yearWritten": "51",
             "placeWritten": [
@@ -32069,7 +32120,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Первое послание к Фессалоникийцам"
         }
     },
     {
@@ -32078,10 +32130,10 @@
         "fields": {
             "osisName": "2Thess",
             "bookOrder": 53,
-            "bookName": "2 Thessalonians",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "2Th",
+            "bookName": "2-е Фессалоникийцам",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "2 Фес.",
             "slug": "2thess",
             "yearWritten": "51",
             "placeWritten": [
@@ -32148,7 +32200,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Второе послание к Фессалоникийцам"
         }
     },
     {
@@ -32157,10 +32210,10 @@
         "fields": {
             "osisName": "1Tim",
             "bookOrder": 54,
-            "bookName": "1 Timothy",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "1Ti",
+            "bookName": "1-е Тимофею",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "1 Тим.",
             "slug": "1tim",
             "yearWritten": "63",
             "chapters": [
@@ -32293,7 +32346,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Первое послание к Тимофею"
         }
     },
     {
@@ -32302,10 +32356,10 @@
         "fields": {
             "osisName": "2Tim",
             "bookOrder": 55,
-            "bookName": "2 Timothy",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "2Ti",
+            "bookName": "2-е Тимофею",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "2 Тим.",
             "slug": "2tim",
             "yearWritten": "66",
             "placeWritten": [
@@ -32409,7 +32463,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Второе послание к Тимофею"
         }
     },
     {
@@ -32418,10 +32473,10 @@
         "fields": {
             "osisName": "Titus",
             "bookOrder": 56,
-            "bookName": "Titus",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "Tit",
+            "bookName": "Титу",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "Тит.",
             "slug": "titus",
             "yearWritten": "63",
             "chapters": [
@@ -32484,7 +32539,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Послание к Титу"
         }
     },
     {
@@ -32493,10 +32549,10 @@
         "fields": {
             "osisName": "Phlm",
             "bookOrder": 57,
-            "bookName": "Philemon",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "Phm",
+            "bookName": "Филимону",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "Флм.",
             "slug": "phlm",
             "yearWritten": "61",
             "placeWritten": [
@@ -32539,7 +32595,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Послание к Филимону"
         }
     },
     {
@@ -32548,10 +32605,10 @@
         "fields": {
             "osisName": "Heb",
             "bookOrder": 58,
-            "bookName": "Hebrews",
-            "bookDiv": "Pauline Epistles",
-            "testament": "New Testament",
-            "shortName": "Heb",
+            "bookName": "Евреям",
+            "bookDiv": "Послания Павла",
+            "testament": "Новый Завет",
+            "shortName": "Евр.",
             "slug": "heb",
             "yearWritten": "67",
             "chapters": [
@@ -32881,7 +32938,8 @@
             ],
             "writers": [
                 "paul_2479"
-            ]
+            ],
+            "fullName": "Послание к Евреям"
         }
     },
     {
@@ -32890,10 +32948,10 @@
         "fields": {
             "osisName": "Jas",
             "bookOrder": 59,
-            "bookName": "James",
-            "bookDiv": "General Epistles",
-            "testament": "New Testament",
-            "shortName": "Jas",
+            "bookName": "Иаков",
+            "bookDiv": "Соборные послания",
+            "testament": "Новый Завет",
+            "shortName": "Иак.",
             "slug": "jas",
             "yearWritten": "45",
             "chapters": [
@@ -33020,7 +33078,8 @@
             ],
             "writers": [
                 "james_719"
-            ]
+            ],
+            "fullName": "Послание Иакова"
         }
     },
     {
@@ -33029,10 +33088,10 @@
         "fields": {
             "osisName": "1Pet",
             "bookOrder": 60,
-            "bookName": "1 Peter",
-            "bookDiv": "General Epistles",
-            "testament": "New Testament",
-            "shortName": "1Pe",
+            "bookName": "1-е Петра",
+            "bookDiv": "Соборные послания",
+            "testament": "Новый Завет",
+            "shortName": "1 Пет.",
             "slug": "1pet",
             "yearWritten": "64",
             "chapters": [
@@ -33156,7 +33215,8 @@
             ],
             "writers": [
                 "peter_2745"
-            ]
+            ],
+            "fullName": "Первое послание Петра"
         }
     },
     {
@@ -33165,10 +33225,10 @@
         "fields": {
             "osisName": "2Pet",
             "bookOrder": 61,
-            "bookName": "2 Peter",
-            "bookDiv": "General Epistles",
-            "testament": "New Testament",
-            "shortName": "2Pe",
+            "bookName": "2-е Петра",
+            "bookDiv": "Соборные послания",
+            "testament": "Новый Завет",
+            "shortName": "2 Пет.",
             "slug": "2pet",
             "yearWritten": "67",
             "chapters": [
@@ -33246,7 +33306,8 @@
             ],
             "writers": [
                 "peter_2745"
-            ]
+            ],
+            "fullName": "Второе послание Петра"
         }
     },
     {
@@ -33255,10 +33316,10 @@
         "fields": {
             "osisName": "1John",
             "bookOrder": 62,
-            "bookName": "1 John",
-            "bookDiv": "General Epistles",
-            "testament": "New Testament",
-            "shortName": "1Jn",
+            "bookName": "1-е Иоанна",
+            "bookDiv": "Соборные послания",
+            "testament": "Новый Завет",
+            "shortName": "1 Ин.",
             "slug": "1john",
             "chapters": [
                 "recae9fsaMGJA5asr",
@@ -33380,7 +33441,8 @@
             ],
             "writers": [
                 "john_1677"
-            ]
+            ],
+            "fullName": "Первое послание Иоанна"
         }
     },
     {
@@ -33389,10 +33451,10 @@
         "fields": {
             "osisName": "2John",
             "bookOrder": 63,
-            "bookName": "2 John",
-            "bookDiv": "General Epistles",
-            "testament": "New Testament",
-            "shortName": "2Jn",
+            "bookName": "2-е Иоанна",
+            "bookDiv": "Соборные послания",
+            "testament": "Новый Завет",
+            "shortName": "2 Ин.",
             "slug": "2john",
             "chapters": [
                 "recUpCj7orTNacVvx"
@@ -33418,7 +33480,8 @@
             ],
             "writers": [
                 "john_1677"
-            ]
+            ],
+            "fullName": "Второе послание Иоанна"
         }
     },
     {
@@ -33427,10 +33490,10 @@
         "fields": {
             "osisName": "3John",
             "bookOrder": 64,
-            "bookName": "3 John",
-            "bookDiv": "General Epistles",
-            "testament": "New Testament",
-            "shortName": "3Jn",
+            "bookName": "3-е Иоанна",
+            "bookDiv": "Соборные послания",
+            "testament": "Новый Завет",
+            "shortName": "3 Ин.",
             "slug": "3john",
             "chapters": [
                 "recC7eHfosTXlVT5U"
@@ -33457,7 +33520,8 @@
             ],
             "writers": [
                 "john_1677"
-            ]
+            ],
+            "fullName": "Третье послание Иоанна"
         }
     },
     {
@@ -33466,10 +33530,10 @@
         "fields": {
             "osisName": "Jude",
             "bookOrder": 65,
-            "bookName": "Jude",
-            "bookDiv": "General Epistles",
-            "testament": "New Testament",
-            "shortName": "Jud",
+            "bookName": "Иуда",
+            "bookDiv": "Соборные послания",
+            "testament": "Новый Завет",
+            "shortName": "Иуд.",
             "slug": "jude",
             "chapters": [
                 "rec4EH7bV2nNDLQV9"
@@ -33507,7 +33571,8 @@
             ],
             "writers": [
                 "jude_1756"
-            ]
+            ],
+            "fullName": "Послание Иуды"
         }
     },
     {
@@ -33516,10 +33581,10 @@
         "fields": {
             "osisName": "Rev",
             "bookOrder": 66,
-            "bookName": "Revelation",
-            "bookDiv": "Revelation",
-            "testament": "New Testament",
-            "shortName": "Re",
+            "bookName": "Откровение",
+            "bookDiv": "Откровение",
+            "testament": "Новый Завет",
+            "shortName": "Откр.",
             "slug": "rev",
             "chapters": [
                 "rec4IteMmrzJkGwvB",
@@ -33957,7 +34022,8 @@
             ],
             "writers": [
                 "john_1677"
-            ]
+            ],
+            "fullName": "Откровение"
         }
     }
 ]

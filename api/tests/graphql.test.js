@@ -1,10 +1,11 @@
 /**
- * Automated integration tests for the Theographic Bible Metadata GraphQL API.
+ * Автоматизированные интеграционные тесты для метаданных Библии Theographic GraphQL API.
  *
- * Runs against the live Netlify deployment at https://theographic-api.netlify.app
- * Uses Node's built-in test runner (node:test) — no extra dependencies needed.
+ * По умолчанию тестируется локальный API на http://localhost:8888/api/graphql.
+ * Другой адрес можно задать переменной API_URL.
+ * Использует встроенный инструмент запуска тестов Node (node:test) — дополнительные зависимости не требуются.
  *
- * Usage:
+ * Использование:
  *   node --test tests/graphql.test.js
  *   node --test --test-reporter=spec tests/graphql.test.js
  */
@@ -12,10 +13,10 @@
 const { test, describe } = require('node:test');
 const assert = require('node:assert/strict');
 
-const API_URL = process.env.API_URL || 'https://theographic-api.netlify.app/api/graphql';
+const API_URL = process.env.API_URL || 'http://localhost:8888/api/graphql';
 
 // ---------------------------------------------------------------------------
-// Helper
+// Вспомогательная функция
 // ---------------------------------------------------------------------------
 
 async function gql(query) {
@@ -38,14 +39,14 @@ async function gql(query) {
 // Books
 // ---------------------------------------------------------------------------
 
-describe('books query', () => {
-  test('returns an array of books', async () => {
+describe('book query', () => {
+  test('возвращает массив книг', async () => {
     const data = await gql(`{ books { id bookName } }`);
     assert.ok(Array.isArray(data.books), 'books should be an array');
     assert.ok(data.books.length > 0, 'books should not be empty');
   });
 
-  test('every book has required scalar fields', async () => {
+  test('в каждой книге есть обязательные скалярные поля.', async () => {
     const data = await gql(`{
       books {
         id
@@ -75,15 +76,15 @@ describe('books query', () => {
     }
   });
 
-  test('testament values are only Old Testament or New Testament', async () => {
+  test('Значения завета — только Старый Завет или Новый Завет.', async () => {
     const data = await gql(`{ books { id testament } }`);
-    const valid = new Set(['Old Testament', 'New Testament']);
+    const valid = new Set(['Старый Завет', 'Новый Завет']);
     for (const book of data.books) {
       assert.ok(valid.has(book.testament), `Unexpected testament "${book.testament}" on book ${book.id}`);
     }
   });
 
-  test('books have linked chapters', async () => {
+  test('В книгах есть связанные главы.', async () => {
     const data = await gql(`{
       books {
         id
@@ -91,17 +92,17 @@ describe('books query', () => {
         chapters { id osisRef }
       }
     }`);
-    // Genesis should have 50 chapters
-    const genesis = data.books.find(b => b.bookName === 'Genesis');
-    assert.ok(genesis, 'Genesis not found');
-    assert.equal(genesis.chapters.length, 50, 'Genesis should have 50 chapters');
+    // В книге Генезис должно быть 50 глав.
+    const genesis = data.books.find(b => b.bookName === 'Генезис');
+    assert.ok(genesis, 'Генезис not found');
+    assert.equal(genesis.chapters.length, 50, 'Генезис should have 50 chapters');
     for (const ch of genesis.chapters) {
       assert.ok(ch.id, 'chapter.id should be present');
       assert.ok(ch.osisRef, 'chapter.osisRef should be present');
     }
   });
 
-  test('books have linked writers (personLookup resolution)', async () => {
+  test('связаны с авторами (разрешение personLookup)', async () => {
     const data = await gql(`{
       books {
         id
@@ -109,30 +110,30 @@ describe('books query', () => {
         writers { id name personLookup }
       }
     }`);
-    // Genesis is written by Moses
-    const genesis = data.books.find(b => b.bookName === 'Genesis');
-    assert.ok(genesis, 'Genesis not found');
-    assert.ok(genesis.writers.length > 0, 'Genesis should have at least one writer');
-    const moses = genesis.writers.find(w => w.name === 'Moses');
-    assert.ok(moses, 'Moses should be listed as writer of Genesis');
+    // Книга Генезис написана Моисеем
+    const genesis = data.books.find(b => b.bookName === 'Генезис');
+    assert.ok(genesis, 'Генезис not found');
+    assert.ok(genesis.writers.length > 0, 'Генезис should have at least one writer');
+    const moses = genesis.writers.find(w => w.personLookup === 'moses_2108');
+    assert.ok(moses, 'Moses should be listed as writer of Генезис');
   });
 });
 
 // ---------------------------------------------------------------------------
-// Chapters
+// Главы
 // ---------------------------------------------------------------------------
 
-describe('chapters query', () => {
-  test('returns an array of chapters', async () => {
+describe('Запрос глав', () => {
+  test('возвращает массив глав', async () => {
     const data = await gql(`{ chapters { id osisRef } }`);
     assert.ok(Array.isArray(data.chapters), 'chapters should be an array');
     assert.ok(data.chapters.length > 0, 'chapters should not be empty');
-    // The Protestant Bible has 1,189 chapters
+    // Протестантская Библия состоит из 1189 глав
     assert.ok(data.chapters.length >= 1189, `Expected >= 1189 chapters, got ${data.chapters.length}`);
   });
 
-  test('every chapter has required fields', async () => {
-    // Sample: just check a small slice to keep test fast
+  test('В каждой главе есть обязательные поля', async () => {
+    // Пример: просто проверьте небольшой фрагмент, чтобы ускорить тестирование.
     const data = await gql(`{
       chapters {
         id
@@ -151,7 +152,7 @@ describe('chapters query', () => {
     }
   });
 
-  test('chapters have linked books', async () => {
+  test('главы связаны между собой книгами.', async () => {
     const data = await gql(`{
       chapters {
         id
@@ -165,7 +166,7 @@ describe('chapters query', () => {
     }
   });
 
-  test('chapters have writerCount resolved correctly', async () => {
+  test('главы имеют правильно разрешенный счетчик WriteCount.', async () => {
     const data = await gql(`{
       chapters {
         id
@@ -182,19 +183,19 @@ describe('chapters query', () => {
 });
 
 // ---------------------------------------------------------------------------
-// Verses
+// Стихи
 // ---------------------------------------------------------------------------
 
-describe('verses query', () => {
-  test('returns an array of verses', async () => {
+describe('Запрос стихов', () => {
+  test('возвращает массив стихов.', async () => {
     const data = await gql(`{ verses { id osisRef } }`);
     assert.ok(Array.isArray(data.verses), 'verses should be an array');
-    // KJV has 31,102 verses
+    // KJV имеет 31 102 стиха
     assert.ok(data.verses.length >= 31000, `Expected >= 31000 verses, got ${data.verses.length}`);
   });
 
-  test('every sampled verse has required fields', async () => {
-    // A sample: all 31,102 verses with their text exceed Netlify's 6 MB function response limit (HTTP 502)
+  test('каждый выбранный стих имеет обязательные поля.', async () => {
+    // Пример: все 31 102 стиха с их текстом превышают лимит ответа функции Netlify в 6 МБ (HTTP 502). Стихи
     const data = await gql(`{
       verses(limit: 20) {
         id
@@ -213,7 +214,7 @@ describe('verses query', () => {
     }
   });
 
-  test('verses have linked book and chapter', async () => {
+  test('связаны между книгой и главой', async () => {
     const data = await gql(`{
       verses {
         id
@@ -233,23 +234,23 @@ describe('verses query', () => {
 // searchVerses
 // ---------------------------------------------------------------------------
 
-describe('searchVerses query', () => {
-  test('finds John 3:16 by osisRef', async () => {
+describe('Запрос searchVerses', () => {
+  test('находит Иоанна 3:16 от osisRef', async () => {
     const data = await gql(`{ searchVerses(input: "John.3.16") { id osisRef verseText } }`);
     assert.ok(data.searchVerses.length > 0, 'Should find at least one verse');
     const verse = data.searchVerses.find(v => v.osisRef === 'John.3.16');
     assert.ok(verse, 'John.3.16 should be in results');
-    assert.ok(verse.verseText.includes('God so loved'), 'John 3:16 text should contain "God so loved"');
+    assert.ok(verse.verseText.includes('так возлюбил Бог'), 'John 3:16 text should contain "так возлюбил Бог"');
   });
 
-  test('finds verses by text search', async () => {
-    const data = await gql(`{ searchVerses(input: "In the beginning") { id osisRef verseText } }`);
+  test('находит стихи с помощью текстового поиска', async () => {
+    const data = await gql(`{ searchVerses(input: "В начале") { id osisRef verseText } }`);
     assert.ok(data.searchVerses.length > 0, 'Should find at least one verse');
     const gen1 = data.searchVerses.find(v => v.osisRef === 'Gen.1.1');
-    assert.ok(gen1, 'Gen.1.1 should be in results for "In the beginning"');
+    assert.ok(gen1, 'Gen.1.1 should be in results for "В начале"');
   });
 
-  test('verse results include people and places', async () => {
+  test('результаты стихов включают людей и места', async () => {
     const data = await gql(`{
       searchVerses(input: "Gen.1.1") {
         osisRef
@@ -266,7 +267,7 @@ describe('searchVerses query', () => {
     assert.ok(typeof v.placesCount === 'number', 'placesCount should be a number');
   });
 
-  test('returns empty for non-existent reference', async () => {
+  test('возвращает пустое значение для несуществующей ссылки', async () => {
     const data = await gql(`{ searchVerses(input: "ZZZNOMATCH99999") { id osisRef } }`);
     assert.equal(data.searchVerses.length, 0, 'Should return empty array for no match');
   });
@@ -276,14 +277,14 @@ describe('searchVerses query', () => {
 // People
 // ---------------------------------------------------------------------------
 
-describe('people query', () => {
-  test('returns an array of people', async () => {
+describe('запрос людей', () => {
+  test('возвращает массив людей', async () => {
     const data = await gql(`{ people { id name } }`);
     assert.ok(Array.isArray(data.people), 'people should be an array');
     assert.ok(data.people.length > 0, 'people should not be empty');
   });
 
-  test('every sampled person has required fields', async () => {
+  test('у каждого выбранного человека есть обязательные поля', async () => {
     const data = await gql(`{
       people {
         id
@@ -303,7 +304,7 @@ describe('people query', () => {
     }
   });
 
-  test('verseCount is a non-negative number', async () => {
+  test('verseCount — неотрицательное число', async () => {
     const data = await gql(`{ people { id name verseCount } }`);
     for (const p of data.people.slice(0, 50)) {
       assert.ok(typeof p.verseCount === 'number', `verseCount should be a number for ${p.name}`);
@@ -311,7 +312,7 @@ describe('people query', () => {
     }
   });
 
-  test('people with memberOf have linked groups', async () => {
+  test('люди с элементомmemberOf связали группы.', async () => {
     const data = await gql(`{
       people {
         id
@@ -329,7 +330,7 @@ describe('people query', () => {
     }
   });
 
-  test('family relationships resolve correctly', async () => {
+  test('семейные отношения разрешаются правильно.', async () => {
     const data = await gql(`{
       people {
         id
@@ -340,14 +341,14 @@ describe('people query', () => {
         siblings { id name }
       }
     }`);
-    // Isaac should have Abraham as father and Sarah as mother
-    const isaac = data.people.find(p => p.name === 'Isaac');
+    // Исаак должен иметь Авраама в качестве отца и Сару в качестве матери.
+    const isaac = data.people.find(p => p.name === 'Исаак');
     assert.ok(isaac, 'Isaac should be in the dataset');
     assert.ok(isaac.father.length > 0, 'Isaac should have a father');
-    assert.equal(isaac.father[0].name, 'Abraham', 'Isaac\'s father should be Abraham');
+    assert.equal(isaac.father[0].name, 'Авраам', 'Isaac\'s father should be Abraham');
   });
 
-  test('birthYear and deathYear are integers (ISO astronomical year numbering)', async () => {
+  test('birthYear и DeathYear являются целыми числами (ISO нумерация астрономических лет)', async () => {
     const data = await gql(`{
       people {
         id
@@ -356,7 +357,7 @@ describe('people query', () => {
         deathYear
       }
     }`);
-    // Both fields should be null or an integer — never a string or array
+    // Оба поля должны быть нулевыми или целыми числами — ни в коем случае не строкой или массивом.
     for (const p of data.people) {
       if (p.birthYear !== null) {
         assert.equal(typeof p.birthYear, 'number', `birthYear should be a number for ${p.name}, got ${typeof p.birthYear}`);
@@ -367,8 +368,8 @@ describe('people query', () => {
         assert.ok(Number.isInteger(p.deathYear), `deathYear should be an integer for ${p.name}, got ${p.deathYear}`);
       }
     }
-    // Adam's birthYear is -4003 (= 4004 BC in ISO astronomical year numbering; docs/chronology-and-dates.md)
-    const adam = data.people.find(p => p.name === 'Adam');
+    // Год рождения Адама -4003 (= 4004 г. до н. э. в астрономической нумерации ISO; docs/chronology-and-dates.md)
+    const adam = data.people.find(p => p.name === 'Адам');
     assert.ok(adam, 'Adam should be in the dataset');
     assert.ok(adam.birthYear !== null, 'Adam should have a birthYear');
     assert.equal(adam.birthYear, -4003, `Adam's birthYear should be -4003 (= 4004 BC)`);
@@ -379,53 +380,53 @@ describe('people query', () => {
 // searchPeople
 // ---------------------------------------------------------------------------
 
-describe('searchPeople query', () => {
-  test('finds Moses by name', async () => {
-    const data = await gql(`{ searchPeople(input: "Moses") { id name personLookup slug } }`);
+describe('searchPeople Запрос', () => {
+  test('находит Моисея по имени', async () => {
+    const data = await gql(`{ searchPeople(input: "Моисей") { id name personLookup slug } }`);
     assert.ok(data.searchPeople.length > 0, 'Should find at least one person');
-    const moses = data.searchPeople.find(p => p.name === 'Moses');
+    const moses = data.searchPeople.find(p => p.name === 'Моисей');
     assert.ok(moses, 'Moses should be in results');
     assert.ok(moses.slug, 'Moses should have a slug');
   });
 
-  test('finds people by alsoCalled / alternate name', async () => {
-    // Jacob is also called Israel
-    const data = await gql(`{ searchPeople(input: "Israel") { id name alsoCalled } }`);
-    assert.ok(data.searchPeople.length > 0, 'Should find at least one person for "Israel"');
+  test('находит людей по также названному/альтернативному имени', async () => {
+    // Иакова также называют Израилем
+    const data = await gql(`{ searchPeople(input: "Израиль") { id name alsoCalled } }`);
+    assert.ok(data.searchPeople.length > 0, 'Should find at least one person for "Израиль"');
   });
 
-  test('search results include verses', async () => {
+  test('Результаты поиска включают стихи', async () => {
     const data = await gql(`{
-      searchPeople(input: "Moses") {
+      searchPeople(input: "Моисей") {
         name
         verseCount
         verses { id osisRef }
       }
     }`);
-    const moses = data.searchPeople.find(p => p.name === 'Moses');
+    const moses = data.searchPeople.find(p => p.name === 'Моисей');
     assert.ok(moses, 'Moses should be found');
     assert.ok(moses.verseCount > 0, 'Moses verseCount should be > 0');
     assert.ok(moses.verses.length > 0, 'Moses verses should be non-empty');
   });
 
-  test('returns empty for non-existent name', async () => {
+  test('возвращает пустые данные для несуществующего имени', async () => {
     const data = await gql(`{ searchPeople(input: "ZZZNOMATCH99999") { id name } }`);
     assert.equal(data.searchPeople.length, 0, 'Should return empty array for no match');
   });
 });
 
 // ---------------------------------------------------------------------------
-// Places
+// Места
 // ---------------------------------------------------------------------------
 
-describe('places query', () => {
-  test('returns an array of places', async () => {
+describe('запрос мест', () => {
+  test('возвращает массив мест', async () => {
     const data = await gql(`{ places { id kjvName } }`);
     assert.ok(Array.isArray(data.places), 'places should be an array');
     assert.ok(data.places.length > 0, 'places should not be empty');
   });
 
-  test('every sampled place has required fields', async () => {
+  test('каждое выбранное место имеет обязательные поля', async () => {
     const data = await gql(`{
       places {
         id
@@ -445,7 +446,7 @@ describe('places query', () => {
     }
   });
 
-  test('places with coordinates have valid lat/lon', async () => {
+  test('места с координатами имеют допустимую широту/долготу', async () => {
     const data = await gql(`{
       places {
         id
@@ -466,7 +467,7 @@ describe('places query', () => {
     }
   });
 
-  test('verseCount is a non-negative number', async () => {
+  test('verseCount — неотрицательное число', async () => {
     const data = await gql(`{ places { id kjvName verseCount } }`);
     for (const p of data.places.slice(0, 50)) {
       assert.ok(typeof p.verseCount === 'number', `verseCount should be a number for ${p.kjvName}`);
@@ -479,10 +480,10 @@ describe('places query', () => {
 // searchPlaces
 // ---------------------------------------------------------------------------
 
-describe('searchPlaces query', () => {
-  test('finds Egypt by name', async () => {
+describe('searchPlaces запрос', () => {
+  test('находит Египет по названию', async () => {
     const data = await gql(`{
-      searchPlaces(input: "Egypt") {
+      searchPlaces(input: "Египет") {
         id
         kjvName
         placeLookup
@@ -492,42 +493,42 @@ describe('searchPlaces query', () => {
       }
     }`);
     assert.ok(data.searchPlaces.length > 0, 'Should find at least one place');
-    const egypt = data.searchPlaces.find(p => p.kjvName === 'Egypt');
+    const egypt = data.searchPlaces.find(p => p.kjvName === 'Египет');
     assert.ok(egypt, 'Egypt should be in results');
     assert.ok(egypt.slug, 'Egypt should have a slug');
   });
 
-  test('search results include linked verses', async () => {
+  test('результаты поиска включают связанные стихи', async () => {
     const data = await gql(`{
-      searchPlaces(input: "Jerusalem") {
+      searchPlaces(input: "Иерусалим") {
         kjvName
         verseCount
         verses { id osisRef }
       }
     }`);
-    const jerusalem = data.searchPlaces.find(p => p.kjvName === 'Jerusalem');
+    const jerusalem = data.searchPlaces.find(p => p.kjvName === 'Иерусалим');
     assert.ok(jerusalem, 'Jerusalem should be found');
     assert.ok(jerusalem.verseCount > 0, 'Jerusalem verseCount should be > 0');
   });
 
-  test('returns empty for non-existent place', async () => {
+  test('возвращает пустое значение для несуществующего места', async () => {
     const data = await gql(`{ searchPlaces(input: "ZZZNOMATCH99999") { id kjvName } }`);
     assert.equal(data.searchPlaces.length, 0, 'Should return empty array for no match');
   });
 });
 
 // ---------------------------------------------------------------------------
-// Events
+// События
 // ---------------------------------------------------------------------------
 
-describe('events query', () => {
-  test('returns an array of events', async () => {
+describe('Запрос событий', () => {
+  test('возвращает массив событий', async () => {
     const data = await gql(`{ events { id title } }`);
     assert.ok(Array.isArray(data.events), 'events should be an array');
     assert.ok(data.events.length > 0, 'events should not be empty');
   });
 
-  test('every sampled event has required fields', async () => {
+  test('Каждое выбранное событие имеет обязательные поля', async () => {
     const data = await gql(`{
       events {
         id
@@ -544,7 +545,7 @@ describe('events query', () => {
     }
   });
 
-  test('events have linked participants, locations, and verses', async () => {
+  test('связаны с участниками, местами и стихами.', async () => {
     const data = await gql(`{
       events {
         id
@@ -570,14 +571,14 @@ describe('events query', () => {
 // PeopleGroups
 // ---------------------------------------------------------------------------
 
-describe('peopleGroups query', () => {
-  test('returns an array of groups', async () => {
+describe('Запрос PeopleGroups', () => {
+  test('возвращает массив групп.', async () => {
     const data = await gql(`{ peopleGroups { id groupName } }`);
     assert.ok(Array.isArray(data.peopleGroups), 'peopleGroups should be an array');
     assert.ok(data.peopleGroups.length > 0, 'peopleGroups should not be empty');
   });
 
-  test('every group has required fields', async () => {
+  test('каждая группа имеет обязательные поля.', async () => {
     const data = await gql(`{
       peopleGroups {
         id
@@ -590,7 +591,7 @@ describe('peopleGroups query', () => {
     }
   });
 
-  test('groups have linked members', async () => {
+  test('Группы имеют связанных участников.', async () => {
     const data = await gql(`{
       peopleGroups {
         id
@@ -607,7 +608,7 @@ describe('peopleGroups query', () => {
     }
   });
 
-  test('eventsDev resolves correctly (events_dev field)', async () => {
+  test('eventDev разрешается правильно (поле event_dev).', async () => {
     const data = await gql(`{
       peopleGroups {
         id
@@ -627,17 +628,17 @@ describe('peopleGroups query', () => {
 });
 
 // ---------------------------------------------------------------------------
-// Easton's Dictionary
+// Словарь Easton
 // ---------------------------------------------------------------------------
 
-describe('easton query', () => {
-  test('returns an array of entries', async () => {
+describe('Easton query', () => {
+  test('возвращает массив записей', async () => {
     const data = await gql(`{ easton { id termLabel } }`);
     assert.ok(Array.isArray(data.easton), 'easton should be an array');
     assert.ok(data.easton.length > 0, 'easton should not be empty');
   });
 
-  test('every sampled entry has required fields', async () => {
+  test('каждая выбранная запись имеет обязательные поля', async () => {
     const data = await gql(`{
       easton {
         id
@@ -658,8 +659,8 @@ describe('easton query', () => {
     }
   });
 
-  test('defId and hasList resolve from underscore field names', async () => {
-    // This tests the def_id → defId and has_list → hasList fixes
+  test('defId и hasList разрешают имена полей с подчеркиванием', async () => {
+    // При этом проверяются исправления def_id → defId и has_list → hasList.
     const data = await gql(`{
       easton {
         id
@@ -674,7 +675,7 @@ describe('easton query', () => {
     assert.ok(withHasList.length > 0, 'Some Easton entries should have hasList (from has_list field)');
   });
 
-  test('Easton entries link to people and places', async () => {
+  test('Записи Easton ссылаются на людей и места', async () => {
     const data = await gql(`{
       easton {
         id
@@ -691,11 +692,11 @@ describe('easton query', () => {
 });
 
 // ---------------------------------------------------------------------------
-// Cross-type relationship integrity
+// Целостность отношений перекрестного типа
 // ---------------------------------------------------------------------------
 
-describe('cross-type relationship integrity', () => {
-  test('verse people resolve back to valid Person records', async () => {
+describe('Целостность отношений перекрестного типа', () => {
+  test('Люди в стихах возвращаются к действительным записям о людях', async () => {
     const data = await gql(`{
       searchVerses(input: "Gen.1") {
         osisRef
@@ -711,9 +712,9 @@ describe('cross-type relationship integrity', () => {
     }
   });
 
-  test('verse places resolve back to valid Place records', async () => {
+  test('Места в стихах возвращаются к действительным Записи о местах', async () => {
     const data = await gql(`{
-      searchVerses(input: "Egypt") {
+      searchVerses(input: "Египет") {
         osisRef
         places { id kjvName latitude longitude }
       }
@@ -728,24 +729,24 @@ describe('cross-type relationship integrity', () => {
     }
   });
 
-  test('person birthPlace resolves to valid Place record', async () => {
+  test('Место рождения человека разрешаются как действительные Запись о месте', async () => {
     const data = await gql(`{
-      searchPeople(input: "Moses") {
+      searchPeople(input: "Моисей") {
         name
         birthPlace { id kjvName latitude longitude }
         deathPlace { id kjvName }
       }
     }`);
-    const moses = data.searchPeople.find(p => p.name === 'Moses');
+    const moses = data.searchPeople.find(p => p.name === 'Моисей');
     assert.ok(moses, 'Moses should be found');
-    // Moses has a deathPlace (Mount Nebo)
+    // У Моисея есть смертьМесто (гора Нево)
     if (moses.deathPlace.length > 0) {
       assert.ok(moses.deathPlace[0].id, 'Moses deathPlace should have an id');
       assert.ok(moses.deathPlace[0].kjvName, 'Moses deathPlace should have a kjvName');
     }
   });
 
-  test('event participants and locations are both resolvable', async () => {
+  test('Участники событий и местоположения разрешаемы', async () => {
     const data = await gql(`{
       events {
         id
@@ -770,93 +771,93 @@ describe('cross-type relationship integrity', () => {
 });
 
 // ---------------------------------------------------------------------------
-// Filter / where argument tests
+// Фильтр / где аргумент проверяет
 // ---------------------------------------------------------------------------
 
-describe('books filter (where)', () => {
-  test('filter by testament eq', async () => {
+describe('фильтр книг (где)', () => {
+  test('фильтр по завету eq', async () => {
     const data = await gql(`{
-      books(where: { testament: { eq: "New Testament" } }) {
+      books(where: { testament: { eq: "Новый Завет" } }) {
         id bookName testament
       }
     }`);
     assert.equal(data.books.length, 27, 'NT has 27 books');
     for (const b of data.books) {
-      assert.equal(b.testament, 'New Testament', `Expected NT, got "${b.testament}" for ${b.bookName}`);
+      assert.equal(b.testament, 'Новый Завет', `Expected NT, got "${b.testament}" for ${b.bookName}`);
     }
   });
 
-  test('filter by bookDiv eq', async () => {
+  test('фильтр по bookDiv eq', async () => {
     const data = await gql(`{
-      books(where: { bookDiv: { eq: "Pentateuch" } }) {
+      books(where: { bookDiv: { eq: "Пятикнижие" } }) {
         id bookName bookDiv
       }
     }`);
-    assert.equal(data.books.length, 5, 'Pentateuch has 5 books');
+    assert.equal(data.books.length, 5, 'Пятикнижие has 5 books');
     for (const b of data.books) {
-      assert.equal(b.bookDiv, 'Pentateuch');
+      assert.equal(b.bookDiv, 'Пятикнижие');
     }
   });
 
-  test('filter by bookName contains (case-insensitive)', async () => {
+  test('фильтр по bookName содержит (без учета регистра)', async () => {
     const data = await gql(`{
-      books(where: { bookName: { contains: "samuel" } }) {
+      books(where: { bookName: { contains: "самуил" } }) {
         id bookName
       }
     }`);
     assert.ok(data.books.length >= 2, 'Should find 1 Samuel and 2 Samuel');
     for (const b of data.books) {
-      assert.ok(b.bookName.toLowerCase().includes('samuel'), `Expected name to contain "samuel", got "${b.bookName}"`);
+      assert.ok(b.bookName.toLowerCase().includes('самуил'), `Expected name to contain "самуил", got "${b.bookName}"`);
     }
   });
 
-  test('filter by bookOrder range', async () => {
+  test('фильтр по диапазону заказа', async () => {
     const data = await gql(`{
       books(where: { bookOrder: { gte: 1, lte: 5 } }) {
         id bookName bookOrder
       }
     }`);
-    assert.equal(data.books.length, 5, 'Books 1-5 = Pentateuch');
+    assert.equal(data.books.length, 5, 'Books 1-5 = Пятикнижие');
     for (const b of data.books) {
       assert.ok(b.bookOrder >= 1 && b.bookOrder <= 5);
     }
   });
 
-  test('filter by slug eq', async () => {
+  test('фильтр по slug eq', async () => {
     const data = await gql(`{
       books(where: { slug: { eq: "gen" } }) {
         id bookName slug
       }
     }`);
     assert.equal(data.books.length, 1, 'Only one book with slug "gen"');
-    assert.equal(data.books[0].bookName, 'Genesis');
+    assert.equal(data.books[0].bookName, 'Генезис');
   });
 
-  test('limit and offset', async () => {
+  test('ограничение и смещение', async () => {
     const page1 = await gql(`{ books(limit: 5, offset: 0) { id bookOrder } }`);
     const page2 = await gql(`{ books(limit: 5, offset: 5) { id bookOrder } }`);
     assert.equal(page1.books.length, 5);
     assert.equal(page2.books.length, 5);
-    // Pages should not overlap
+    // Страницы не должны перекрываться
     const ids1 = new Set(page1.books.map(b => b.id));
     for (const b of page2.books) {
       assert.ok(!ids1.has(b.id), 'Page 2 should not contain page 1 records');
     }
   });
 
-  test('combined where + limit', async () => {
+  test('в сочетании, где + предел', async () => {
     const data = await gql(`{
-      books(where: { testament: { eq: "Old Testament" } }, limit: 5) {
+      books(where: { testament: { eq: "Старый Завет" } }, limit: 5) {
         id bookName testament
       }
     }`);
     assert.equal(data.books.length, 5, 'limit: 5 should cap results');
     for (const b of data.books) {
-      assert.equal(b.testament, 'Old Testament');
+      assert.equal(b.testament, 'Старый Завет');
     }
   });
 
-  test('no match returns empty array', async () => {
+  test('нет совпадения возвращает пустой массив', async () => {
     const data = await gql(`{
       books(where: { bookName: { eq: "ZZZNOMATCH" } }) { id }
     }`);
@@ -864,20 +865,20 @@ describe('books filter (where)', () => {
   });
 });
 
-describe('events filter (where)', () => {
-  test('filter by title contains', async () => {
+describe('фильтр событий (где)', () => {
+  test('фильтр по заголовку содержит', async () => {
     const data = await gql(`{
-      events(where: { title: { contains: "creation" } }) {
+      events(where: { title: { contains: "сотворение" } }) {
         id title
       }
     }`);
-    assert.ok(data.events.length >= 1, 'Should find creation event(s)');
+    assert.ok(data.events.length >= 1, 'Should find сотворение event(s)');
     for (const e of data.events) {
-      assert.ok(e.title.toLowerCase().includes('creation'), `"${e.title}" does not contain "creation"`);
+      assert.ok(e.title.toLowerCase().includes('сотворение'), `"${e.title}" does not contain "сотворение"`);
     }
   });
 
-  test('filter by eventID eq', async () => {
+  test('фильтр по eventID eq', async () => {
     const data = await gql(`{
       events(where: { eventID: { eq: 1 } }) {
         id title eventID
@@ -888,23 +889,23 @@ describe('events filter (where)', () => {
     assert.ok(data.events[0].title, 'Event should have a title');
   });
 
-  test('filter by title eq', async () => {
+  test('фильтр по заголовку eq Ограничение событий', async () => {
     const data = await gql(`{
-      events(where: { title: { eq: "Creation of all things" } }) {
+      events(where: { title: { eq: "Сотворение всего" } }) {
         id title
       }
     }`);
     assert.equal(data.events.length, 1);
-    assert.equal(data.events[0].title, 'Creation of all things');
+    assert.equal(data.events[0].title, 'Сотворение всего');
   });
 
-  test('events limit', async () => {
+  test('ограничение числа событий', async () => {
     const data = await gql(`{ events(limit: 10) { id title } }`);
     assert.equal(data.events.length, 10, 'limit: 10 should return exactly 10 events');
   });
 
-  test('filter by id eq', async () => {
-    // First fetch all events to get a real id
+  test('фильтр по идентификатору', async () => {
+    // Сначала извлеките все события, чтобы получить реальный идентификатор
     const all = await gql(`{ events(limit: 1) { id title } }`);
     const targetId = all.events[0].id;
     const data = await gql(`{
@@ -917,32 +918,32 @@ describe('events filter (where)', () => {
   });
 });
 
-describe('people filter (where)', () => {
-  test('filter by gender eq', async () => {
+describe('фильтр людей (где)', () => {
+  test('фильтр по гендерному eq', async () => {
     const data = await gql(`{
-      people(where: { gender: { eq: "Female" } }, limit: 20) {
+      people(where: { gender: { eq: "Женский" } }, limit: 20) {
         id name gender
       }
     }`);
     assert.ok(data.people.length > 0, 'Should find female people');
     for (const p of data.people) {
-      assert.equal(p.gender, 'Female', `Expected Female, got "${p.gender}" for ${p.name}`);
+      assert.equal(p.gender, 'Женский', `Expected Female, got "${p.gender}" for ${p.name}`);
     }
   });
 
-  test('filter by name contains', async () => {
+  test('фильтр по имени содержит', async () => {
     const data = await gql(`{
-      people(where: { name: { contains: "mary" } }) {
+      people(where: { name: { contains: "мария" } }) {
         id name
       }
     }`);
     assert.ok(data.people.length > 0, 'Should find people named Mary');
     for (const p of data.people) {
-      assert.ok(p.name.toLowerCase().includes('mary'), `"${p.name}" does not contain "mary"`);
+      assert.ok(p.name.toLowerCase().includes('мария'), `"${p.name}" does not contain "мария"`);
     }
   });
 
-  test('filter by verseCount range', async () => {
+  test('фильтр по диапазону verseCount', async () => {
     const data = await gql(`{
       people(where: { verseCount: { gte: 200 } }) {
         id name verseCount
@@ -952,23 +953,23 @@ describe('people filter (where)', () => {
     for (const p of data.people) {
       assert.ok(p.verseCount >= 200, `${p.name} verseCount ${p.verseCount} should be >= 200`);
     }
-    // Moses, David, Jesus should be in here
+    // Моисей, Давид и Иисус должны быть здесь
     const names = data.people.map(p => p.name);
-    assert.ok(names.includes('Moses') || names.includes('Jesus') || names.includes('David'),
+    assert.ok(names.includes('Моисей') || names.includes('Иисус') || names.includes('Давид'),
       'Major figures should appear when filtering verseCount >= 200');
   });
 
-  test('filter by slug eq', async () => {
+  test('фильтр по slug eq', async () => {
     const data = await gql(`{
       people(where: { slug: { eq: "moses_2108" } }) {
         id name slug
       }
     }`);
     assert.equal(data.people.length, 1);
-    assert.equal(data.people[0].name, 'Moses');
+    assert.equal(data.people[0].name, 'Моисей');
   });
 
-  test('filter by isProperName eq true', async () => {
+  test('фильтр по isProperName eq true', async () => {
     const data = await gql(`{
       people(where: { isProperName: { eq: true } }, limit: 20) {
         id name isProperName
@@ -980,55 +981,55 @@ describe('people filter (where)', () => {
     }
   });
 
-  test('filter by ambiguous eq true', async () => {
+  test('фильтр по неоднозначному eq true', async () => {
     const data = await gql(`{
       people(where: { ambiguous: { eq: true } }, limit: 10) {
         id name ambiguous
       }
     }`);
-    // There may or may not be ambiguous people — just check type consistency
+    // Могут быть или не быть неоднозначные люди — просто проверьте согласованность типов
     for (const p of data.people) {
       assert.equal(p.ambiguous, true, `${p.name} should be ambiguous`);
     }
   });
 });
 
-describe('places filter (where)', () => {
-  test('filter by featureType eq', async () => {
+describe('фильтр мест (где)', () => {
+  test('фильтр по FeatureType eq', async () => {
     const data = await gql(`{
-      places(where: { featureType: { eq: "Water" } }, limit: 20) {
+      places(where: { featureType: { eq: "Водный объект" } }, limit: 20) {
         id kjvName featureType
       }
     }`);
     assert.ok(data.places.length > 0, 'Should find water features');
     for (const p of data.places) {
-      assert.equal(p.featureType, 'Water');
+      assert.equal(p.featureType, 'Водный объект');
     }
   });
 
-  test('filter by kjvName contains', async () => {
+  test('фильтр по kjvName содержит', async () => {
     const data = await gql(`{
-      places(where: { kjvName: { contains: "jordan" } }) {
+      places(where: { kjvName: { contains: "иордан" } }) {
         id kjvName
       }
     }`);
     assert.ok(data.places.length > 0, 'Should find places with "Jordan" in name');
     for (const p of data.places) {
-      assert.ok(p.kjvName.toLowerCase().includes('jordan'));
+      assert.ok(p.kjvName.toLowerCase().includes('иордан'));
     }
   });
 
-  test('filter by kjvName eq', async () => {
+  test('фильтр по kjvName eq', async () => {
     const data = await gql(`{
-      places(where: { kjvName: { eq: "Jerusalem" } }) {
+      places(where: { kjvName: { eq: "Иерусалим" } }) {
         id kjvName slug
       }
     }`);
     assert.ok(data.places.length >= 1, 'Jerusalem should exist');
-    assert.ok(data.places.some(p => p.kjvName === 'Jerusalem'));
+    assert.ok(data.places.some(p => p.kjvName === 'Иерусалим'));
   });
 
-  test('filter by verseCount gte', async () => {
+  test('фильтр по verseCount gte', async () => {
     const data = await gql(`{
       places(where: { verseCount: { gte: 400 } }) {
         id kjvName verseCount
@@ -1041,8 +1042,8 @@ describe('places filter (where)', () => {
   });
 });
 
-describe('chapters filter (where)', () => {
-  test('filter by chapterNum eq', async () => {
+describe('фильтр глав (где)', () => {
+  test('фильтр по ChapterNum eq Фильтр', async () => {
     const data = await gql(`{
       chapters(where: { chapterNum: { eq: 1 } }, limit: 10) {
         id chapterNum osisRef
@@ -1054,19 +1055,19 @@ describe('chapters filter (where)', () => {
     }
   });
 
-  test('filter by osisRef contains', async () => {
+  test('от osisRef содержит', async () => {
     const data = await gql(`{
       chapters(where: { osisRef: { contains: "Gen" } }) {
         id osisRef
       }
     }`);
-    assert.equal(data.chapters.length, 50, 'Genesis has 50 chapters');
+    assert.equal(data.chapters.length, 50, 'Генезис has 50 chapters');
     for (const c of data.chapters) {
       assert.ok(c.osisRef.startsWith('Gen.'));
     }
   });
 
-  test('filter by peopleCount gte', async () => {
+  test('фильтр по людямКоличество', async () => {
     const data = await gql(`{
       chapters(where: { peopleCount: { gte: 50 } }) {
         id osisRef peopleCount
@@ -1079,8 +1080,8 @@ describe('chapters filter (where)', () => {
   });
 });
 
-describe('verses filter (where)', () => {
-  test('filter by osisRef eq', async () => {
+describe('фильтр стихов (где)', () => {
+  test('фильтр по osisRef eq', async () => {
     const data = await gql(`{
       verses(where: { osisRef: { eq: "Gen.1.1" } }) {
         id osisRef verseText
@@ -1088,22 +1089,24 @@ describe('verses filter (where)', () => {
     }`);
     assert.equal(data.verses.length, 1);
     assert.equal(data.verses[0].osisRef, 'Gen.1.1');
-    assert.ok(data.verses[0].verseText.includes('beginning'));
+    assert.ok(data.verses[0].verseText.includes('начале'));
   });
 
-  test('filter by status eq', async () => {
+  test('фильтр по статусу eq', async () => {
+    const all = await gql(`{ verses { id status } }`);
     const data = await gql(`{
       verses(where: { status: { eq: "publish" } }, limit: 5) {
         id status
       }
     }`);
-    assert.ok(data.verses.length > 0);
+    const expected = all.verses.filter(v => v.status === 'publish').slice(0, 5);
+    assert.deepEqual(data.verses.map(v => v.id), expected.map(v => v.id));
     for (const v of data.verses) {
       assert.equal(v.status, 'publish');
     }
   });
 
-  test('filter by yearNum range', async () => {
+  test('фильтр по диапазону годов', async () => {
     const data = await gql(`{
       verses(where: { yearNum: { gte: 30, lte: 33 } }, limit: 20) {
         id osisRef yearNum
@@ -1115,9 +1118,9 @@ describe('verses filter (where)', () => {
     }
   });
 
-  test('filter by verseText contains', async () => {
+  test('фильтр по verseText contains', async () => {
     const data = await gql(`{
-      verses(where: { verseText: { contains: "God so loved" } }) {
+      verses(where: { verseText: { contains: "так возлюбил Бог" } }) {
         id osisRef verseText
       }
     }`);
@@ -1127,42 +1130,42 @@ describe('verses filter (where)', () => {
   });
 });
 
-describe('peopleGroups filter (where)', () => {
-  test('filter by groupName eq', async () => {
+describe('фильтр групп людей (где)', () => {
+  test('фильтр по имени группы eq', async () => {
     const data = await gql(`{
-      peopleGroups(where: { groupName: { eq: "Tribe of Levi" } }) {
+      peopleGroups(where: { groupName: { eq: "Колено Левия" } }) {
         id groupName
       }
     }`);
     assert.equal(data.peopleGroups.length, 1);
-    assert.equal(data.peopleGroups[0].groupName, 'Tribe of Levi');
+    assert.equal(data.peopleGroups[0].groupName, 'Колено Левия');
   });
 
-  test('filter by groupName contains', async () => {
+  test('фильтр по имени группы содержит', async () => {
     const data = await gql(`{
-      peopleGroups(where: { groupName: { contains: "tribe" } }) {
+      peopleGroups(where: { groupName: { contains: "колено" } }) {
         id groupName
       }
     }`);
-    assert.ok(data.peopleGroups.length > 0, 'Should find tribes');
+    assert.ok(data.peopleGroups.length > 0, 'Should find коленоs');
     for (const g of data.peopleGroups) {
-      assert.ok(g.groupName.toLowerCase().includes('tribe'));
+      assert.ok(g.groupName.toLowerCase().includes('колено'));
     }
   });
 });
 
-describe('easton filter (where)', () => {
-  test('filter by termLabel eq', async () => {
+describe('фильтр Easton (где)', () => {
+  test('фильтр по termLabel eq', async () => {
     const data = await gql(`{
-      easton(where: { termLabel: { eq: "Aaron" } }) {
+      easton(where: { termLabel: { eq: "Аарон" } }) {
         id termLabel dictText
       }
     }`);
     assert.ok(data.easton.length >= 1, 'Aaron entry should exist');
-    assert.ok(data.easton.some(e => e.termLabel === 'Aaron'));
+    assert.ok(data.easton.some(e => e.termLabel === 'Аарон'));
   });
 
-  test('filter by matchType eq', async () => {
+  test('фильтр по типу соответствия eq', async () => {
     const data = await gql(`{
       easton(where: { matchType: { eq: "person" } }, limit: 10) {
         id termLabel matchType
@@ -1174,15 +1177,15 @@ describe('easton filter (where)', () => {
     }
   });
 
-  test('filter by dictText contains', async () => {
+  test('фильтр по dictText содержит', async () => {
     const data = await gql(`{
-      easton(where: { dictText: { contains: "Jerusalem" } }, limit: 5) {
+      easton(where: { dictText: { contains: "Иерусалим" } }, limit: 5) {
         id termLabel dictText
       }
     }`);
     assert.ok(data.easton.length > 0, 'Some entries should mention Jerusalem');
     for (const e of data.easton) {
-      assert.ok(e.dictText?.toLowerCase().includes('jerusalem'));
+      assert.ok(e.dictText?.toLowerCase().includes('иерусалим'));
     }
   });
 });

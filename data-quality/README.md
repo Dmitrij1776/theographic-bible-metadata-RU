@@ -1,43 +1,35 @@
-# Data-quality ledger
+# Реестр качества данных
 
-[`issues.yaml`](issues.yaml) records every known problem in the Theographic data in one place, whoever found it. Sources include:
+В [реестре](issues.yaml) собраны известные проблемы исходного набора Theographic. Их находят читатели, разработчики проектов на основе этих данных и автоматические проверки. Об ошибке можно [сообщить авторам исходной базы](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml).
 
-- a careful reader;
-- a project built on the data (such as a timeline poster);
-- an automated consistency rule;
-- a [data correction issue](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml) on GitHub.
+## Как устроен реестр
 
-The data itself is still corrected in Airtable and published by the monthly [Airtable export](../.github/workflows/airtable-export.yml). This folder is outside `json/` and `CSV/`, so the export never overwrites it.
-
-## How it fits with the rest of the repository
-
-| Piece | Role |
+| Источник | Назначение |
 |---|---|
-| GitHub data correction issues | Where the public reports problems. Each report is copied into the ledger, and the entry's `github` field holds the issue number. |
-| `data-quality/issues.yaml` | One entry per problem, with its status, evidence, and a check that can confirm the fix |
-| Airtable | Where fixes are made |
-| Monthly export pull request | Brings the fix into `json/` and `CSV/` |
-| [Corrections log](corrections-log.md) | Readable summary of what changed across all files, written from the entries fixed that month |
+| Обращения на GitHub | Сообщения пользователей переносят в реестр. Номер обращения хранится в поле `github`. |
+| [Реестр](issues.yaml) | Для каждой проблемы указаны статус, обоснование и условия проверки. |
+| Airtable | Место внесения исправлений в исходную базу. |
+| [Ежемесячный экспорт](../.github/workflows/airtable-export.yml) | Авторы исходного проекта переносят исправления в JSON и CSV. В форке сохранен исходный сценарий. [Русский вариант](../docs/airtable-export.ru.yml) пока не подключен. |
+| [Журнал исправлений](corrections-log.md) | Обзор изменений по месяцам и файлам. |
+| [Сверка географических названий](../geo/bki-name-review.json) | Дополнительная проверка русских вариантов названий по БКИ 2025. |
 
-Because the ledger is versioned with the data, a project pinned to a commit can read the list of known issues as of that commit.
+Реестр хранится в Git вместе с данными, за пределами каталогов выгрузки. По номеру коммита можно восстановить список известных на тот момент проблем. Исторические проверки относятся к исходному английскому экспорту и сохраняют его значения и технические ключи.
 
-## Entry lifecycle
+## Работа с записью
 
-1. **Add.** Copy the last entry and give the new one the next `DQ-####` id (ids are never reused).
-   - Identify each record by its Airtable record id (`rec…`), which stays the same between exports, plus a readable key.
-   - Record the commit you saw the problem at in `found.sha`.
-2. **Research.** Use `status: needs-research` when the right value is not yet known, for example when two records disagree and either could be wrong.
-3. **Fix in Airtable.** The change reaches this repository in the next export.
-4. **Confirm.** When every assertion in `checks` passes on the exported JSON, set `status: fixed` and fill in `fixed.date` and `fixed.sha`. Entries with no checks (missing records, research items) are confirmed by hand.
-5. **Close.** Close the linked GitHub issue, if there is one. Use `status: wontfix`, with a note, for reports that turn out to be intended, such as a one-year difference caused by the two year conventions explained in [Chronology and Dates](../docs/chronology-and-dates.md).
+1. Скопируйте последнюю запись и присвойте следующий номер вида `DQ-####`. Не используйте номер повторно. Для каждой затронутой записи укажите постоянный идентификатор Airtable вида `rec…` и краткое название. В `found.sha` внесите коммит, в котором обнаружена проблема.
+2. Если верное значение пока неизвестно, укажите `status: needs-research`. Например, две записи могут противоречить друг другу.
+3. Исправьте данные в Airtable. В исходный репозиторий они попадут со следующей выгрузкой.
+4. После успешной проверки всех условий из `checks` на выгруженном JSON установите `status: fixed` и заполните `fixed.date` и `fixed.sha`. Если условий нет, проверьте результат вручную.
+5. Закройте связанное обращение на GitHub. Если поведение соответствует замыслу, укажите `status: wontfix` и объясните причину. Один из примеров — разница в один год из-за двух [систем летосчисления](../docs/chronology-and-dates.md).
 
-## Checks
+## Проверки
 
-Each check names a record, a field in the exported JSON, and one condition that is true once the problem is fixed. The condition is one of `equals`, `not_equals`, `contains`, `not_contains`, `matches` or `not_matches`. For example:
+Каждая проверка задает запись, поле выгруженного JSON и условие. Операторы `equals` и `not_equals` проверяют равенство и неравенство, `contains` и `not_contains` — наличие и отсутствие значения, `matches` и `not_matches` — соответствие шаблону и его отсутствие.
 
 ```yaml
 checks:
   - { record: recTkocSMI0NxpIrw, field: duration, equals: "147Y" }
 ```
 
-When an entry was found by a general rule, the `rule` field names it (for example `lifetime-matches-birth-death` or `predecessor-acyclic`). A future checker can then run those rules after each export and report only problems not already in the ledger.
+Если проблему выявило общее правило, его название указывают в `rule`. Например, `lifetime-matches-birth-death` проверяет согласованность возраста с датами жизни, а `predecessor-acyclic` — отсутствие циклов в последовательности событий. В дальнейшем это позволит запускать правила после каждой выгрузки и сообщать только о новых проблемах.

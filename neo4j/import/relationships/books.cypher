@@ -1,4 +1,4 @@
-WITH "https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/master/json/books.json" AS url
+WITH "https://raw.githubusercontent.com/Dmitrij1776/theographic-bible-metadata-RU/master/json/books.json" AS url
 CALL apoc.load.json(url) YIELD value
 MATCH (b:Book {id: value.id})
 WITH b, value

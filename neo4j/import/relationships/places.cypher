@@ -1,5 +1,5 @@
 CALL apoc.periodic.iterate(
-  "WITH 'https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/master/json/places.json' AS url
+  "WITH 'https://raw.githubusercontent.com/Dmitrij1776/theographic-bible-metadata-RU/master/json/places.json' AS url
    CALL apoc.load.json(url) YIELD value
    RETURN value",
   "MATCH (p:Place {id: value.id})

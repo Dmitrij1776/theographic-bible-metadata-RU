@@ -4,7 +4,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Seleucia",
+        "Place Name": "Селевкия",
         "first": "Acts.13.3",
         "Place ID": "1045",
         "anchor": "top-right",
@@ -23,7 +23,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Philippi",
+        "Place Name": "Филиппы",
         "second": "Acts.16.12",
         "Place ID": "942",
         "third": "Acts.20.6",
@@ -43,7 +43,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Salamis",
+        "Place Name": "Саламис",
         "first": "Acts.13.5",
         "Place ID": "1016",
         "anchor": "left",
@@ -263,7 +263,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Cos",
+        "Place Name": "Кос",
         "Place ID": "308",
         "third": "Acts.21.1",
         "anchor": "right",
@@ -851,7 +851,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Athens",
+        "Place Name": "Афины",
         "second": "Acts.17.15-16",
         "Place ID": "118",
         "anchor": "bottom",
@@ -870,7 +870,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "68",
-        "Place Name": "Antioch (Syria)",
+        "Place Name": "Антиохия (Сирия)",
         "Source Link": "http://imperium.ahlfeldt.se/places/21094",
         "first": "Acts.13.1,Acts.14.26",
         "second": "Acts.15.22",
@@ -995,7 +995,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Myra",
+        "Place Name": "Мира",
         "Place ID": "864",
         "anchor": "bottom",
         "rome": "Acts.27.5",
@@ -1013,8 +1013,8 @@
     {
       "type": "Feature",
       "properties": {
-        "Notes": "Not mentioned by name in the third journey; mapped as a likely stop within the region.",
-        "Place Name": "Berea",
+        "Notes": "В третьем путешествии место не названо по имени; нанесено на карту как вероятная остановка в этом регионе.",
+        "Place Name": "Верия",
         "second": "Acts.17.10,Acts.17.13",
         "Place ID": "177",
         "third": "Acts.20.1-6",
@@ -1034,7 +1034,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Troas",
+        "Place Name": "Троаз",
         "Place ID": "1182",
         "second": "Acts.16.8",
         "third": "Acts.20.6",
@@ -1271,7 +1271,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Rhodes",
+        "Place Name": "Родос",
         "Place ID": "1000",
         "third": "Acts.21.1",
         "anchor": "top-right",
@@ -1531,7 +1531,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "936",
-        "Place Name": "Perga",
+        "Place Name": "Перга",
         "Source Link": "http://imperium.ahlfeldt.se/places/21450",
         "first": "Acts.13.13, Acts.14.24",
         "Notes": ""
@@ -1573,7 +1573,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "1121",
-        "Place Name": "Syracuse",
+        "Place Name": "Сиракузы",
         "Source Link": "http://imperium.ahlfeldt.se/places/16570",
         "rome": "Acts.28.12",
         "Notes": ""
@@ -1591,7 +1591,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "304",
-        "Place Name": "Cnidus",
+        "Place Name": "Книд",
         "Source Link": "http://imperium.ahlfeldt.se/places/21190",
         "rome": "Acts.27.7",
         "Notes": ""
@@ -1609,7 +1609,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "1013",
-        "Place Name": "Rome",
+        "Place Name": "Рим",
         "Source Link": "http://imperium.ahlfeldt.se/places/1438",
         "rome": "Acts.28.16",
         "Notes": ""
@@ -1732,7 +1732,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Amphipolis",
+        "Place Name": "Амфиполь",
         "second": "Acts.17.1",
         "Place ID": "59",
         "anchor": "bottom-right",
@@ -2408,7 +2408,7 @@
     {
       "type": "Feature",
       "properties": {
-        "Place Name": "Ptolemais",
+        "Place Name": "Птолемаис",
         "Place ID": "959",
         "Notes": "",
         "Source Link": "http://imperium.ahlfeldt.se/places/21662",
@@ -2612,7 +2612,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Thessalonica",
+        "Place Name": "Фессалоника",
         "second": "Acts.17.1",
         "Place ID": "1158",
         "anchor": "bottom-right",
@@ -2631,7 +2631,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "427",
-        "Place Name": "Appii forum",
+        "Place Name": "Аппиев форум",
         "Source Link": "http://imperium.ahlfeldt.se/places/22182",
         "rome": "Acts.28.15",
         "Notes": ""
@@ -2648,7 +2648,7 @@
     {
       "type": "Feature",
       "properties": {
-        "Place Name": "Antipatris",
+        "Place Name": "Антипатрис",
         "Place ID": "70",
         "rome": "Acts.23.31",
         "Notes": "",
@@ -2768,8 +2768,8 @@
     {
       "type": "Feature",
       "properties": {
-        "Notes": "Not mentioned by name in the third journey; mapped as a likely stop within the region.",
-        "Place Name": "Corinth",
+        "Notes": "В третьем путешествии место не названо по имени; нанесено на карту как вероятная остановка в этом регионе.",
+        "Place Name": "Коринф",
         "second": "Acts.18.1",
         "Place ID": "306",
         "third": "Acts.20.1-6",
@@ -3843,7 +3843,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Ephesus",
+        "Place Name": "Эфес",
         "second": "Acts.18.19",
         "Place ID": "400",
         "third": "Acts.19.1",
@@ -3863,7 +3863,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Patara",
+        "Place Name": "Патара",
         "Place ID": "924",
         "third": "Acts.21.1",
         "anchor": "top-right",
@@ -4518,7 +4518,7 @@
     {
       "type": "Feature",
       "properties": {
-        "Place Name": "Fair Havens",
+        "Place Name": "Хорошие Гавани",
         "Place ID": 424,
         "rome": "Acts.27.8",
         "Source Link": "https://en.wikipedia.org/wiki/Kaloi_Limenes",
@@ -4578,7 +4578,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Apollonia",
+        "Place Name": "Аполлония",
         "second": "Acts.17.1",
         "Place ID": "76",
         "anchor": "top-left",
@@ -5804,7 +5804,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Malta",
+        "Place Name": "Мелита",
         "Place ID": "761",
         "anchor": "right",
         "rome": "Acts.28.1",
@@ -5823,7 +5823,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "266",
-        "Place Name": "Caesarea",
+        "Place Name": "Цезария",
         "Source Link": "http://imperium.ahlfeldt.se/places/21149",
         "rome": "Acts.23.33",
         "second": "Acts.18.22",
@@ -5842,8 +5842,8 @@
     {
       "type": "Feature",
       "properties": {
-        "Notes": "Not mentioned by name in the third journey; mapped as a likely stop within the region.",
-        "Place Name": "Derbe",
+        "Notes": "В третьем путешествии место не названо по имени; нанесено на карту как вероятная остановка в этом регионе.",
+        "Place Name": "Дервия",
         "second": "Acts.16.1",
         "first": "Acts.14.6",
         "Place ID": "330",
@@ -6009,7 +6009,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Cenchreae",
+        "Place Name": "Кенхрея",
         "second": "Acts.18.18",
         "Place ID": "281",
         "anchor": "top-right",
@@ -6545,7 +6545,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Jerusalem",
+        "Place Name": "Иерусалим",
         "second": "Acts.15.2,Acts.15.4, Acts.18.21",
         "Place ID": "636",
         "anchor": "top",
@@ -7192,7 +7192,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": 1159,
-        "Place Name": "Three Taverns",
+        "Place Name": "Три Таверны",
         "rome": "Acts.28.15",
         "Source Link": "https://en.wikipedia.org/wiki/Tre_Taverne",
         "anchor": "right",
@@ -8899,7 +8899,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "801",
-        "Place Name": "Miletus",
+        "Place Name": "Милит",
         "Source Link": "http://imperium.ahlfeldt.se/places/21166",
         "third": "Acts.20.15",
         "Notes": ""
@@ -8961,8 +8961,8 @@
     {
       "type": "Feature",
       "properties": {
-        "Notes": "Not mentioned by name in the third journey; mapped as a likely stop within the region.",
-        "Place Name": "Antioch (Pisidia)",
+        "Notes": "В третьем путешествии место не названо по имени; нанесено на карту как вероятная остановка в этом регионе.",
+        "Place Name": "Антиохия (Писидия)",
         "first": "Acts.13.14, Acts.14.21",
         "Place ID": "69",
         "third": "Acts.18.23",
@@ -11280,7 +11280,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Paphos",
+        "Place Name": "Паф",
         "first": "Acts.13.6",
         "Place ID": "919",
         "anchor": "top-right",
@@ -11484,7 +11484,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "1093",
-        "Place Name": "Sidon",
+        "Place Name": "Сидон",
         "Source Link": "http://imperium.ahlfeldt.se/places/21115",
         "rome": "Acts.27.1-5",
         "Notes": ""
@@ -12094,8 +12094,8 @@
     {
       "type": "Feature",
       "properties": {
-        "Notes": "Not mentioned by name in the third journey; mapped as a likely stop within the region.",
-        "Place Name": "Lystra",
+        "Notes": "В третьем путешествии место не названо по имени; нанесено на карту как вероятная остановка в этом регионе.",
+        "Place Name": "Листра",
         "second": "Acts.16.1",
         "first": "Acts.14.6, Acts.14.21",
         "Place ID": "742",
@@ -12116,7 +12116,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "1184",
-        "Place Name": "Tyre",
+        "Place Name": "Тир",
         "Source Link": "http://imperium.ahlfeldt.se/places/21116",
         "third": "Acts.21.3",
         "Notes": ""
@@ -12202,7 +12202,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "1025",
-        "Place Name": "Samothrace",
+        "Place Name": "Самофракия",
         "Source Link": "http://imperium.ahlfeldt.se/places/22854",
         "second": "Acts.16.11",
         "Notes": ""
@@ -12292,8 +12292,8 @@
     {
       "type": "Feature",
       "properties": {
-        "Notes": "Not mentioned by name in the third journey; mapped as a likely stop within the region.",
-        "Place Name": "Neapolis",
+        "Notes": "В третьем путешествии место не названо по имени; нанесено на карту как вероятная остановка в этом регионе.",
+        "Place Name": "Неаполь",
         "second": "Acts.16.11",
         "Place ID": "880",
         "third": "Acts.20.1-6",
@@ -12351,8 +12351,8 @@
     {
       "type": "Feature",
       "properties": {
-        "Notes": "Not mentioned by name in the third journey; mapped as a likely stop within the region.",
-        "Place Name": "Tarsus",
+        "Notes": "В третьем путешествии место не названо по имени; нанесено на карту как вероятная остановка в этом регионе.",
+        "Place Name": "Тарс",
         "third": "Acts.18.23",
         "Place ID": "1140",
         "anchor": "top",
@@ -12371,7 +12371,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "110",
-        "Place Name": "Assos",
+        "Place Name": "Асс",
         "Source Link": "http://imperium.ahlfeldt.se/places/21199",
         "third": "Acts.20.13",
         "Notes": "",
@@ -12538,7 +12538,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Iconium",
+        "Place Name": "Икония",
         "second": "Acts.16.2",
         "first": "Acts.14.1,Acts.14.21",
         "Place ID": "590",
@@ -12559,7 +12559,7 @@
       "type": "Feature",
       "properties": {
         "Notes": "",
-        "Place Name": "Attalia",
+        "Place Name": "Атталия",
         "first": "Acts.14.25",
         "Place ID": "120",
         "anchor": "right",
@@ -12666,7 +12666,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "963",
-        "Place Name": "Puteoli",
+        "Place Name": "Путеол",
         "Source Link": "http://imperium.ahlfeldt.se/places/16721",
         "rome": "Acts.28.13",
         "Notes": ""
@@ -12736,7 +12736,7 @@
       "type": "Feature",
       "properties": {
         "Place ID": "999",
-        "Place Name": "Rhegium",
+        "Place Name": "Ригия",
         "Source Link": "http://imperium.ahlfeldt.se/places/16556",
         "rome": "Acts.28.13",
         "Notes": ""

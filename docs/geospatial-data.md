@@ -1,52 +1,57 @@
-# Geospatial Data
+<a id="geospatial-data"></a>
+# Геопространственные данные
 
-Theographic's place data is available in two forms: coordinates and place-to-place links on every place record, and GeoJSON files for mapping.
+Данные Theographic о местах доступны в двух формах: координаты и связи между местами в каждой записи и файлы GeoJSON для карт.
 
-## Coordinates on place records
+<a id="coordinates-on-place-records"></a>
+## Координаты в записях о местах
 
-`json/places.json` and `CSV/Places.csv` include coordinates for 1,272 of the 1,298 place records.
+`json/places.json` содержит координаты для 1 246 из 1 296 записей о местах.
 
-| Field | Description |
+| Поле | Описание |
 |---|---|
-| `latitude`, `longitude` | Best available coordinates, chosen after comparing OpenBible.info and Recogito matches. **Use these by default.** |
-| `openBibleLat`, `openBibleLong` | Coordinates from [OpenBible.info Bible Geocoding](https://www.openbible.info/geo/) |
-| `recogitoLat`, `recogitoLon`, `recogitoUri` | Coordinates and gazetteer link (Pleiades, GeoNames, DARE) from [Recogito](https://recogito.pelagios.org/) |
-| `precision` | How the coordinates relate to the place: `Precise`, `Center`, `Rough`, `Related-Within`, `Related-Surrounding`, or `Unlocated`. Set on 542 places. |
-| `featureType`, `featureSubType` | Classification such as City, Region, Water / River |
-| `canonicalPlace` | Set when this record is another name for a place (Salem → Jerusalem); the canonical record lists its `otherNames`. 257 records point to 181 canonical places. |
-| `partOf`, `near` | The places this place lies within (a city's tribal territory, a site's city, a territory's kingdom) or beside; reversed in `parts` and `nearby`. |
-| `startYear`, `endYear` | The period of places that existed only for a time, such as the three kingdoms |
+| `latitude`, `longitude` | Лучшие из доступных координат, выбранные после сравнения совпадений OpenBible.info и Recogito. **Используйте их по умолчанию.** |
+| `openBibleLat`, `openBibleLong` | Координаты из [OpenBible.info Bible Geocoding](https://www.openbible.info/geo/) |
+| `recogitoLat`, `recogitoLon`, `recogitoUri` | Координаты и ссылка на географический справочник (Pleiades, GeoNames, DARE) из [Recogito](https://recogito.pelagios.org/) |
+| `precision` | Соотношение координат с местом: `Precise`, `Center`, `Rough`, `Related-Within`, `Related-Surrounding` или `Unlocated`. Указано для 542 мест. |
+| `featureType`, `featureSubType` | Классификация, например город, регион, водный объект / река |
+| `canonicalPlace` | Указано, если запись содержит другое название места; основная запись перечисляет его в `otherNames`. Это поле заполнено в 256 записях. |
+| `partOf`, `near` | Места, внутри или рядом с которыми находится данное место (территория племени для города, город для объекта, царство для территории); обратные связи находятся в `parts` и `nearby`. |
+| `startYear`, `endYear` | Период существования мест, существовавших лишь определенное время, например трех царств |
 
-All coordinate fields are **strings** in decimal degrees (WGS 84). Convert them to numbers before mapping. Note that GeoJSON orders coordinates `[longitude, latitude]`.
+Все поля координат — **строки** с десятичными градусами (WGS 84). Перед построением карты преобразуйте их в числа. В GeoJSON координаты расположены в порядке `[longitude, latitude]`.
 
-## GeoJSON files
+<a id="geojson-files"></a>
+## Файлы GeoJSON
 
+<a id="geobible-placesgeojson"></a>
 ### `geo/bible-places.geojson`
 
-Every biblical place as one [Linked Places Format](https://github.com/LinkedPasts/linked-places-format) FeatureCollection, validated against the World Historical Gazetteer LPF schema v1.2.2. It merges the place records above with Digital Manna, OpenBible.info, Pleiades, Wikidata and PeriodO, so it is the file to use for gazetteer work or for loading into the [World Historical Gazetteer](https://whgazetteer.org/).
+Все библейские места представлены одной коллекцией FeatureCollection в [формате Linked Places](https://github.com/LinkedPasts/linked-places-format), проверенной по схеме LPF версии 1.2.2 проекта World Historical Gazetteer. В ней объединены записи о местах с данными Digital Manna, OpenBible.info, Pleiades, Wikidata и PeriodO. Используйте этот файл для работы с географическими справочниками или загрузки в [World Historical Gazetteer](https://whgazetteer.org/).
 
-- **1,031 places.** Records that are other names of one place are merged into a single feature; each name keeps its own citations and dates (Azotus under Ashdod, dated to Acts).
-- **Every place is biblical:** each has at least one verse reference.
-- **`geometry`:** a point with `certainty` (`certain` or `less-certain`, from OpenBible.info's confidence score) on 1,025 places; kingdoms are a MultiPoint of their territories; 5 unlocatable places have an empty GeometryCollection.
-- **`when`:** each place's start, from the earliest ancient attestation in Pleiades or the earliest mention in the Theographic chronology, labelled with its [PeriodO](https://perio.do/) period in the Levant. Kingdoms also have an end.
-- **`names`:** 2,921 names with citations, including ancient-language forms from Pleiades.
-- **`relations`:** 387 dated "part of" and "near" links, cited to verses: cities in the tribal territories of Joshua 13–19, sites in Jerusalem, New Testament cities in Roman regions, territories in the United Kingdom of Israel, the Northern Kingdom and Judah.
-- **`links`:** Digital Manna, Theographic, OpenBible.info, Pleiades (258 places) and Wikidata.
+- **1 031 место.** Записи с другими названиями одного места объединены в один объект; каждое название сохраняет собственные ссылки и даты.
+- **Все места библейские:** для каждого указана хотя бы одна ссылка на стих.
+- **`geometry`:** для 1 025 мест указана точка с достоверностью `certainty` (`certain` или `less-certain`, по оценке OpenBible.info); царства представлены как MultiPoint их территорий; пять мест с неизвестными координатами имеют пустой GeometryCollection.
+- **`when`:** начало каждого места по древнейшему свидетельству в Pleiades или первому упоминанию в хронологии Theographic, с указанием периода в Леванте по [PeriodO](https://perio.do/). Для царств также указан конец периода.
+- **`names`:** 2 921 название с источниками, включая формы на древних языках из Pleiades.
+- **`relations`:** 387 датированных связей «часть» и «рядом» со ссылками на стихи: города в уделах племен (Иошуа 13–19), места в Иерусалиме, новозаветные города в римских областях, территории объединенного Израильского царства, Северного царства и Иуды.
+- **`links`:** Digital Manna, Theographic, OpenBible.info, Pleiades (258 мест) и Wikidata.
 
-How it is built, the decisions behind it, and how to rebuild it: the [`geo-pipeline`](https://github.com/robertrouse/theographic-bible-metadata/tree/geo-pipeline/geo) branch.
+Сведения о сборке, принятых решениях и повторном создании файла находятся в ветке [`geo-pipeline`](https://github.com/robertrouse/theographic-bible-metadata/tree/geo-pipeline/geo).
 
+<a id="geopauls_journeys_allgeojson"></a>
 ### `geo/pauls_journeys_all.geojson`
 
-A FeatureCollection of Paul's missionary journeys with 111 features: 44 `Point` stops and 67 `LineString` route segments.
+Коллекция FeatureCollection миссионерских путешествий Павла содержит 111 объектов: 44 остановки `Point` и 67 участков маршрутов `LineString`.
 
-| Property | Description |
+| Свойство | Описание |
 |---|---|
-| `Place Name` | Stop name (on points) |
-| `Place ID` | Theographic `placeID` of the stop |
-| `first`, `second`, `third`, `rome` | Verse references (OSIS) linking a stop to each journey: first, second, third, and the voyage to Rome |
-| `route_id` | Route segment identifier (on lines) |
-| `Source Link` | Source for the coordinates, typically a Digital Atlas of the Roman Empire (DARE) URL |
-| `Notes` | Editorial notes |
-| `anchor`, `offset` | Label placement hints for map rendering |
+| `Place Name` | Название остановки (для точек) |
+| `Place ID` | `placeID` остановки в Theographic |
+| `first`, `second`, `third`, `rome` | Ссылки на стихи (OSIS), связывающие остановку с первым, вторым и третьим путешествиями и плаванием в Рим |
+| `route_id` | Идентификатор участка маршрута (для линий) |
+| `Source Link` | Источник координат, обычно ссылка на Digital Atlas of the Roman Empire (DARE) |
+| `Notes` | Редакторские примечания |
+| `anchor`, `offset` | Параметры размещения подписей на карте |
 
-Routes follow the scholarship listed under *Places* in the [Data Source Bibliography](data-source-bibliography.md), including Wilson (2009) and Thompson & Wilson (2016) for Asia Minor.
+Маршруты основаны на исследованиях, перечисленных в разделе о местах [библиографии источников](data-source-bibliography.md), в том числе работах Wilson (2009) и Thompson и Wilson (2016) о Малой Азии.

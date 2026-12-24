@@ -1,34 +1,40 @@
-# Data Formats and Downloads
+<a id="data-formats-and-downloads"></a>
+# Форматы данных и скачивание
 
-All Theographic data is free to download from this GitHub repository under [CC BY-SA 4.0](../LICENSE). Airtable is where the data is edited. The JSON and CSV files are generated from it by [`etl/export_airtable.py`](../etl/export_airtable.py), and the other formats on this page are built from those files.
+Данные Theographic можно бесплатно скачать из этого репозитория GitHub по лицензии [CC BY-SA 4.0](../LICENSE). Данные исходного проекта редактируются в Airtable. Файлы JSON и CSV формируются из них скриптом [`etl/export_airtable.py`](../etl/export_airtable.py), а остальные форматы на этой странице создаются из этих файлов.
 
-| Format | Location | Best for |
+| Формат | Где находится | Для чего подходит |
 |---|---|---|
-| **JSON** | [`json/`](../json) | The preferred source. Each file is an array of `{id, createdTime, fields}` records, and link fields are arrays of record IDs. See [JSON Fields Documentation](json-fields-documentation.md). |
-| **CSV** | [`CSV/`](../CSV) | Spreadsheets and SQL databases. Same tables and field names as the JSON, but link fields hold comma-separated lookup values (e.g. `god_1324,jesus_905`, `Gen.1.1,Gen.1.2`) instead of record IDs. |
-| **Word index** | [`CSV/WordIndex.csv`](../CSV/WordIndex.csv) | One row per KJV word (~790,000 rows) with book, chapter, verse, word position, punctuation, italics, syllables, and the person and place IDs and year (ISO 8601) tied to that word. It is not generated from Airtable and is updated by hand. |
-| **GeoJSON** | [`geo/`](../geo) | Mapping. See [Geospatial Data](geospatial-data.md). |
-| **Neo4j** | [`neo4j/import/`](../neo4j/import) | Graph queries. Cypher scripts build a Neo4j graph straight from the JSON on GitHub. See [Neo4j Graph Documentation](neo4j-graph-documentation.md). |
-| **GraphQL API** | `https://theographic-api.netlify.app/api/graphql` | Live queries without downloading anything. See [API Documentation](api-documentation.md). |
-| **Airtable** | [Theographic Bible Data (read-only view)](https://airtable.com/shrlkhIzIUzmx9whR) | Browsing, filtering, and one-off CSV exports with no code. See [View and Export Data with Airtable](view-and-export-data-with-airtable.md). |
+| **JSON** | [`json/`](../json) | Предпочтительный источник. Каждый файл содержит массив записей `{id, createdTime, fields}`, а поля связей — массивы идентификаторов записей. См. [описание полей JSON](json-fields-documentation.md). |
+| **CSV** | [`CSV/`](../CSV) | Электронные таблицы и базы данных SQL. Таблицы и названия полей совпадают с JSON, но поля связей содержат ключи через запятую (например, `god_1324,jesus_905`, `Gen.1.1,Gen.1.2`) вместо идентификаторов записей. |
+| **Указатель слов** | [`CSV/WordIndex.csv`](../CSV/WordIndex.csv) | Одна строка на слово БКИ 2025 (610 947 строк): книга, глава, стих, позиция слова, пунктуация, курсив, слоги, идентификаторы связанных людей и мест и год (ISO 8601). Файл не создается из Airtable. |
+| **GeoJSON** | [`geo/`](../geo) | Построение карт. См. [геопространственные данные](geospatial-data.md). |
+| **Neo4j** | [`neo4j/import/`](../neo4j/import) | Графовые запросы. Скрипты Cypher строят граф Neo4j непосредственно из JSON на GitHub. См. [документацию графа Neo4j](neo4j-graph-documentation.md). |
+| **GraphQL API** | `https://theographic-api.netlify.app/api/graphql` | Запросы без скачивания данных. См. [документацию API](api-documentation.md). |
+| **Airtable** | [Theographic Bible Data (только чтение)](https://airtable.com/shrlkhIzIUzmx9whR) | Просмотр, фильтрация и разовый экспорт CSV без программирования. См. [просмотр и экспорт данных в Airtable](view-and-export-data-with-airtable.md). |
 
-## Tables
+<a id="tables"></a>
+## Таблицы
 
-| Table | JSON | CSV | Records |
+| Таблица | JSON | CSV | Записей |
 |---|---|---|---|
-| Books | `books.json` | `Books.csv` | 66 |
-| Chapters | `chapters.json` | `Chapters.csv` | 1,189 |
-| Verses | `verses.json` | `Verses.csv` | 31,102 |
-| People | `people.json` | `People.csv` | 3,067 |
-| People groups | `peopleGroups.json` | `PeopleGroups.csv` | 23 |
-| Places | `places.json` | `Places.csv` | 1,298 |
-| Events | `events.json` | `Events.csv` | 450 |
-| Easton's Bible Dictionary | `easton.json` | `Easton.csv` | 6,519 |
+| Книги | `books.json` | `Books.csv` | 66 |
+| Главы | `chapters.json` | `Chapters.csv` | 1 189 |
+| Стихи | `verses.json` | `Verses.csv` | 31 102 |
+| Люди | `people.json` | `People.csv` | 3 068 |
+| Группы людей | `peopleGroups.json` | `PeopleGroups.csv` | 23 |
+| Места | `places.json` | `Places.csv` | 1 296 |
+| События | `events.json` | `Events.csv` | 501 |
+| Библейский словарь Истона | `easton.json` | `Easton.csv` | 6 519 |
 
-## Using the CSV files in a SQL database
+<a id="using-the-csv-files-in-a-sql-database"></a>
+## Использование CSV в базе данных SQL
 
-The CSV files do not follow normalized database design: many-to-many links are stored as comma-separated lists in a single column. For relational use, split those columns into join tables (for example, `verse_people(osisRef, personLookup)`). Join on the human-readable keys: `osisRef` for books, chapters, and verses; `personLookup`, `placeLookup`, and `eventID` for the others.
+Файлы CSV не соответствуют нормализованной модели базы данных: связи «многие ко многим» хранятся в одном столбце в виде списков, разделенных запятыми. Для работы в реляционной базе разделите эти столбцы на таблицы связей (например, `verse_people(osisRef, personLookup)`). Соединяйте их по понятным человеку ключам: `osisRef` для книг, глав и стихов; `personLookup`, `placeLookup` и `eventID` для остальных таблиц.
 
-## Freshness
+<a id="freshness"></a>
+## Актуальность данных
 
-The JSON and CSV files are refreshed from Airtable **monthly** by the [Airtable export workflow](https://github.com/robertrouse/theographic-bible-metadata/actions/workflows/airtable-export.yml), which opens a pull request whenever the data has changed. To regenerate them yourself with an Airtable token, run `python3 etl/export_airtable.py` from the repository root. The commit history of [`json/`](https://github.com/robertrouse/theographic-bible-metadata/commits/master/json) shows when the data was last refreshed. If you need something more recent than the latest export, [open an issue](https://github.com/robertrouse/theographic-bible-metadata/issues) or email [robert@viz.bible](mailto:robert@viz.bible).
+Файлы исходного проекта обновляются из Airtable **ежемесячно** с помощью [процесса экспорта Airtable](https://github.com/robertrouse/theographic-bible-metadata/actions/workflows/airtable-export.yml). Исходный сценарий в форке предусматривает запуск по расписанию и вручную через вкладку Actions. Он создает запрос на внесение изменений, который необходимо проверить перед объединением.
+
+Экспорт берет англоязычные данные из исходной базы. **Не заменяйте ими русские файлы без повторной локализации.** При локальном запуске `python3 etl/export_airtable.py --out /tmp/export` записывает выгрузку в отдельный каталог; без `--out` скрипт перезапишет JSON и CSV в рабочем дереве. История изменений [`json/`](https://github.com/robertrouse/theographic-bible-metadata/commits/master/json) показывает время последнего обновления исходных данных. Если нужны данные новее последней выгрузки, [откройте обращение](https://github.com/robertrouse/theographic-bible-metadata/issues) или напишите на [robert@viz.bible](mailto:robert@viz.bible).

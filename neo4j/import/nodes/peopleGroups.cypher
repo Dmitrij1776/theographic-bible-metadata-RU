@@ -1,5 +1,5 @@
 CALL apoc.periodic.iterate(
-  "WITH 'https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/master/json/peopleGroups.json' AS url
+  "WITH 'https://raw.githubusercontent.com/Dmitrij1776/theographic-bible-metadata-RU/master/json/peopleGroups.json' AS url
    CALL apoc.load.json(url) YIELD value
    RETURN value",
   "MERGE (p:PeopleGroup {id: value.id})

@@ -1,5 +1,5 @@
 CALL apoc.periodic.iterate(
-  "WITH 'https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/master/json/easton.json' AS url
+  "WITH 'https://raw.githubusercontent.com/Dmitrij1776/theographic-bible-metadata-RU/master/json/easton.json' AS url
    CALL apoc.load.json(url) YIELD value
    RETURN value",
   "MERGE (d:Dictionary {id: value.id})

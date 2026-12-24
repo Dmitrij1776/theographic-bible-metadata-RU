@@ -1,63 +1,49 @@
-# Theographic Bible Metadata
+# Theographic — метаданные Библии на русском языке
 
-Theographic is a [knowledge graph](https://www.youtube.com/watch?v=mmQl6VGvX-c) of the Bible, weaving data about people, places, and periods of time into the tapestry of God's story. This data enables smarter search algorithms, new apps, and exciting research potential. It's an open-source project to share information about the scriptures in our digital world.
+> **Промежуточный перевод.** [Состояние работы, очереди проверки и инструкции для следующего агента](ПРОДОЛЖЕНИЕ.md).
 
-#### Who It's For
+Каждый из 31 102 стихов БКИ 2025 связан с людьми, местами, событиями и справочными статьями. По этим связям можно проследить родословную, найти места служения апостола Павла или посмотреть, в каких главах упомянут один и тот же человек.
 
-- **Bible Students**: Find related information on any passage or subject without expensive software or endless searching.
-- **Visual Storytellers:** Images representing data capture attention and spark curiosity. See examples at [Viz.Bible](https://viz.bible).
-- **Developers:** Use the JSON files or the GraphQL API to power your Bible websites and mobile apps.
-- **Machine Learning & AI Researchers**: Knowledge graphs provide critical context to train algorithms and interpret results.
+Это русский форк [Theographic Роберта Рауза](https://github.com/robertrouse/theographic-bible-metadata). В основе [графа знаний](https://www.youtube.com/watch?v=mmQl6VGvX-c) лежит разметка английской Библии короля Иакова 1769 года. Связи пригодятся читателям Библии, разработчикам сайтов и приложений, исследователям и авторам визуальных материалов. Примеры визуализации есть на [Viz.Bible](https://viz.bible).
 
-## What's Inside
+## Что переведено
 
-Every verse of the King James Version (1769) is linked to the people, places, events, and dictionary entries it mentions.
+| Данные | Записей | Содержание |
+|---|---:|---|
+| [Книги](json/books.json) | 66 | Названия, сокращения, авторы, разделы и число глав |
+| [Главы](json/chapters.json) | 1 189 | Книги, стихи, авторы и статистика упоминаний |
+| [Стихи](json/verses.json) | 31 102 | Текст и разметка БКИ 2025, ссылки на записи |
+| [Люди](json/people.json) | 3 068 | Имена, родство, группы, места и годы жизни |
+| [Места](json/places.json) | 1 296 | Координаты, типы объектов, другие названия и связи между местами |
+| [События](json/events.json) | 501 | Последовательность, даты, длительность, участники и места |
+| [Группы людей](json/peopleGroups.json) | 23 | Колена, апостолы и другие группы |
+| [Библейский словарь Истона](json/easton.json) | 6 519 | Статьи и отдельные значения слов |
+| [Справочные статьи](json/definitions.json) | 4 863 | Описания людей, мест и событий с указанием источников |
+| [Указатель слов](CSV/WordIndex.csv) | 610 947 | Позиции слов, пунктуация, курсив, число гласных и ссылки на людей и места |
 
-| Table | Records | |
-|---|---|---|
-| Books / Chapters / Verses | 66 / 1,189 / 31,102 | KJV text, authorship, and counts of people and places |
-| People | 3,067 | Names, family relationships, groups, birth and death places and years |
-| Places | 1,298 | Coordinates, feature types, gazetteer links, other names, part-of links |
-| Events | 450 | Timeline with dates, durations, predecessors, participants, and locations |
-| People groups | 23 | Tribes, apostles, and other groups |
-| Easton's Bible Dictionary | 6,519 | Entries linked to people and places |
+## Источник и точность
 
-**Data quality:** Every known problem in the data is tracked in a versioned [ledger](data-quality/README.md), alongside a [corrections log](data-quality/corrections-log.md) of what has changed in each export. Check them before you rely on a record, or when your results look off.
+Текст стихов взят из базы БКИ 2025 по книге, главе и номеру стиха. Названия книг и сокращения взяты из таблицы `reader_books`. В русском тексте принята замена буквы е с двумя точками на е, за исключением исходных имен. Ударения сохранены.
 
-**Chronology:** The events timeline and people's birth and death years follow **Dr. Floyd Nolen Jones**, *[The Chronology of the Old Testament: A Return to the Basics](https://floydnolenjonesministries.com/chronology/)*. See [Chronology and Dates](docs/chronology-and-dates.md).
+В записи стиха `verseText` содержит обычный текст, а `bkiMarkup` — текст с разметкой БКИ. В `mdText` и `richText` добавлены ссылки на людей и места. Для 16 ссылок из 15 стихов в русском тексте не нашлось подходящего слова. Их адреса указаны в `unplacedLinks`. Например, в английском оригинале глагол в начале Пс. 37:37 был ошибочно связан с Марком.
 
-## Getting the Data
+**Справочные статьи, исторический журнал и часть вариантов имен и топонимов требуют редакторской проверки.** Для их перевода использовались машинный перевод Argos Translate и ручная правка. Названия в статьях, падежные формы и цитаты могут отличаться от БКИ. Для цитирования открывайте сам стих. Поля авторства, дат и уверенности в справочных статьях относятся к исходным записям. Сведения о проблемах исходного проекта собраны в [реестре](data-quality/README.md) и [журнале исправлений](data-quality/corrections-log.md).
 
-| Folder | Contents |
-|---|---|
-| [`json/`](json) | **Preferred source.** One file per table; link fields are arrays of record IDs. |
-| [`CSV/`](CSV) | The same tables as CSV, plus `WordIndex.csv` (one row per KJV word). |
-| [`geo/`](geo) | GeoJSON for mapping: every place as a [Linked Places](https://github.com/LinkedPasts/linked-places-format) gazetteer (`bible-places.geojson`) and Paul's journeys |
-| [`neo4j/`](neo4j) | Cypher scripts that build a Neo4j graph from the JSON |
-| [`api/`](api) | A GraphQL API over the JSON, live at `https://theographic-api.netlify.app/api/graphql` |
-| [`data-quality/`](data-quality) | Known problems in the data (`issues.yaml`) and a [corrections log](data-quality/corrections-log.md) of what has been fixed |
+Хронология опирается на [работу Флойда Нолена Джонса](https://floydnolenjonesministries.com/chronology/). О других источниках и нумерации лет читайте в разделе [«Хронология и даты»](docs/chronology-and-dates.md).
 
-## Documentation
+## Как пользоваться данными
 
-**[📚 Documentation home](docs/README.md)**: start here.
+- В [JSON](json) ссылки между таблицами обычно представлены массивами идентификаторов записей. Схема, коды OSIS, ключи для URL и внешние идентификаторы сохранены. [Описание полей](docs/json-fields-documentation.md) и [форматы выгрузки](docs/other-data-formats-csv-json-etc.md) помогут выбрать нужный файл.
+- В [CSV](CSV) те же данные доступны для табличных редакторов. Для связей используются ключи или названия. Описание столбцов есть в [паспорте набора данных](datapackage.json).
+- В [GeoJSON](geo) собраны [географические данные](docs/geospatial-data.md) о 1 030 местах в формате [Linked Places](https://github.com/LinkedPasts/linked-places-format) и маршруты Павла. Варианты на древних языках сохранены.
+- [Импорт в Neo4j](docs/neo4j-graph-documentation.md) создает граф из файлов JSON. [Сервер GraphQL](api) можно запустить на русских данных. [Документация API](docs/api-documentation.md) содержит примеры запросов. Публичный сервер исходного проекта обслуживает английские данные.
 
-- [Data Formats and Downloads](docs/other-data-formats-csv-json-etc.md)
-- [JSON Fields Documentation](docs/json-fields-documentation.md)
-- [Chronology and Dates](docs/chronology-and-dates.md)
-- [GraphQL API](docs/api-documentation.md)
-- [Neo4j Graph Documentation](docs/neo4j-graph-documentation.md)
-- [Geospatial Data](docs/geospatial-data.md)
-- [Data Source Bibliography](docs/data-source-bibliography.md)
-- [Data Quality Ledger](data-quality/README.md) and [Corrections Log](data-quality/corrections-log.md)
+## Участие в проекте
 
-## Learn More
-[✍ Contributing](docs/contributing.md) · [📰 Articles](https://viz.bible/posts/) · [🐞 Report a data issue](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml)
+[Документация](docs/README.md) · [Как помочь](docs/contributing.md) · [Статьи](https://viz.bible/posts/) · [Сообщить об ошибке в исходных данных](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml)
 
-## Contact
+С автором исходного проекта можно связаться по адресу [robert@viz.bible](mailto:robert@viz.bible) или через [@bibleviz](https://x.com/bibleviz). Доступна [подписка на новости](http://eepurl.com/dzAtOj).
 
-To get in touch, email [robert@viz.bible](mailto:robert@viz.bible) or find [@bibleviz](https://x.com/bibleviz) on X.
+## Лицензия
 
-Sign up [here](http://eepurl.com/dzAtOj) for e-mail updates.
-
-## License
-This work is free to use and copy under a [Creative Commons Attribution-ShareAlike 4.0 International License](LICENSE). Please also credit the [original sources](docs/data-source-bibliography.md), several of which have their own licenses.
+Условия исходного проекта — [Creative Commons BY-SA 4.0](LICENSE). См. также [русский текст лицензии на сайте Creative Commons](https://creativecommons.org/licenses/by-sa/4.0/legalcode.ru). Указывайте [первоисточники](docs/data-source-bibliography.md) и учитывайте их собственные условия использования.

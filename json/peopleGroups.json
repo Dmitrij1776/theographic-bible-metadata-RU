@@ -3,7 +3,7 @@
         "id": "recuYvXjZsXumRLPL",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Levi",
+            "groupName": "Колено Левия",
             "members": [
                 "recv0dAY2ULzJ687g",
                 "recCkdqG3oAlsPbjr",
@@ -199,7 +199,7 @@
         "id": "recDMQg1nEIjMnZ58",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Benjamin",
+            "groupName": "Колено Вениамина",
             "members": [
                 "rec7W6d7aiN2eqPCh",
                 "rece4ugIHH1HXJvDH",
@@ -263,7 +263,7 @@
         "id": "rec4hpOWgtnNNXWSJ",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Joseph",
+            "groupName": "Колено Иосифа",
             "members": [
                 "rece9Qep7oMQHf1WS",
                 "recsMbcLqEhJ52ThW",
@@ -330,7 +330,7 @@
         "id": "reciI2noa29XOlF3E",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Judah",
+            "groupName": "Колено Иуды",
             "members": [
                 "recYIZfi53zX3NJh0",
                 "recEg9i0J2MgmkZr8",
@@ -627,7 +627,7 @@
         "id": "rechHR2dYztVvgNWa",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Genealogy of Jesus",
+            "groupName": "Родословие Иисуса",
             "members": [
                 "reck2X1F3OBtxfauF",
                 "recEg9i0J2MgmkZr8",
@@ -779,7 +779,7 @@
         "id": "recwaeE7xPtLQrgEJ",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Reuben",
+            "groupName": "Колено Рувина",
             "members": [
                 "rec8lYNa5C3L0QjP7",
                 "rec4MNqdM4NNH0eBC",
@@ -806,7 +806,7 @@
         "id": "recDbqwwwM8CIHQ7b",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Asher",
+            "groupName": "Колено Ашера",
             "members": [
                 "recCM0c6trW9z7q1Z",
                 "recRMwAXMTzu8tgx6",
@@ -865,7 +865,7 @@
         "id": "recLFeuBGwEeYYFWm",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Gad",
+            "groupName": "Колено Гада",
             "members": [
                 "recOjWIMdBW4mqhOm",
                 "recOE8azA8qN08QRq",
@@ -891,7 +891,7 @@
         "id": "recMcWETuGovYX3t8",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Dan",
+            "groupName": "Колено Дана",
             "members": [
                 "recwqzXQjpmdyyW9y",
                 "recM8vhtW0bf4XfFn"
@@ -911,7 +911,7 @@
         "id": "recIkGAnMRfAU1jgS",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Zebulun",
+            "groupName": "Колено Зевулуна",
             "members": [
                 "recDcJyTBzshxHqmO",
                 "recmyEBRCpWn3z151",
@@ -933,7 +933,7 @@
         "id": "recvLnTX1XqhvGBx8",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Naphtali",
+            "groupName": "Колено Нафтали",
             "members": [
                 "recJ4lYdxuYyO07H7",
                 "recAbweFk5S3ILg8s",
@@ -956,7 +956,7 @@
         "id": "recvnLGddvfa6P9fU",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Simeon",
+            "groupName": "Колено Симеона",
             "members": [
                 "recdbnb7AtkqHC5o7",
                 "recq1vMzVPAJ0J2tk",
@@ -987,7 +987,7 @@
         "id": "recad5Sz0E9gKbWYe",
         "createdTime": "2018-03-19T00:37:26.000Z",
         "fields": {
-            "groupName": "Tribe of Issachar",
+            "groupName": "Колено Иссахара",
             "members": [
                 "recBvYZAWw9591aQv",
                 "rec3HzZknu1HOvNci",
@@ -1021,7 +1021,7 @@
         "id": "recDquhyNAst5bTvn",
         "createdTime": "2018-05-13T20:01:17.000Z",
         "fields": {
-            "groupName": "Apostles",
+            "groupName": "Апостолы",
             "members": [
                 "recX9MMADoVI2CSP1",
                 "recpvMKljbEMuiK9e",
@@ -1070,7 +1070,7 @@
         "id": "recb9l9ttaZlODOFV",
         "createdTime": "2018-08-20T16:34:00.000Z",
         "fields": {
-            "groupName": "Apostles (The Eleven)",
+            "groupName": "Апостолы (одиннадцать)",
             "members": [
                 "recX9MMADoVI2CSP1",
                 "recpvMKljbEMuiK9e",
@@ -1084,7 +1084,7 @@
                 "recONdJVwpYA57oAi",
                 "recRuqBdtrgeag4gT"
             ],
-            "events": "The Holy Spirit is promised, Jesus ascends to Heaven, Matthias replaces Judas",
+            "events": "Обещание Святого Духа, Вознесение Иисуса на небо, Избрание Матфия вместо Иуды",
             "modified": "2025-08-21T23:23:51.000Z",
             "events_dev": [
                 "recvfB75N6vrQwhWW",
@@ -1100,7 +1100,7 @@
         "id": "recBC0I2HaciTQbaa",
         "createdTime": "2018-08-20T16:33:48.000Z",
         "fields": {
-            "groupName": "Apostles (Post-Ascension)",
+            "groupName": "Апостолы после вознесения",
             "members": [
                 "recAKZBlllSFGbCSM",
                 "recX9MMADoVI2CSP1",
@@ -1115,7 +1115,7 @@
                 "recONdJVwpYA57oAi",
                 "recRuqBdtrgeag4gT"
             ],
-            "events": "The Holy Spirit comes, Matthias replaces Judas, Apostles work signs and wonders in Solomon's Portico, \"Apostles arrested, put on trial\", Gamaliel advises the counsel and Apostles freed, Seven chosen to serve, Jerusalem Council",
+            "events": "Сошествие Святого Духа, Избрание Матфия вместо Иуды, Апостолы совершают знамения и чудеса в притворе Соломона, Арест и суд над апостолами, По совету Гамалиила апостолов отпускают, Избрание семи для служения, Совет в Иерусалиме",
             "modified": "2023-12-02T23:09:33.000Z",
             "events_dev": [
                 "reczDqE366xgbgv2C",
@@ -1132,7 +1132,7 @@
         "id": "reczbTTVKjfGyCOJS",
         "createdTime": "2020-05-15T01:34:04.000Z",
         "fields": {
-            "groupName": "Line of Cain",
+            "groupName": "Потомки Каина",
             "members": [
                 "recOHEV7ktu3ugWOD",
                 "recCoSSvTtFmv69oV",
@@ -1151,7 +1151,7 @@
         "id": "recsTcOXoP1DEM5lL",
         "createdTime": "2020-07-10T12:06:09.000Z",
         "fields": {
-            "groupName": "Nation of Israel",
+            "groupName": "Народ Израиля",
             "verses": [
                 "recq6FKwdJlNTduhu",
                 "recRrDhkXh71tOrOi",
@@ -1198,7 +1198,7 @@
         "id": "rece1YqBLVhuMs8zW",
         "createdTime": "2021-07-06T12:54:05.000Z",
         "fields": {
-            "groupName": "Disciples of John",
+            "groupName": "Ученики Иоанна",
             "modified": "2021-07-07T20:25:39.000Z",
             "events_dev": [
                 "recj0lpW2pEiRfASU",
@@ -1210,7 +1210,7 @@
         "id": "recbqH6urBQvfVPz1",
         "createdTime": "2021-07-09T20:17:57.000Z",
         "fields": {
-            "groupName": "Pharisees",
+            "groupName": "Фарисеи",
             "modified": "2025-07-01T13:16:34.000Z",
             "events_dev": [
                 "recDFt0ANS33dAxri",
@@ -1232,7 +1232,7 @@
         "id": "recpa0oGIarzpwKkL",
         "createdTime": "2024-02-02T02:27:48.000Z",
         "fields": {
-            "groupName": "Scribes",
+            "groupName": "Книжники",
             "modified": "2025-07-04T03:12:02.000Z",
             "events_dev": [
                 "recah9fwlW8Xyk4gn",
@@ -1246,7 +1246,7 @@
         "id": "recKp5SL9R1I8Ll9D",
         "createdTime": "2024-02-02T02:53:07.000Z",
         "fields": {
-            "groupName": "Sadducees",
+            "groupName": "Саддукеи",
             "modified": "2025-07-01T13:53:19.000Z",
             "events_dev": [
                 "recqtoV4JQiYCmkZN",
@@ -1258,7 +1258,7 @@
         "id": "recFhfVJ2TDcWu6Gj",
         "createdTime": "2025-07-01T13:51:15.000Z",
         "fields": {
-            "groupName": "Chief Priests",
+            "groupName": "Главные священники",
             "modified": "2025-08-06T21:03:10.000Z",
             "events_dev": [
                 "recOZxrWd00qyF4Ej",

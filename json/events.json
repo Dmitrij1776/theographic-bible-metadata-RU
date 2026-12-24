@@ -3,7 +3,7 @@
         "id": "recOIPcFaPCjMpQ6w",
         "createdTime": "2020-08-20T14:38:18.000Z",
         "fields": {
-            "title": "Creation of all things",
+            "title": "Сотворение всего",
             "eventID": 1,
             "startDate": "-4003",
             "duration": "7D",
@@ -91,7 +91,7 @@
         "id": "recTU3ZxG7zQ61N9d",
         "createdTime": "2020-08-20T14:38:18.000Z",
         "fields": {
-            "title": "Creation of Adam and Eve",
+            "title": "Сотворение Адама и Евы",
             "eventID": 2,
             "startDate": "-4003",
             "duration": "1D",
@@ -174,7 +174,7 @@
         "id": "recj3SioaPwrDtpGT",
         "createdTime": "2020-08-20T14:38:18.000Z",
         "fields": {
-            "title": "The Fall",
+            "title": "Грехопадение",
             "eventID": 3,
             "startDate": "-4003",
             "duration": "1D",
@@ -250,7 +250,7 @@
         "id": "recSFDBpbT8HGEtyd",
         "createdTime": "2020-08-20T15:05:43.000Z",
         "fields": {
-            "title": "Lifetime of Adam",
+            "title": "Жизнь Адама",
             "eventID": 4,
             "startDate": "-4003",
             "duration": "930Y",
@@ -287,7 +287,7 @@
         "id": "recrEQsBlZOgXbLiB",
         "createdTime": "2020-08-20T15:12:13.000Z",
         "fields": {
-            "title": "Cain kills Abel",
+            "title": "Каин убивает Авеля",
             "eventID": 5,
             "startDate": "-3874",
             "duration": "1D",
@@ -345,7 +345,7 @@
         "id": "recl4Bcpg9yzJsEqI",
         "createdTime": "2020-08-20T19:22:25.000Z",
         "fields": {
-            "title": "God curses Cain",
+            "title": "Бог проклинает Каина",
             "eventID": 6,
             "startDate": "-3874",
             "duration": "1D",
@@ -391,7 +391,7 @@
         "id": "recp7P8QOAzrtw9Ly",
         "createdTime": "2020-08-20T14:52:59.000Z",
         "fields": {
-            "title": "Birth of Seth",
+            "title": "Рождение Сифа",
             "eventID": 7,
             "startDate": "-3873",
             "duration": "1D",
@@ -445,7 +445,7 @@
         "id": "rec96xYWb8KLaUZpF",
         "createdTime": "2020-08-20T14:54:12.000Z",
         "fields": {
-            "title": "Lifetime of Seth",
+            "title": "Жизнь Сифа",
             "eventID": 8,
             "startDate": "-3873",
             "duration": "912Y",
@@ -479,7 +479,7 @@
         "id": "rec0irQ4RDrOjQKWD",
         "createdTime": "2020-08-20T15:00:13.000Z",
         "fields": {
-            "title": "Birth of Enos",
+            "title": "Рождение Еноса",
             "eventID": 9,
             "startDate": "-3768",
             "duration": "1D",
@@ -522,7 +522,7 @@
         "id": "recAeYv2iAFNW3dOZ",
         "createdTime": "2020-08-20T15:00:28.000Z",
         "fields": {
-            "title": "Lifetime of Enos",
+            "title": "Жизнь Еноса",
             "eventID": 10,
             "startDate": "-3768",
             "duration": "905Y",
@@ -556,7 +556,7 @@
         "id": "recM0WSoo4n0iYARu",
         "createdTime": "2020-08-20T18:48:43.000Z",
         "fields": {
-            "title": "Birth of Cainan",
+            "title": "Рождение Каинана",
             "eventID": 11,
             "startDate": "-3678",
             "duration": "1D",
@@ -601,7 +601,7 @@
         "id": "recJEeDtyPx5U35PG",
         "createdTime": "2020-08-20T18:47:14.000Z",
         "fields": {
-            "title": "Lifetime of Cainan",
+            "title": "Жизнь Каинана",
             "eventID": 12,
             "startDate": "-3678",
             "duration": "910Y",
@@ -635,7 +635,7 @@
         "id": "recbhJTgfqzA2wi9g",
         "createdTime": "2020-08-20T19:05:30.000Z",
         "fields": {
-            "title": "Birth of Mahlaleel",
+            "title": "Рождение Махалалеила",
             "eventID": 13,
             "startDate": "-3608",
             "duration": "1D",
@@ -670,7 +670,7 @@
         "id": "recP4eETeAB1w2UDk",
         "createdTime": "2020-08-20T19:00:27.000Z",
         "fields": {
-            "title": "Lifetime of Mahlaleel",
+            "title": "Жизнь Махалалеила",
             "eventID": 14,
             "startDate": "-3608",
             "duration": "895Y",
@@ -704,7 +704,7 @@
         "id": "rec1gA68LB2NDsnCR",
         "createdTime": "2020-08-20T20:26:45.000Z",
         "fields": {
-            "title": "Birth of Jared",
+            "title": "Рождение Иареда",
             "eventID": 15,
             "startDate": "-3543",
             "duration": "1D",
@@ -739,7 +739,7 @@
         "id": "reckfJ2MFfKg7AD3h",
         "createdTime": "2020-08-20T19:20:09.000Z",
         "fields": {
-            "title": "Lifetime of Jared",
+            "title": "Жизнь Иареда",
             "eventID": 16,
             "startDate": "-3543",
             "duration": "962Y",
@@ -773,7 +773,7 @@
         "id": "rec0pSsVe8fi0jw9A",
         "createdTime": "2020-08-20T20:37:09.000Z",
         "fields": {
-            "title": "Birth of Enoch",
+            "title": "Рождение Еноха",
             "eventID": 17,
             "startDate": "-3381",
             "duration": "1D",
@@ -808,7 +808,7 @@
         "id": "recZy5b1c8nMODrQo",
         "createdTime": "2020-08-20T20:37:07.000Z",
         "fields": {
-            "title": "Lifetime of Enoch",
+            "title": "Жизнь Еноха",
             "eventID": 18,
             "startDate": "-3381",
             "duration": "365Y",
@@ -846,7 +846,7 @@
         "id": "recECi7gnsZNbykIS",
         "createdTime": "2020-08-20T20:37:44.000Z",
         "fields": {
-            "title": "Birth of Methuselah",
+            "title": "Рождение Мефуселаха",
             "eventID": 19,
             "startDate": "-3316",
             "duration": "1D",
@@ -881,7 +881,7 @@
         "id": "rec7F43tR0YS2M8xS",
         "createdTime": "2020-08-20T20:37:41.000Z",
         "fields": {
-            "title": "Lifetime of Methuselah",
+            "title": "Жизнь Мефуселаха",
             "eventID": 20,
             "startDate": "-3316",
             "duration": "969Y",
@@ -915,7 +915,7 @@
         "id": "recYz6KtAthSLpDsE",
         "createdTime": "2020-08-20T20:38:11.000Z",
         "fields": {
-            "title": "Birth of Lamech",
+            "title": "Рождение Ламеха",
             "eventID": 21,
             "startDate": "-3129",
             "duration": "1D",
@@ -950,7 +950,7 @@
         "id": "rec3QYioaVB7t2ghK",
         "createdTime": "2020-08-20T20:38:08.000Z",
         "fields": {
-            "title": "Lifetime of Lamech",
+            "title": "Жизнь Ламеха",
             "eventID": 22,
             "startDate": "-3129",
             "duration": "777Y",
@@ -986,7 +986,7 @@
         "id": "rec4kRWTXS86nus0I",
         "createdTime": "2020-08-20T15:05:23.000Z",
         "fields": {
-            "title": "Death of Adam",
+            "title": "Смерть Адама",
             "eventID": 23,
             "startDate": "-3073",
             "duration": "1D",
@@ -1022,7 +1022,7 @@
         "id": "recg9ZkB8FoyQTH8v",
         "createdTime": "2020-08-20T20:37:09.000Z",
         "fields": {
-            "title": "Enoch taken up",
+            "title": "Взятие Еноха на небо",
             "eventID": 24,
             "startDate": "-3016",
             "duration": "1D",
@@ -1060,7 +1060,7 @@
         "id": "recN7DBKYBEZRDgO7",
         "createdTime": "2020-08-20T14:54:22.000Z",
         "fields": {
-            "title": "Death of Seth",
+            "title": "Смерть Сифа",
             "eventID": 25,
             "startDate": "-2961",
             "duration": "1D",
@@ -1093,7 +1093,7 @@
         "id": "recLhxi3tDTOD3wzR",
         "createdTime": "2020-08-20T20:38:51.000Z",
         "fields": {
-            "title": "Birth of Noah",
+            "title": "Рождение Ноя",
             "eventID": 26,
             "startDate": "-2947",
             "duration": "1D",
@@ -1130,7 +1130,7 @@
         "id": "recTdAS4YoPxLBszy",
         "createdTime": "2020-08-20T20:38:49.000Z",
         "fields": {
-            "title": "Lifetime of Noah",
+            "title": "Жизнь Ноя",
             "eventID": 27,
             "startDate": "-2947",
             "duration": "950Y",
@@ -1167,7 +1167,7 @@
         "id": "reciFgNLimxSBMqKH",
         "createdTime": "2020-08-20T15:00:28.000Z",
         "fields": {
-            "title": "Death of Enos",
+            "title": "Смерть Еноса",
             "eventID": 28,
             "startDate": "-2863",
             "duration": "1D",
@@ -1200,7 +1200,7 @@
         "id": "recC3DfLQVkOYAv8e",
         "createdTime": "2020-08-20T18:48:43.000Z",
         "fields": {
-            "title": "Death of Cainan",
+            "title": "Смерть Каинана",
             "eventID": 29,
             "startDate": "-2768",
             "duration": "1D",
@@ -1233,7 +1233,7 @@
         "id": "recicDx68rL317hoE",
         "createdTime": "2020-08-20T19:05:30.000Z",
         "fields": {
-            "title": "Death of Mahlaleel",
+            "title": "Смерть Махалалеила",
             "eventID": 30,
             "startDate": "-2713",
             "duration": "1D",
@@ -1264,7 +1264,7 @@
         "id": "recQUPYt83xclFDlk",
         "createdTime": "2020-08-20T20:26:45.000Z",
         "fields": {
-            "title": "Death of Jared",
+            "title": "Смерть Иареда",
             "eventID": 31,
             "startDate": "-2581",
             "duration": "1D",
@@ -1297,7 +1297,7 @@
         "id": "rec1n3lFKpydGhoQL",
         "createdTime": "2020-08-27T01:07:21.000Z",
         "fields": {
-            "title": "God decides to destroy every living thing",
+            "title": "Бог решает истребить все живое",
             "eventID": 32,
             "startDate": "-2467",
             "duration": "1D",
@@ -1336,7 +1336,7 @@
         "id": "recpUCaR0HNgYjco5",
         "createdTime": "2020-08-20T20:39:15.000Z",
         "fields": {
-            "title": "Birth of Shem",
+            "title": "Рождение Сима",
             "eventID": 33,
             "startDate": "-2445",
             "duration": "1D",
@@ -1355,7 +1355,7 @@
                 "recOCbR2kuXoxyvkq",
                 "recVMHzYdllgvTo09"
             ],
-            "notes": "Not all of Noah's sons listed in Gen 5:32 would have been born the same year. Shem was born when Noah was 102 in light of Gen 11:12. \n",
+            "notes": "Не все сыновья Ноя, перечисленные в Ген. 5:32, родились в один год. Судя по Ген. 11:12, при рождении Сима Ною было 102 года.",
             "verseSort": "01005032",
             "modified": "2026-10-23T04:46:08.000Z",
             "sortKey": -2444.98994968,
@@ -1374,7 +1374,7 @@
         "id": "recxg4gEuXG5R6PUZ",
         "createdTime": "2020-08-20T20:39:14.000Z",
         "fields": {
-            "title": "Lifetime of Shem",
+            "title": "Жизнь Сима",
             "eventID": 34,
             "startDate": "-2445",
             "duration": "600Y",
@@ -1406,7 +1406,7 @@
         "id": "recZcXNIkXx2zXaW3",
         "createdTime": "2020-08-27T01:07:24.000Z",
         "fields": {
-            "title": "God instructs Noah to build the ark",
+            "title": "Бог повелевает Ною построить ковчег",
             "eventID": 35,
             "startDate": "-2399",
             "duration": "1D",
@@ -1471,7 +1471,7 @@
         "id": "recc0kcj2zjtrfU8n",
         "createdTime": "2020-08-20T20:38:11.000Z",
         "fields": {
-            "title": "Death of Lamech",
+            "title": "Смерть Ламеха",
             "eventID": 36,
             "startDate": "-2352",
             "duration": "1D",
@@ -1504,7 +1504,7 @@
         "id": "recvF4VYGrRno2tu5",
         "createdTime": "2020-08-20T20:37:44.000Z",
         "fields": {
-            "title": "Death of Methuselah",
+            "title": "Смерть Мефуселаха",
             "eventID": 37,
             "startDate": "-2347",
             "duration": "1D",
@@ -1537,7 +1537,7 @@
         "id": "recmLyx1yqtuANkqd",
         "createdTime": "2020-08-27T01:07:24.000Z",
         "fields": {
-            "title": "The Great Flood begins",
+            "title": "Начало великого потопа",
             "eventID": 38,
             "startDate": "-2347",
             "duration": "40D",
@@ -1592,7 +1592,7 @@
         "id": "recwQJTWTmTkUMHHp",
         "createdTime": "2020-08-27T01:08:26.000Z",
         "fields": {
-            "title": "The Great Flood",
+            "title": "Великий потоп",
             "eventID": 39,
             "startDate": "-2347",
             "duration": "1Y",
@@ -1687,7 +1687,7 @@
         "id": "recMNRtVxdTnlGYoJ",
         "createdTime": "2020-08-27T01:07:24.000Z",
         "fields": {
-            "title": "Water covers the earth",
+            "title": "Вода покрывает землю",
             "eventID": 40,
             "startDate": "-2347",
             "duration": "150D",
@@ -1727,7 +1727,7 @@
         "id": "rec1P4d8N4XdXzH2l",
         "createdTime": "2020-08-27T01:07:24.000Z",
         "fields": {
-            "title": "The flood subsides",
+            "title": "Воды потопа убывают",
             "eventID": 41,
             "startDate": "-2346",
             "duration": "220D",
@@ -1784,7 +1784,7 @@
         "id": "recnAzV0utz4k20eC",
         "createdTime": "2020-08-27T01:07:24.000Z",
         "fields": {
-            "title": "Leaving the Ark",
+            "title": "Выход из ковчега",
             "eventID": 42,
             "startDate": "-2346",
             "duration": "1D",
@@ -1827,7 +1827,7 @@
         "id": "recUsWq7FcQB7vaMa",
         "createdTime": "2020-08-27T01:07:24.000Z",
         "fields": {
-            "title": "God makes a covenant with Noah",
+            "title": "Бог заключает завет с Ноем",
             "eventID": 43,
             "startDate": "-2346",
             "duration": "1D",
@@ -1889,7 +1889,7 @@
         "id": "recgz06wNQlsq6kOc",
         "createdTime": "2020-08-27T01:07:24.000Z",
         "fields": {
-            "title": "Noah gets drunk and Canaan is cursed",
+            "title": "Опьянение Ноя и проклятие Канаана",
             "eventID": 44,
             "startDate": "-2345",
             "duration": "1D",
@@ -1941,7 +1941,7 @@
         "id": "rec7uQ8Nhf6h5zdfj",
         "createdTime": "2020-08-20T20:39:46.000Z",
         "fields": {
-            "title": "Birth of Arphaxad",
+            "title": "Рождение Арфаксада",
             "eventID": 45,
             "startDate": "-2345",
             "duration": "1D",
@@ -1976,7 +1976,7 @@
         "id": "recQDMfXnyQKhXj01",
         "createdTime": "2020-08-20T20:39:44.000Z",
         "fields": {
-            "title": "Lifetime of Arphaxad",
+            "title": "Жизнь Арфаксада",
             "eventID": 46,
             "startDate": "-2345",
             "duration": "438Y",
@@ -2008,7 +2008,7 @@
         "id": "recN97j5QCkdCwVOC",
         "createdTime": "2020-08-20T20:40:06.000Z",
         "fields": {
-            "title": "Birth of Salah",
+            "title": "Рождение Салаха",
             "eventID": 47,
             "startDate": "-2310",
             "duration": "1D",
@@ -2043,7 +2043,7 @@
         "id": "rectmsC3P5l7oRNpD",
         "createdTime": "2020-08-20T20:40:02.000Z",
         "fields": {
-            "title": "Lifetime of Salah",
+            "title": "Жизнь Салаха",
             "eventID": 48,
             "startDate": "-2310",
             "duration": "433Y",
@@ -2075,7 +2075,7 @@
         "id": "rec1JFgGFGfK07blt",
         "createdTime": "2020-08-20T20:40:43.000Z",
         "fields": {
-            "title": "Birth of Eber",
+            "title": "Рождение Евера",
             "eventID": 49,
             "startDate": "-2280",
             "duration": "1D",
@@ -2110,7 +2110,7 @@
         "id": "rec3cw1D7e1QItoGc",
         "createdTime": "2020-08-20T20:40:30.000Z",
         "fields": {
-            "title": "Lifetime of Eber",
+            "title": "Жизнь Евера",
             "eventID": 50,
             "startDate": "-2280",
             "duration": "464Y",
@@ -2142,7 +2142,7 @@
         "id": "recsQpAQgJcwaSk9l",
         "createdTime": "2020-08-20T20:41:08.000Z",
         "fields": {
-            "title": "Birth of Peleg",
+            "title": "Рождение Пелега",
             "eventID": 51,
             "startDate": "-2246",
             "duration": "1D",
@@ -2177,7 +2177,7 @@
         "id": "recFXC4GpemMuhURF",
         "createdTime": "2020-08-20T20:41:06.000Z",
         "fields": {
-            "title": "Lifetime of Peleg",
+            "title": "Жизнь Пелега",
             "eventID": 52,
             "startDate": "-2246",
             "duration": "239Y",
@@ -2209,7 +2209,7 @@
         "id": "recy4o2BxavybTuX6",
         "createdTime": "2020-08-27T01:17:11.000Z",
         "fields": {
-            "title": "Tower of Babel",
+            "title": "Вавельская башня",
             "eventID": 53,
             "startDate": "-2245",
             "duration": "1D",
@@ -2253,7 +2253,7 @@
         "id": "recO9NRftpoIMlYmr",
         "createdTime": "2020-08-20T20:41:34.000Z",
         "fields": {
-            "title": "Birth of Reu",
+            "title": "Рождение Реу",
             "eventID": 54,
             "startDate": "-2216",
             "duration": "1D",
@@ -2288,7 +2288,7 @@
         "id": "recZegzr6mX3DH8vc",
         "createdTime": "2020-08-20T20:41:33.000Z",
         "fields": {
-            "title": "Lifetime of Reu",
+            "title": "Жизнь Реу",
             "eventID": 55,
             "startDate": "-2216",
             "duration": "239Y",
@@ -2320,7 +2320,7 @@
         "id": "recfX4yWDQUMG8Oqh",
         "createdTime": "2020-08-20T20:42:04.000Z",
         "fields": {
-            "title": "Birth of Serug",
+            "title": "Рождение Серуга",
             "eventID": 56,
             "startDate": "-2184",
             "duration": "1D",
@@ -2355,7 +2355,7 @@
         "id": "recLx9SIvsFEIJgVo",
         "createdTime": "2020-08-20T20:42:01.000Z",
         "fields": {
-            "title": "Lifetime of Serug",
+            "title": "Жизнь Серуга",
             "eventID": 57,
             "startDate": "-2184",
             "duration": "230Y",
@@ -2387,7 +2387,7 @@
         "id": "rec1LWfxUiRxxCrbn",
         "createdTime": "2020-08-20T20:42:23.000Z",
         "fields": {
-            "title": "Birth of Nahor",
+            "title": "Рождение Нахора",
             "eventID": 58,
             "startDate": "-2154",
             "duration": "1D",
@@ -2422,7 +2422,7 @@
         "id": "recIfpeMJFEOdSQhh",
         "createdTime": "2020-08-20T20:42:18.000Z",
         "fields": {
-            "title": "Lifetime of Nahor",
+            "title": "Жизнь Нахора",
             "eventID": 59,
             "startDate": "-2154",
             "duration": "148Y",
@@ -2454,7 +2454,7 @@
         "id": "recePREjv2zZ8Esoo",
         "createdTime": "2020-08-20T20:42:46.000Z",
         "fields": {
-            "title": "Birth of Terah",
+            "title": "Рождение Тераха",
             "eventID": 60,
             "startDate": "-2125",
             "duration": "1D",
@@ -2489,7 +2489,7 @@
         "id": "recB5Rg7JlgsMcPyq",
         "createdTime": "2020-08-20T20:42:42.000Z",
         "fields": {
-            "title": "Lifetime of Terah",
+            "title": "Жизнь Тераха",
             "eventID": 61,
             "startDate": "-2125",
             "duration": "205Y",
@@ -2532,7 +2532,7 @@
         "id": "recyn98EnxpfPAaEq",
         "createdTime": "2020-08-20T20:41:08.000Z",
         "fields": {
-            "title": "Death of Peleg",
+            "title": "Смерть Пелега",
             "eventID": 62,
             "startDate": "-2007",
             "duration": "1D",
@@ -2566,7 +2566,7 @@
         "id": "rec118tvZQItG2hEI",
         "createdTime": "2020-08-20T20:42:23.000Z",
         "fields": {
-            "title": "Death of Nahor",
+            "title": "Смерть Нахора",
             "eventID": 63,
             "startDate": "-2006",
             "duration": "1D",
@@ -2600,7 +2600,7 @@
         "id": "recjX86XiYE9up0Ux",
         "createdTime": "2020-08-20T20:38:51.000Z",
         "fields": {
-            "title": "Death of Noah",
+            "title": "Смерть Ноя",
             "eventID": 64,
             "startDate": "-1997",
             "duration": "1D",
@@ -2633,7 +2633,7 @@
         "id": "recXveJRjCtPNMLqs",
         "createdTime": "2020-08-20T20:43:12.000Z",
         "fields": {
-            "title": "Birth of Abraham",
+            "title": "Рождение Авраама",
             "eventID": 65,
             "startDate": "-1995",
             "duration": "1D",
@@ -2656,7 +2656,7 @@
             "locations": [
                 "recgQtoCtBjbsPwAw"
             ],
-            "notes": "Not all of Terah's sons would have been born the same year. In light of Acts 7:4 and Genesis 12:4, Abraham was born when Terah was 130 years old.\n",
+            "notes": "Не все сыновья Тераха родились в один год. Судя по Деян. 7:4 и Ген. 12:4, при рождении Авраама Тераху было 130 лет.",
             "verseSort": "01011026",
             "modified": "2026-10-23T04:46:06.000Z",
             "sortKey": -1994.98988974,
@@ -2680,7 +2680,7 @@
         "id": "recfnatCOLEHFYeLB",
         "createdTime": "2020-08-20T20:43:10.000Z",
         "fields": {
-            "title": "Lifetime of Abraham",
+            "title": "Жизнь Авраама",
             "eventID": 66,
             "startDate": "-1995",
             "duration": "175Y",
@@ -2711,7 +2711,7 @@
         "id": "rectQ4Vg6XbpTyR92",
         "createdTime": "2020-09-13T02:14:48.000Z",
         "fields": {
-            "title": "Judgeship of Jair",
+            "title": "Судейство Иаира",
             "eventID": 67,
             "startDate": "-1191",
             "duration": "22Y",
@@ -2753,7 +2753,7 @@
         "id": "rec8LzDmLtoQ5PD6q",
         "createdTime": "2020-08-20T20:41:34.000Z",
         "fields": {
-            "title": "Death of Reu",
+            "title": "Смерть Реу",
             "eventID": 68,
             "startDate": "-1977",
             "duration": "1D",
@@ -2787,7 +2787,7 @@
         "id": "rechmkETHJXlw66eb",
         "createdTime": "2020-08-20T20:42:04.000Z",
         "fields": {
-            "title": "Death of Serug",
+            "title": "Смерть Серуга",
             "eventID": 69,
             "startDate": "-1954",
             "duration": "1D",
@@ -2821,7 +2821,7 @@
         "id": "recYgh6yAIxRItDC9",
         "createdTime": "2020-08-20T20:42:46.000Z",
         "fields": {
-            "title": "Death of Terah",
+            "title": "Смерть Тераха",
             "eventID": 70,
             "startDate": "-1920",
             "duration": "1D",
@@ -2860,7 +2860,7 @@
         "id": "rechJv1ksZ00ye38i",
         "createdTime": "2020-08-27T01:23:18.000Z",
         "fields": {
-            "title": "Abraham enters Canaan",
+            "title": "Авраам входит в Канаан",
             "eventID": 71,
             "startDate": "-1920",
             "duration": "1D",
@@ -2947,7 +2947,7 @@
         "id": "rec2pnFsObyEoOfGQ",
         "createdTime": "2020-08-31T01:30:26.000Z",
         "fields": {
-            "title": "Abrahamic Covenant",
+            "title": "Завет с Авраамом",
             "eventID": 72,
             "startDate": "-1920",
             "duration": "1D",
@@ -2981,7 +2981,7 @@
         "id": "recbqTND1uSdqNjOx",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Abraham goes to Egypt",
+            "title": "Авраам идет в Египет",
             "eventID": 73,
             "startDate": "-1920",
             "duration": "1D",
@@ -3045,7 +3045,7 @@
         "id": "recc78JIsfuTy7cNu",
         "createdTime": "2020-08-31T01:25:39.000Z",
         "fields": {
-            "title": "Sojourn in Canaan and Egypt",
+            "title": "Пребывание в Канаане и Египте",
             "eventID": 74,
             "startDate": "-1920",
             "duration": "430Y",
@@ -3085,7 +3085,7 @@
         "id": "recG5DZ6bn0BDuYH9",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Abraham and Lot Separate",
+            "title": "Авраам и Лот расстаются",
             "eventID": 75,
             "startDate": "-1919",
             "duration": "1D",
@@ -3178,7 +3178,7 @@
         "id": "rechXJhZerr2X4BnE",
         "createdTime": "2020-08-31T01:42:42.000Z",
         "fields": {
-            "title": "Birth of Ishmael",
+            "title": "Рождение Измаила",
             "eventID": 76,
             "startDate": "-1909",
             "duration": "1D",
@@ -3230,7 +3230,7 @@
         "id": "rec1CnwQbgxnwGiRS",
         "createdTime": "2020-08-31T01:43:06.000Z",
         "fields": {
-            "title": "Lifetime of Ishmael",
+            "title": "Жизнь Измаила",
             "eventID": 77,
             "startDate": "-1909",
             "duration": "137Y",
@@ -3262,7 +3262,7 @@
         "id": "reciSatPkxfnd664i",
         "createdTime": "2020-08-20T20:39:46.000Z",
         "fields": {
-            "title": "Death of Arphaxad",
+            "title": "Смерть Арфаксада",
             "eventID": 78,
             "startDate": "-1907",
             "duration": "1D",
@@ -3296,7 +3296,7 @@
         "id": "recITDSS0o4dApwQg",
         "createdTime": "2020-08-31T01:32:11.000Z",
         "fields": {
-            "title": "Sodom Destroyed",
+            "title": "Разрушение Содома",
             "eventID": 79,
             "startDate": "-1896",
             "duration": "1D",
@@ -3424,7 +3424,7 @@
         "id": "recsPU7EMhmA9z27x",
         "createdTime": "2020-08-31T01:19:53.000Z",
         "fields": {
-            "title": "Birth of Isaac",
+            "title": "Рождение Исаака",
             "eventID": 80,
             "startDate": "-1895",
             "duration": "1D",
@@ -3463,7 +3463,7 @@
         "id": "recMAoYK2dHmjhRh9",
         "createdTime": "2020-08-31T01:30:06.000Z",
         "fields": {
-            "title": "Lifetime of Isaac",
+            "title": "Жизнь Исаака",
             "eventID": 81,
             "startDate": "-1895",
             "duration": "180Y",
@@ -3499,7 +3499,7 @@
         "id": "recefHHfdDlITHHsH",
         "createdTime": "2020-08-20T20:40:06.000Z",
         "fields": {
-            "title": "Death of Salah",
+            "title": "Смерть Салаха",
             "eventID": 82,
             "startDate": "-1877",
             "duration": "1D",
@@ -3533,7 +3533,7 @@
         "id": "recSDGDMwUBAMUgur",
         "createdTime": "2020-09-07T19:04:19.000Z",
         "fields": {
-            "title": "Isaac Marries Rebekah",
+            "title": "Женитьба Исаака на Ревеке",
             "eventID": 83,
             "startDate": "-1855",
             "duration": "1D",
@@ -3570,7 +3570,7 @@
         "id": "recTZ4anILXT9AMbx",
         "createdTime": "2020-08-20T20:39:15.000Z",
         "fields": {
-            "title": "Death of Shem",
+            "title": "Смерть Сима",
             "eventID": 84,
             "startDate": "-1845",
             "duration": "1D",
@@ -3604,7 +3604,7 @@
         "id": "recd4mOzI2nL66vR5",
         "createdTime": "2020-08-31T01:32:59.000Z",
         "fields": {
-            "title": "Birth of Jacob and Esau",
+            "title": "Рождение Иакова и Исава",
             "eventID": 85,
             "startDate": "-1835",
             "duration": "1D",
@@ -3643,7 +3643,7 @@
         "id": "recTkocSMI0NxpIrw",
         "createdTime": "2020-08-31T01:35:59.000Z",
         "fields": {
-            "title": "Lifetime of Jacob",
+            "title": "Жизнь Иакова",
             "eventID": 86,
             "startDate": "-1835",
             "duration": "147Y",
@@ -3678,7 +3678,7 @@
         "id": "recmnGiHVM3Hylr7r",
         "createdTime": "2020-08-27T01:44:43.000Z",
         "fields": {
-            "title": "Nimrod's kingdom begins",
+            "title": "Начало царства Нимрода",
             "eventID": 87,
             "startDate": "-2181",
             "duration": "1D",
@@ -3740,7 +3740,7 @@
         "id": "recJYhotncnfEqGcN",
         "createdTime": "2020-08-20T20:43:12.000Z",
         "fields": {
-            "title": "Death of Abraham",
+            "title": "Смерть Авраама",
             "eventID": 88,
             "startDate": "-1820",
             "duration": "1D",
@@ -3776,7 +3776,7 @@
         "id": "rec6BqgiWIs1ADP6z",
         "createdTime": "2020-08-20T20:40:43.000Z",
         "fields": {
-            "title": "Death of Eber",
+            "title": "Смерть Евера",
             "eventID": 89,
             "startDate": "-1816",
             "duration": "1D",
@@ -3810,7 +3810,7 @@
         "id": "recOWUvuVc8kC9Q1C",
         "createdTime": "2020-08-31T01:42:59.000Z",
         "fields": {
-            "title": "Death of Ishmael",
+            "title": "Смерть Измаила",
             "eventID": 90,
             "startDate": "-1772",
             "duration": "1D",
@@ -3843,7 +3843,7 @@
         "id": "recpdpPhaNNytXNYL",
         "createdTime": "2020-08-31T01:46:54.000Z",
         "fields": {
-            "title": "Birth of Reuben",
+            "title": "Рождение Рувина",
             "eventID": 91,
             "startDate": "-1757",
             "duration": "1D",
@@ -3875,7 +3875,7 @@
         "id": "rec8BApZ81SUEiaE6",
         "createdTime": "2020-08-31T01:47:13.000Z",
         "fields": {
-            "title": "Birth of Simeon",
+            "title": "Рождение Симеона",
             "eventID": 92,
             "startDate": "-1756",
             "duration": "1D",
@@ -3906,7 +3906,7 @@
         "id": "recbEWfeMbneEhmCW",
         "createdTime": "2020-08-31T01:47:43.000Z",
         "fields": {
-            "title": "Birth of Levi",
+            "title": "Рождение Левия",
             "eventID": 93,
             "startDate": "-1755",
             "duration": "1D",
@@ -3936,7 +3936,7 @@
         "id": "recAyNphNXcFdeBdv",
         "createdTime": "2020-08-31T01:44:48.000Z",
         "fields": {
-            "title": "Birth of Judah",
+            "title": "Рождение Иуды",
             "eventID": 94,
             "startDate": "-1754",
             "duration": "1D",
@@ -3967,7 +3967,7 @@
         "id": "recebg3uMMRi5kehC",
         "createdTime": "2020-08-31T01:48:18.000Z",
         "fields": {
-            "title": "Birth of Dan",
+            "title": "Рождение Дана",
             "eventID": 95,
             "startDate": "-1754",
             "duration": "1D",
@@ -3999,7 +3999,7 @@
         "id": "reciXEy2Dh8v1ZMgx",
         "createdTime": "2020-08-31T01:48:18.000Z",
         "fields": {
-            "title": "Birth of Naphtali",
+            "title": "Рождение Нафтали",
             "eventID": 96,
             "startDate": "-1753",
             "duration": "1D",
@@ -4034,7 +4034,7 @@
         "id": "recjP69Rr334GwfCD",
         "createdTime": "2020-08-31T01:48:49.000Z",
         "fields": {
-            "title": "Birth of Gad",
+            "title": "Рождение Гада",
             "eventID": 97,
             "startDate": "-1752",
             "duration": "1D",
@@ -4069,7 +4069,7 @@
         "id": "recyHq1K0jXfzoxSG",
         "createdTime": "2020-08-31T01:49:06.000Z",
         "fields": {
-            "title": "Birth of Asher",
+            "title": "Рождение Ашера",
             "eventID": 98,
             "startDate": "-1751",
             "duration": "1D",
@@ -4104,7 +4104,7 @@
         "id": "rec7UNUOWD8T8j0H7",
         "createdTime": "2020-08-31T01:49:19.000Z",
         "fields": {
-            "title": "Birth of Issachar",
+            "title": "Рождение Иссахара",
             "eventID": 99,
             "startDate": "-1751",
             "duration": "1D",
@@ -4140,7 +4140,7 @@
         "id": "rec79Sud9E887BhRT",
         "createdTime": "2020-08-31T01:50:07.000Z",
         "fields": {
-            "title": "Birth of Zebulon",
+            "title": "Рождение Зевулуна",
             "eventID": 100,
             "startDate": "-1750",
             "duration": "1D",
@@ -4175,7 +4175,7 @@
         "id": "rec8lxfZ0sKEUfPfi",
         "createdTime": "2020-08-31T01:50:19.000Z",
         "fields": {
-            "title": "Birth of Dinah",
+            "title": "Рождение Дины",
             "eventID": 101,
             "startDate": "-1749",
             "duration": "1D",
@@ -4205,7 +4205,7 @@
         "id": "recZDLkLCBpaZjV7D",
         "createdTime": "2020-08-31T01:36:59.000Z",
         "fields": {
-            "title": "Birth of Joseph",
+            "title": "Рождение Иосифа",
             "eventID": 102,
             "startDate": "-1744",
             "duration": "1D",
@@ -4244,7 +4244,7 @@
         "id": "recj8qDYwzBEfwBAa",
         "createdTime": "2020-08-31T01:37:15.000Z",
         "fields": {
-            "title": "Lifetime of Joseph",
+            "title": "Жизнь Иосифа",
             "eventID": 103,
             "startDate": "-1744",
             "duration": "110Y",
@@ -4283,7 +4283,7 @@
         "id": "recueVlIF65sLlqSO",
         "createdTime": "2020-09-07T01:29:44.000Z",
         "fields": {
-            "title": "Rachel dies giving birth to Benjamin",
+            "title": "Рахиль умирает при рождении Вениамина",
             "eventID": 104,
             "startDate": "-1738",
             "duration": "1D",
@@ -4369,7 +4369,7 @@
         "id": "recNE3SvBrPoTRiMS",
         "createdTime": "2020-09-06T23:18:27.000Z",
         "fields": {
-            "title": "Joseph sold to Egypt",
+            "title": "Иосиф продан в Египет",
             "eventID": 105,
             "startDate": "-1727",
             "duration": "1D",
@@ -4475,7 +4475,7 @@
         "id": "recJRhLZWXyofMii6",
         "createdTime": "2020-08-31T01:45:57.000Z",
         "fields": {
-            "title": "Birth of Perez",
+            "title": "Рождение Фареза",
             "eventID": 106,
             "startDate": "-1720",
             "duration": "1D",
@@ -4505,7 +4505,7 @@
         "id": "rechIcTdBsoSsooEI",
         "createdTime": "2020-08-31T01:56:31.000Z",
         "fields": {
-            "title": "Birth of Job",
+            "title": "Рождение Иова",
             "eventID": 107,
             "startDate": "-1719",
             "duration": "1D",
@@ -4540,7 +4540,7 @@
         "id": "recq4rk0MUq6acKxS",
         "createdTime": "2020-08-31T01:56:38.000Z",
         "fields": {
-            "title": "Lifetime of Job",
+            "title": "Жизнь Иова",
             "eventID": 108,
             "startDate": "-1719",
             "duration": "140Y",
@@ -4576,7 +4576,7 @@
         "id": "recqKt1B6fiiSKrK6",
         "createdTime": "2020-09-06T23:24:05.000Z",
         "fields": {
-            "title": "Joseph imprisoned",
+            "title": "Заключение Иосифа в темницу",
             "eventID": 109,
             "startDate": "-1717",
             "duration": "3Y",
@@ -4691,7 +4691,7 @@
         "id": "recnTimjDqmxMYqRZ",
         "createdTime": "2020-08-31T01:30:13.000Z",
         "fields": {
-            "title": "Death of Isaac",
+            "title": "Смерть Исаака",
             "eventID": 110,
             "startDate": "-1715",
             "duration": "1D",
@@ -4731,7 +4731,7 @@
         "id": "recD7RqjeIpsJAoBc",
         "createdTime": "2020-09-06T23:18:31.000Z",
         "fields": {
-            "title": "Joseph Promoted in Egypt",
+            "title": "Возвышение Иосифа в Египте",
             "eventID": 111,
             "startDate": "-1714",
             "duration": "1D",
@@ -4800,7 +4800,7 @@
         "id": "recZlsev4ThVh4o6I",
         "createdTime": "2020-09-06T23:19:46.000Z",
         "fields": {
-            "title": "7 years of plenty",
+            "title": "Семь лет изобилия",
             "eventID": 112,
             "startDate": "-1714",
             "duration": "7Y",
@@ -4854,7 +4854,7 @@
         "id": "rec85BvWuap3CDiMT",
         "createdTime": "2020-09-06T23:48:16.000Z",
         "fields": {
-            "title": "7 years of famine",
+            "title": "Семь лет голода",
             "eventID": 113,
             "startDate": "-1707",
             "duration": "7Y",
@@ -5042,7 +5042,7 @@
         "id": "rec1ryOcznIUObhW7",
         "createdTime": "2020-09-07T01:22:12.000Z",
         "fields": {
-            "title": "Joseph's brothers go to Egypt",
+            "title": "Братья Иосифа идут в Египет",
             "eventID": 114,
             "startDate": "-1706",
             "duration": "1Y",
@@ -5144,7 +5144,7 @@
         "id": "rec2Vbu9LcbJesuS0",
         "createdTime": "2020-09-06T23:21:28.000Z",
         "fields": {
-            "title": "Joseph's brothers return to Egypt",
+            "title": "Братья Иосифа возвращаются в Египет",
             "eventID": 115,
             "startDate": "-1705",
             "duration": "2Y",
@@ -5368,7 +5368,7 @@
         "id": "recwCFb0NhrYMkl8t",
         "createdTime": "2020-08-31T01:35:59.000Z",
         "fields": {
-            "title": "Death of Jacob",
+            "title": "Смерть Иакова",
             "eventID": 116,
             "startDate": "-1688",
             "duration": "1D",
@@ -5424,7 +5424,7 @@
         "id": "recMNT9RB1RJiLlYW",
         "createdTime": "2020-08-31T01:56:51.000Z",
         "fields": {
-            "title": "Job's Trial",
+            "title": "Испытание Иова",
             "eventID": 117,
             "startDate": "-1649",
             "duration": "1D",
@@ -6768,7 +6768,7 @@
         "id": "recPAzttalK45wnXd",
         "createdTime": "2020-08-31T01:37:22.000Z",
         "fields": {
-            "title": "Death of Joseph",
+            "title": "Смерть Иосифа",
             "eventID": 118,
             "startDate": "-1634",
             "duration": "1D",
@@ -6825,7 +6825,7 @@
         "id": "rect0K24pgi8HBlvL",
         "createdTime": "2020-08-31T01:56:44.000Z",
         "fields": {
-            "title": "Death of Job",
+            "title": "Смерть Иова",
             "eventID": 119,
             "startDate": "-1579",
             "duration": "1D",
@@ -6860,7 +6860,7 @@
         "id": "rec6atQ3as7Qj2n5d",
         "createdTime": "2020-08-31T02:05:56.000Z",
         "fields": {
-            "title": "Birth of Moses",
+            "title": "Рождение Моисея",
             "eventID": 120,
             "startDate": "-1570",
             "duration": "1D",
@@ -6916,7 +6916,7 @@
         "id": "recJOhn4C4yKIJmvH",
         "createdTime": "2020-08-31T02:06:23.000Z",
         "fields": {
-            "title": "Lifetime of Moses",
+            "title": "Жизнь Моисея",
             "eventID": 121,
             "startDate": "-1570",
             "duration": "120Y",
@@ -6948,7 +6948,7 @@
         "id": "recwofVaBASTvL8lL",
         "createdTime": "2020-09-07T00:00:07.000Z",
         "fields": {
-            "title": "Moses Flees Pharaoh",
+            "title": "Моисей бежит от фараона",
             "eventID": 122,
             "startDate": "-1530",
             "duration": "40Y",
@@ -6986,7 +6986,7 @@
         "id": "recynRwNAbtX5ShQ7",
         "createdTime": "2020-08-31T02:16:48.000Z",
         "fields": {
-            "title": "Birth of Caleb",
+            "title": "Рождение Калева",
             "eventID": 123,
             "startDate": "-1528",
             "duration": "1D",
@@ -7016,7 +7016,7 @@
         "id": "rechguBS4b9kXx3z3",
         "createdTime": "2020-09-07T20:32:22.000Z",
         "fields": {
-            "title": "Lifetime of Joshua",
+            "title": "Жизнь Иошуа",
             "eventID": 124,
             "startDate": "-1533",
             "duration": "110Y",
@@ -7050,7 +7050,7 @@
         "id": "recjkmUO88wihv8Ci",
         "createdTime": "2020-09-07T00:00:28.000Z",
         "fields": {
-            "title": "Exodus from Egypt",
+            "title": "Исход из Египта",
             "eventID": 125,
             "startDate": "-1490",
             "duration": "1D",
@@ -7774,7 +7774,7 @@
         "id": "recr71Fz4NHTnGLJ2",
         "createdTime": "2020-09-07T19:17:43.000Z",
         "fields": {
-            "title": "Wilderness Wanderings",
+            "title": "Странствия по пустыне",
             "eventID": 126,
             "startDate": "-1490",
             "duration": "40Y",
@@ -8244,7 +8244,7 @@
         "id": "reca8LvAmFPl1tmnN",
         "createdTime": "2020-09-07T19:24:59.000Z",
         "fields": {
-            "title": "Ten Commandments Given",
+            "title": "Дарование десяти заповедей",
             "eventID": 127,
             "startDate": "-1490",
             "duration": "1D",
@@ -8369,7 +8369,7 @@
         "id": "recvA947nCyo8kadV",
         "createdTime": "2020-09-07T19:52:20.000Z",
         "fields": {
-            "title": "Tabernacle Built",
+            "title": "Строительство скинии",
             "eventID": 128,
             "startDate": "-1489",
             "duration": "1D",
@@ -8910,7 +8910,7 @@
         "id": "recxj71m6XPSaqIg2",
         "createdTime": "2020-08-31T02:06:33.000Z",
         "fields": {
-            "title": "Death of Moses",
+            "title": "Смерть Моисея",
             "eventID": 129,
             "startDate": "-1450",
             "duration": "1D",
@@ -9009,7 +9009,7 @@
         "id": "recSF4lyBebGjJEXI",
         "createdTime": "2020-09-07T19:57:50.000Z",
         "fields": {
-            "title": "Crossing the Jordan into Canaan",
+            "title": "Переход через Иордан в Канаан",
             "eventID": 130,
             "startDate": "-1450",
             "duration": "1D",
@@ -9198,7 +9198,7 @@
         "id": "rec0t3McGWoyd6kTB",
         "createdTime": "2020-09-07T20:04:32.000Z",
         "fields": {
-            "title": "War with Canaanites",
+            "title": "Война с канаанцами",
             "eventID": 131,
             "startDate": "-1450",
             "duration": "7Y",
@@ -9992,7 +9992,7 @@
         "id": "rec91XeIAmvH5rhav",
         "createdTime": "2020-09-07T20:12:51.000Z",
         "fields": {
-            "title": "Dividing the land",
+            "title": "Раздел земли",
             "eventID": 132,
             "startDate": "-1444",
             "duration": "1D",
@@ -10225,7 +10225,7 @@
         "id": "recnPiyyKviVUPHO6",
         "createdTime": "2020-09-07T20:20:55.000Z",
         "fields": {
-            "title": "Death of Joshua",
+            "title": "Смерть Иошуа",
             "eventID": 133,
             "startDate": "-1423",
             "duration": "1D",
@@ -10273,7 +10273,7 @@
         "id": "recEpl6nDyA0TWVdW",
         "createdTime": "2020-09-13T01:41:24.000Z",
         "fields": {
-            "title": "Subjugation by Cushan-rishathaim",
+            "title": "Чушан-ришафаим покоряет Израиль",
             "eventID": 134,
             "startDate": "-1417",
             "duration": "8Y",
@@ -10316,7 +10316,7 @@
         "id": "recUvk5tT0xGxR71o",
         "createdTime": "2020-09-13T01:38:41.000Z",
         "fields": {
-            "title": "Deliverance by Othniel",
+            "title": "Офниил избавляет Израиль",
             "eventID": 135,
             "startDate": "-1409",
             "duration": "32Y",
@@ -10380,7 +10380,7 @@
         "id": "recG0Smwr0v3S7ShM",
         "createdTime": "2020-09-13T01:50:05.000Z",
         "fields": {
-            "title": "Subjugation by Eglon",
+            "title": "Еглон покоряет Израиль",
             "eventID": 136,
             "startDate": "-1377",
             "duration": "18Y",
@@ -10428,7 +10428,7 @@
         "id": "recxl5FkotW1u50nA",
         "createdTime": "2020-09-13T01:50:09.000Z",
         "fields": {
-            "title": "Deliverance by Ehud",
+            "title": "Егуд избавляет Израиль",
             "eventID": 137,
             "startDate": "-1359",
             "duration": "62Y",
@@ -10505,7 +10505,7 @@
         "id": "rec07gtJgfa7skhaQ",
         "createdTime": "2020-09-13T01:55:25.000Z",
         "fields": {
-            "title": "Subjugation by Jabin",
+            "title": "Иавин покоряет Израиль",
             "eventID": 138,
             "startDate": "-1297",
             "duration": "20Y",
@@ -10555,7 +10555,7 @@
         "id": "recoroJg305CLphtu",
         "createdTime": "2020-09-13T01:55:29.000Z",
         "fields": {
-            "title": "Deliverance by Barak And Deborah",
+            "title": "Варак и Девора избавляют Израиль",
             "eventID": 139,
             "startDate": "-1277",
             "duration": "20Y",
@@ -10766,7 +10766,7 @@
         "id": "recNAaoS2dLaYGVgh",
         "createdTime": "2020-09-13T02:06:06.000Z",
         "fields": {
-            "title": "Subjugation by Midian",
+            "title": "Мидиан покоряет Израиль",
             "eventID": 140,
             "startDate": "-1257",
             "duration": "7Y",
@@ -10830,7 +10830,7 @@
         "id": "recD6xiJWvESO0Wea",
         "createdTime": "2020-09-13T02:06:02.000Z",
         "fields": {
-            "title": "Deliverance by Gideon",
+            "title": "Гидеон избавляет Израиль",
             "eventID": 141,
             "startDate": "-1250",
             "duration": "33Y",
@@ -11124,7 +11124,7 @@
         "id": "recNLSBgKYUyByJwa",
         "createdTime": "2020-09-13T02:10:40.000Z",
         "fields": {
-            "title": "Usurpation by Abimelech",
+            "title": "Авимелех захватывает власть",
             "eventID": 142,
             "startDate": "-1217",
             "duration": "3Y",
@@ -11341,7 +11341,7 @@
         "id": "recWw6t8usixUbFOU",
         "createdTime": "2020-09-13T02:14:42.000Z",
         "fields": {
-            "title": "Judgeship of Tola",
+            "title": "Судейство Толы",
             "eventID": 143,
             "startDate": "-1214",
             "duration": "23Y",
@@ -11385,7 +11385,7 @@
         "id": "rec7nesNMNffYRe3F",
         "createdTime": "2020-09-13T02:20:43.000Z",
         "fields": {
-            "title": "Oppression by Ammon and Philistia",
+            "title": "Притеснения со стороны Аммона и Филистии",
             "eventID": 144,
             "startDate": "-1169",
             "duration": "18Y",
@@ -11454,7 +11454,7 @@
         "id": "rec3z1OqSDMH0rR7y",
         "createdTime": "2020-09-13T19:33:18.000Z",
         "fields": {
-            "title": "Judgeship of Eli",
+            "title": "Судейство Илия",
             "eventID": 145,
             "startDate": "-1161",
             "duration": "40Y",
@@ -11496,7 +11496,7 @@
         "id": "recAfJj3Pv6wRG2nj",
         "createdTime": "2020-09-13T19:44:11.000Z",
         "fields": {
-            "title": "Deliverance by Jephthah",
+            "title": "Иефтай избавляет Израиль",
             "eventID": 146,
             "startDate": "-1151",
             "duration": "6Y",
@@ -11681,7 +11681,7 @@
         "id": "reczOHadpTVOuiidp",
         "createdTime": "2020-09-13T19:44:27.000Z",
         "fields": {
-            "title": "Judgeship of Ibzan",
+            "title": "Судейство Ибзана",
             "eventID": 147,
             "startDate": "-1145",
             "duration": "7Y",
@@ -11722,7 +11722,7 @@
         "id": "recSRPo1LlWZ7tNaO",
         "createdTime": "2020-09-13T19:48:41.000Z",
         "fields": {
-            "title": "Philistine Dominion",
+            "title": "Владычество филистимлян",
             "eventID": 148,
             "startDate": "-1140",
             "duration": "40Y",
@@ -11766,7 +11766,7 @@
         "id": "recGFZbQIjuGwXtTy",
         "createdTime": "2020-09-13T19:48:38.000Z",
         "fields": {
-            "title": "Judgeship of Elon",
+            "title": "Судейство Елона",
             "eventID": 149,
             "startDate": "-1138",
             "duration": "10Y",
@@ -11809,7 +11809,7 @@
         "id": "rec4qaEmaRCFty5tl",
         "createdTime": "2020-10-30T16:45:32.000Z",
         "fields": {
-            "title": "Birth of Saul",
+            "title": "Рождение Саула",
             "eventID": 150,
             "startDate": "-1134",
             "duration": "1D",
@@ -11842,7 +11842,7 @@
         "id": "recoKV71uxsJeHTWW",
         "createdTime": "2020-09-13T19:50:11.000Z",
         "fields": {
-            "title": "Judgeship of Abdon",
+            "title": "Судейство Авдона",
             "eventID": 151,
             "startDate": "-1128",
             "duration": "8Y",
@@ -11888,7 +11888,7 @@
         "id": "recS77B5S6Jfdq5a3",
         "createdTime": "2020-09-13T19:41:31.000Z",
         "fields": {
-            "title": "Death of Eli, Ark Captured",
+            "title": "Смерть Илия и захват ковчега",
             "eventID": 152,
             "startDate": "-1121",
             "duration": "1D",
@@ -11924,7 +11924,7 @@
         "id": "rec24EmrBZzGvOD2U",
         "createdTime": "2020-09-13T19:48:44.000Z",
         "fields": {
-            "title": "Judgeship of Samson",
+            "title": "Судейство Самсона",
             "eventID": 153,
             "startDate": "-1120",
             "duration": "20Y",
@@ -11966,7 +11966,7 @@
         "id": "reccUeZb53JJ02Lv9",
         "createdTime": "2020-09-13T19:56:04.000Z",
         "fields": {
-            "title": "Samson destroys Temple of Dagon",
+            "title": "Самсон разрушает храм Дагона",
             "eventID": 154,
             "startDate": "-1100",
             "duration": "1D",
@@ -12018,7 +12018,7 @@
         "id": "recKRsEFLaEueJvei",
         "createdTime": "2020-10-30T16:33:34.000Z",
         "fields": {
-            "title": "Reign of Saul",
+            "title": "Царствование Саула",
             "eventID": 155,
             "startDate": "-1094",
             "duration": "40Y",
@@ -13826,7 +13826,7 @@
         "id": "rec3uYdP5Fca5BJfX",
         "createdTime": "2020-10-30T16:35:54.000Z",
         "fields": {
-            "title": "United Kingdom",
+            "title": "Единое царство",
             "eventID": 156,
             "startDate": "-1094",
             "duration": "120Y",
@@ -13855,7 +13855,7 @@
         "id": "rec9JB5FY6jMOyEY3",
         "createdTime": "2020-10-30T16:38:47.000Z",
         "fields": {
-            "title": "David Kills Goliath",
+            "title": "Давид убивает Голиафа",
             "eventID": 157,
             "startDate": "-1066",
             "duration": "1D",
@@ -14028,7 +14028,7 @@
         "id": "recXDTsDBCG9DaiGN",
         "createdTime": "2020-10-30T16:40:41.000Z",
         "fields": {
-            "title": "Death of Saul",
+            "title": "Смерть Саула",
             "eventID": 158,
             "startDate": "-1055",
             "duration": "1D",
@@ -14088,7 +14088,7 @@
         "id": "reczzYTmzPPDcP3qv",
         "createdTime": "2020-10-30T16:34:20.000Z",
         "fields": {
-            "title": "Reign of David",
+            "title": "Царствование Давида",
             "eventID": 159,
             "startDate": "-1054",
             "duration": "40Y",
@@ -16130,7 +16130,7 @@
         "id": "rec3TOdsAxCr5ADHA",
         "createdTime": "2020-10-30T16:40:51.000Z",
         "fields": {
-            "title": "Death of David",
+            "title": "Смерть Давида",
             "eventID": 160,
             "startDate": "-1014",
             "duration": "1D",
@@ -16170,7 +16170,7 @@
         "id": "recKTbnO8VY7lXLeX",
         "createdTime": "2020-10-30T16:37:41.000Z",
         "fields": {
-            "title": "Reign of Solomon",
+            "title": "Царствование Соломона",
             "eventID": 161,
             "startDate": "-1014",
             "duration": "40Y",
@@ -17168,7 +17168,7 @@
         "id": "recYlpu8OdsUJoG8g",
         "createdTime": "2020-10-30T18:49:20.000Z",
         "fields": {
-            "title": "Construction of Solomon's Temple",
+            "title": "Строительство храма Соломона",
             "eventID": 162,
             "startDate": "-1011",
             "duration": "7Y6M",
@@ -17388,7 +17388,7 @@
         "id": "rec5W0YtPdi4yrvaY",
         "createdTime": "2020-10-30T16:36:15.000Z",
         "fields": {
-            "title": "Southern Kingdom (Judah)",
+            "title": "Южное царство (Иуда)",
             "eventID": 163,
             "startDate": "-974",
             "duration": "390Y",
@@ -17415,7 +17415,7 @@
         "id": "rec3u4dUBOoBi5pUx",
         "createdTime": "2020-10-30T18:52:55.000Z",
         "fields": {
-            "title": "Death of Solomon",
+            "title": "Смерть Соломона",
             "eventID": 164,
             "startDate": "-974",
             "duration": "1D",
@@ -17448,7 +17448,7 @@
         "id": "recX0KzMJywvbeM6D",
         "createdTime": "2020-10-30T19:39:14.000Z",
         "fields": {
-            "title": "Reign of Rehoboam",
+            "title": "Царствование Реховоама",
             "eventID": 165,
             "startDate": "-974",
             "duration": "17Y",
@@ -17517,7 +17517,7 @@
         "id": "rec3R4qyFlVjCRORt",
         "createdTime": "2020-10-30T16:36:08.000Z",
         "fields": {
-            "title": "Northern Kingdom (Israel)",
+            "title": "Северное царство (Израиль)",
             "eventID": 166,
             "startDate": "-974",
             "duration": "254Y",
@@ -17547,7 +17547,7 @@
         "id": "rec824qPcsyF7GtTh",
         "createdTime": "2020-10-30T19:16:03.000Z",
         "fields": {
-            "title": "Reign of Jeroboam I",
+            "title": "Царствование Иеровоама I",
             "eventID": 167,
             "startDate": "-974",
             "duration": "22Y",
@@ -17743,7 +17743,7 @@
         "id": "recDK5FF0d1qrz8sn",
         "createdTime": "2020-10-30T19:40:27.000Z",
         "fields": {
-            "title": "Reign of Abijam",
+            "title": "Царствование Авияма",
             "eventID": 168,
             "startDate": "-957",
             "duration": "3Y",
@@ -17810,7 +17810,7 @@
         "id": "recfIqDLtdCqz7N3V",
         "createdTime": "2020-12-02T16:42:14.000Z",
         "fields": {
-            "title": "Death of Abijam",
+            "title": "Смерть Авияма",
             "eventID": 169,
             "startDate": "-955",
             "duration": "1D",
@@ -17846,7 +17846,7 @@
         "id": "recmEKC9vgAJDYa2z",
         "createdTime": "2020-10-30T19:40:44.000Z",
         "fields": {
-            "title": "Reign of Asa",
+            "title": "Царствование Асы",
             "eventID": 170,
             "startDate": "-955",
             "duration": "41Y",
@@ -17950,7 +17950,7 @@
         "id": "recoThUM3VEzmvB2Y",
         "createdTime": "2020-10-30T19:16:47.000Z",
         "fields": {
-            "title": "Reign of Nadab",
+            "title": "Царствование Надава",
             "eventID": 171,
             "startDate": "-953",
             "duration": "2Y",
@@ -17991,7 +17991,7 @@
         "id": "recDnpywTo9ng7E08",
         "createdTime": "2020-10-30T19:16:55.000Z",
         "fields": {
-            "title": "Reign of Baasha",
+            "title": "Царствование Вааши",
             "eventID": 172,
             "startDate": "-952",
             "duration": "24Y",
@@ -18052,7 +18052,7 @@
         "id": "reczLjmDT8D3PwoN1",
         "createdTime": "2020-10-30T19:17:05.000Z",
         "fields": {
-            "title": "Reign of Elah",
+            "title": "Царствование Элы",
             "eventID": 173,
             "startDate": "-929",
             "duration": "2Y",
@@ -18104,7 +18104,7 @@
         "id": "rechi0erUTQ1OpSfg",
         "createdTime": "2020-10-30T19:17:18.000Z",
         "fields": {
-            "title": "Reign of Zimri",
+            "title": "Царствование Зимри",
             "eventID": 174,
             "startDate": "-928",
             "duration": "7D",
@@ -18149,7 +18149,7 @@
         "id": "recAPL3crxsLpriXj",
         "createdTime": "2020-10-30T20:05:37.000Z",
         "fields": {
-            "title": "Reign of Tibni",
+            "title": "Царствование Тивния",
             "eventID": 175,
             "startDate": "-928",
             "duration": "4Y",
@@ -18191,7 +18191,7 @@
         "id": "recbKVjuSUpIxKCDm",
         "createdTime": "2020-10-30T19:17:29.000Z",
         "fields": {
-            "title": "Reign of Omri",
+            "title": "Царствование Омри",
             "eventID": 176,
             "startDate": "-928",
             "duration": "12Y",
@@ -18252,7 +18252,7 @@
         "id": "recT4xyx6gO1r4MMQ",
         "createdTime": "2020-12-02T16:50:26.000Z",
         "fields": {
-            "title": "Death of Tibni",
+            "title": "Смерть Тивния",
             "eventID": 177,
             "startDate": "-924",
             "duration": "1D",
@@ -18298,7 +18298,7 @@
         "id": "rec44ed0m1pZUujzb",
         "createdTime": "2020-10-30T19:17:50.000Z",
         "fields": {
-            "title": "Reign of Ahab",
+            "title": "Царствование Ахава",
             "eventID": 178,
             "startDate": "-917",
             "duration": "22Y",
@@ -18348,7 +18348,7 @@
         "id": "recPUkfMfzeKFMWT7",
         "createdTime": "2020-12-02T16:51:30.000Z",
         "fields": {
-            "title": "Death of Omri",
+            "title": "Смерть Омри",
             "eventID": 179,
             "startDate": "-917",
             "duration": "1D",
@@ -18386,7 +18386,7 @@
         "id": "reczE7xS17Z9mHerq",
         "createdTime": "2020-12-02T16:48:19.000Z",
         "fields": {
-            "title": "Death of Asa",
+            "title": "Смерть Асы",
             "eventID": 180,
             "startDate": "-913",
             "duration": "1D",
@@ -18422,7 +18422,7 @@
         "id": "recHolFWoWqNqtmup",
         "createdTime": "2020-10-30T19:40:58.000Z",
         "fields": {
-            "title": "Reign of Jehoshaphat",
+            "title": "Царствование Иегошафата",
             "eventID": 181,
             "startDate": "-913",
             "duration": "25Y",
@@ -18491,7 +18491,7 @@
         "id": "recRiyMlpGQNCIZvm",
         "createdTime": "2020-11-30T20:50:19.000Z",
         "fields": {
-            "title": "Prophecies of Elijah",
+            "title": "Пророчества Илии",
             "eventID": 182,
             "startDate": "-909",
             "duration": "13Y",
@@ -18966,7 +18966,7 @@
         "id": "recswFKDMGbMahY8n",
         "createdTime": "2020-12-02T16:30:23.000Z",
         "fields": {
-            "title": "Death of Jehoshaphat",
+            "title": "Смерть Иегошафата",
             "eventID": 183,
             "startDate": "-888",
             "duration": "1D",
@@ -19002,7 +19002,7 @@
         "id": "rec6ssNxDhVqVIQb5",
         "createdTime": "2020-10-30T19:18:02.000Z",
         "fields": {
-            "title": "Reign of Ahaziah",
+            "title": "Царствование Ахазии",
             "eventID": 184,
             "startDate": "-896",
             "duration": "2Y",
@@ -19051,7 +19051,7 @@
         "id": "recD1Gv4SKNFG3zPa",
         "createdTime": "2020-12-02T16:33:38.000Z",
         "fields": {
-            "title": "Elijah Translated",
+            "title": "Вознесение Илии",
             "eventID": 185,
             "startDate": "-896",
             "duration": "1D",
@@ -19125,7 +19125,7 @@
         "id": "recCh323mcqdG01EW",
         "createdTime": "2020-11-30T20:51:22.000Z",
         "fields": {
-            "title": "Prophecies of Elisha",
+            "title": "Пророчества Елисея",
             "eventID": 186,
             "startDate": "-896",
             "duration": "59Y",
@@ -19460,7 +19460,7 @@
         "id": "receNV351SLbofU0a",
         "createdTime": "2020-10-30T19:18:13.000Z",
         "fields": {
-            "title": "Reign of Joram",
+            "title": "Царствование Иорама",
             "eventID": 187,
             "startDate": "-896",
             "duration": "12Y",
@@ -19519,7 +19519,7 @@
         "id": "recb9vQAySe8NXtZn",
         "createdTime": "2020-10-30T19:41:19.000Z",
         "fields": {
-            "title": "Reign of Jehoram",
+            "title": "Царствование Иегорама",
             "eventID": 188,
             "startDate": "-892",
             "duration": "8Y",
@@ -19594,7 +19594,7 @@
         "id": "rec8neSzth86PNqvR",
         "createdTime": "2020-10-30T19:42:01.000Z",
         "fields": {
-            "title": "Reign of Ahaziah (Jehoahaz)",
+            "title": "Царствование Ахазии (Иегоахаза)",
             "eventID": 189,
             "startDate": "-885",
             "duration": "1Y",
@@ -19658,7 +19658,7 @@
         "id": "reck6rXD9hZiDk0Kz",
         "createdTime": "2020-10-30T19:19:15.000Z",
         "fields": {
-            "title": "Reign of Jehu",
+            "title": "Царствование Иегу",
             "eventID": 190,
             "startDate": "-885",
             "duration": "28Y",
@@ -19926,7 +19926,7 @@
         "id": "recrLA9xtcQ35mLv1",
         "createdTime": "2020-10-30T19:42:26.000Z",
         "fields": {
-            "title": "Reign of Athaliah",
+            "title": "Царствование Афалии",
             "eventID": 191,
             "startDate": "-885",
             "duration": "7Y",
@@ -19970,7 +19970,7 @@
         "id": "recqa3Rn2VGAUlDtq",
         "createdTime": "2020-12-02T17:14:02.000Z",
         "fields": {
-            "title": "Death of Jehoram",
+            "title": "Смерть Иегорама",
             "eventID": 192,
             "startDate": "-885",
             "duration": "1D",
@@ -20006,7 +20006,7 @@
         "id": "recwy2j4O3x7NcWz5",
         "createdTime": "2020-10-30T19:42:42.000Z",
         "fields": {
-            "title": "Reign of Joash",
+            "title": "Царствование Иоаша",
             "eventID": 193,
             "startDate": "-878",
             "duration": "40Y",
@@ -20109,7 +20109,7 @@
         "id": "rectK1BIzsiRL5n6U",
         "createdTime": "2020-12-02T17:16:57.000Z",
         "fields": {
-            "title": "Death of Jehu",
+            "title": "Смерть Иегу",
             "eventID": 194,
             "startDate": "-856",
             "duration": "1D",
@@ -20147,7 +20147,7 @@
         "id": "rec8OzyADaljQSqmd",
         "createdTime": "2020-10-30T19:19:39.000Z",
         "fields": {
-            "title": "Reign of Jehoahaz",
+            "title": "Царствование Иегоахаза",
             "eventID": 195,
             "startDate": "-856",
             "duration": "17Y",
@@ -20218,7 +20218,7 @@
         "id": "recz99BZY6sWTR2SI",
         "createdTime": "2020-12-02T17:19:24.000Z",
         "fields": {
-            "title": "Death of Jehoahaz",
+            "title": "Смерть Иегоахаза",
             "eventID": 196,
             "startDate": "-839",
             "duration": "1D",
@@ -20256,7 +20256,7 @@
         "id": "rec70XpPIr8MiLTVb",
         "createdTime": "2020-10-30T19:19:53.000Z",
         "fields": {
-            "title": "Reign of Jehoash",
+            "title": "Царствование Иегоаша",
             "eventID": 197,
             "startDate": "-839",
             "duration": "16Y",
@@ -20309,7 +20309,7 @@
         "id": "rec75MawjODD5ju3b",
         "createdTime": "2020-10-30T19:43:16.000Z",
         "fields": {
-            "title": "Reign of Amaziah",
+            "title": "Царствование Амазии",
             "eventID": 198,
             "startDate": "-838",
             "duration": "29Y",
@@ -20429,7 +20429,7 @@
         "id": "recGe7VTJOGbn63NQ",
         "createdTime": "2020-10-30T19:20:13.000Z",
         "fields": {
-            "title": "Reign of Jeroboam II",
+            "title": "Царствование Иеровоама II",
             "eventID": 199,
             "startDate": "-824",
             "duration": "41Y",
@@ -20496,7 +20496,7 @@
         "id": "recKICyY8GrWaYCq3",
         "createdTime": "2020-11-30T20:52:31.000Z",
         "fields": {
-            "title": "Prophecies of Jonah",
+            "title": "Пророчества Ионы",
             "eventID": 200,
             "startDate": "-824",
             "duration": "1D",
@@ -20629,7 +20629,7 @@
         "id": "recsgU87rUrPKR9uA",
         "createdTime": "2020-12-02T17:20:45.000Z",
         "fields": {
-            "title": "Death of Jehoash",
+            "title": "Смерть Иегоаша",
             "eventID": 201,
             "startDate": "-824",
             "duration": "1D",
@@ -20667,7 +20667,7 @@
         "id": "rec6VtctTK9zZ5UxZ",
         "createdTime": "2020-11-30T20:56:56.000Z",
         "fields": {
-            "title": "Prophecies of Joel",
+            "title": "Пророчества Иоиля",
             "eventID": 202,
             "startDate": "-819",
             "duration": "1D",
@@ -20823,7 +20823,7 @@
         "id": "recdPHV2xNXFj2JT0",
         "createdTime": "2020-12-02T17:22:14.000Z",
         "fields": {
-            "title": "Death of Amaziah",
+            "title": "Смерть Амазии",
             "eventID": 203,
             "startDate": "-809",
             "duration": "1D",
@@ -20857,7 +20857,7 @@
         "id": "recOJfWD0IUcT4yJD",
         "createdTime": "2020-10-30T19:44:06.000Z",
         "fields": {
-            "title": "Reign of Uzziah",
+            "title": "Царствование Уззии",
             "eventID": 204,
             "startDate": "-809",
             "duration": "52Y",
@@ -20915,7 +20915,7 @@
         "id": "rec0MJooZFfHsxW1N",
         "createdTime": "2020-11-30T21:57:00.000Z",
         "fields": {
-            "title": "Prophecies of Amos",
+            "title": "Пророчества Амоса",
             "eventID": 205,
             "startDate": "-787",
             "duration": "1Y",
@@ -21276,7 +21276,7 @@
         "id": "recekTocE5mIkvDEk",
         "createdTime": "2020-11-30T20:57:58.000Z",
         "fields": {
-            "title": "Prophecies of Hosea",
+            "title": "Пророчества Осии",
             "eventID": 206,
             "startDate": "-784",
             "duration": "65Y",
@@ -21684,7 +21684,7 @@
         "id": "recFQnWRST9SS0RRp",
         "createdTime": "2020-12-02T16:37:35.000Z",
         "fields": {
-            "title": "Death of Jeroboam II",
+            "title": "Смерть Иеровоама II",
             "eventID": 207,
             "startDate": "-783",
             "duration": "1D",
@@ -21716,7 +21716,7 @@
         "id": "recUQaOuprbt82K3O",
         "createdTime": "2020-10-30T19:21:12.000Z",
         "fields": {
-            "title": "Reign of Zachariah",
+            "title": "Царствование Захарии",
             "eventID": 208,
             "startDate": "-783",
             "duration": "11Y",
@@ -21760,7 +21760,7 @@
         "id": "recmYpqEy1fUpISEt",
         "createdTime": "2020-10-30T19:21:35.000Z",
         "fields": {
-            "title": "Reign of Shallum",
+            "title": "Царствование Шаллума",
             "eventID": 209,
             "startDate": "-771",
             "duration": "1M",
@@ -21797,7 +21797,7 @@
         "id": "recWsgJ5fuSjjOZsT",
         "createdTime": "2020-12-03T13:26:37.000Z",
         "fields": {
-            "title": "Death of Zachariah",
+            "title": "Смерть Захарии",
             "eventID": 210,
             "startDate": "-771",
             "duration": "1D",
@@ -21830,7 +21830,7 @@
         "id": "recZM1zHaLFcWOORu",
         "createdTime": "2020-12-03T13:28:56.000Z",
         "fields": {
-            "title": "Death of Shallum",
+            "title": "Смерть Шаллума",
             "eventID": 211,
             "startDate": "-771",
             "duration": "1D",
@@ -21872,7 +21872,7 @@
         "id": "recKk6oSdN570sACg",
         "createdTime": "2020-10-30T19:21:47.000Z",
         "fields": {
-            "title": "Reign of Menahem",
+            "title": "Царствование Менахема",
             "eventID": 212,
             "startDate": "-771",
             "duration": "10Y",
@@ -21930,7 +21930,7 @@
         "id": "recJTYIqu2oNs58Lc",
         "createdTime": "2020-12-03T13:28:13.000Z",
         "fields": {
-            "title": "Death of Menahem",
+            "title": "Смерть Менахема",
             "eventID": 213,
             "startDate": "-760",
             "duration": "1D",
@@ -21962,7 +21962,7 @@
         "id": "recQRI9PzXBoW4QVD",
         "createdTime": "2020-10-30T19:21:59.000Z",
         "fields": {
-            "title": "Reign of Pekahiah",
+            "title": "Царствование Пекахии",
             "eventID": 214,
             "startDate": "-760",
             "duration": "2Y",
@@ -22017,7 +22017,7 @@
         "id": "recfHf480bxdzn4Io",
         "createdTime": "2020-12-03T13:34:47.000Z",
         "fields": {
-            "title": "Death of Pekahiah",
+            "title": "Смерть Пекахии",
             "eventID": 215,
             "startDate": "-758",
             "duration": "1D",
@@ -22059,7 +22059,7 @@
         "id": "recuwnodcdBQpgk6J",
         "createdTime": "2020-10-30T19:22:24.000Z",
         "fields": {
-            "title": "Reign of Pekah",
+            "title": "Царствование Пекаха",
             "eventID": 216,
             "startDate": "-758",
             "duration": "20Y",
@@ -22126,7 +22126,7 @@
         "id": "recQ1bj3p4Lj5MYY6",
         "createdTime": "2020-11-30T20:58:43.000Z",
         "fields": {
-            "title": "Prophecies of Isaiah",
+            "title": "Пророчества Исаии",
             "eventID": 217,
             "startDate": "-758",
             "duration": "62Y",
@@ -24547,7 +24547,7 @@
         "id": "rechq7jRwzAypqM7H",
         "createdTime": "2020-12-02T17:23:57.000Z",
         "fields": {
-            "title": "Death of Uzziah",
+            "title": "Смерть Уззии",
             "eventID": 218,
             "startDate": "-757",
             "duration": "1D",
@@ -24583,7 +24583,7 @@
         "id": "recEOMPybxT6g8y8E",
         "createdTime": "2020-10-30T19:44:24.000Z",
         "fields": {
-            "title": "Reign of Jotham",
+            "title": "Царствование Иоафама",
             "eventID": 219,
             "startDate": "-757",
             "duration": "16Y",
@@ -24648,7 +24648,7 @@
         "id": "recOQgYeMRMqQbIMe",
         "createdTime": "2020-11-30T20:59:23.000Z",
         "fields": {
-            "title": "Prophecies of Micah",
+            "title": "Пророчества Михея",
             "eventID": 220,
             "startDate": "-753",
             "duration": "57Y",
@@ -24891,7 +24891,7 @@
         "id": "recglW6zUkkgDVPt9",
         "createdTime": "2020-10-30T19:44:31.000Z",
         "fields": {
-            "title": "Reign of Ahaz",
+            "title": "Царствование Ахаза",
             "eventID": 221,
             "startDate": "-741",
             "duration": "16Y",
@@ -24998,7 +24998,7 @@
         "id": "recbJqPiE3mvFuUvn",
         "createdTime": "2020-12-03T13:38:25.000Z",
         "fields": {
-            "title": "Death of Jotham",
+            "title": "Смерть Иоафама",
             "eventID": 222,
             "startDate": "-741",
             "duration": "1D",
@@ -25034,7 +25034,7 @@
         "id": "recOeT5LUf2J1nFXw",
         "createdTime": "2020-12-03T13:36:43.000Z",
         "fields": {
-            "title": "Death of Pekah",
+            "title": "Смерть Пекаха",
             "eventID": 223,
             "startDate": "-738",
             "duration": "1D",
@@ -25071,7 +25071,7 @@
         "id": "recj8DXN0Leolmr8O",
         "createdTime": "2020-10-30T19:22:45.000Z",
         "fields": {
-            "title": "Reign of Hoshea",
+            "title": "Царствование Хошии",
             "eventID": 224,
             "startDate": "-729",
             "duration": "9Y",
@@ -25124,7 +25124,7 @@
         "id": "recCU4JFzMUcVRqAd",
         "createdTime": "2020-12-03T13:40:38.000Z",
         "fields": {
-            "title": "Death of Ahaz",
+            "title": "Смерть Ахаза",
             "eventID": 225,
             "startDate": "-725",
             "duration": "1D",
@@ -25157,7 +25157,7 @@
         "id": "recRusMYR5At9TlEV",
         "createdTime": "2020-10-30T19:45:58.000Z",
         "fields": {
-            "title": "Reign of Hezekiah",
+            "title": "Царствование Езекии",
             "eventID": 226,
             "startDate": "-725",
             "duration": "29Y",
@@ -25512,7 +25512,7 @@
         "id": "recxfNLfmrK6uzfSb",
         "createdTime": "2020-12-03T13:43:13.000Z",
         "fields": {
-            "title": "Death of Hezekiah",
+            "title": "Смерть Езекии",
             "eventID": 227,
             "startDate": "-696",
             "duration": "1D",
@@ -25544,7 +25544,7 @@
         "id": "rece9FgMugc1bp3tG",
         "createdTime": "2020-10-30T19:46:05.000Z",
         "fields": {
-            "title": "Reign of Manasseh",
+            "title": "Царствование Манассии",
             "eventID": 228,
             "startDate": "-696",
             "duration": "55Y",
@@ -25636,7 +25636,7 @@
         "id": "recylsxpZLWlxVtrU",
         "createdTime": "2020-11-30T21:28:14.000Z",
         "fields": {
-            "title": "Prophecies of Nahum",
+            "title": "Пророчества Наума",
             "eventID": 229,
             "startDate": "-662",
             "duration": "48Y",
@@ -25736,7 +25736,7 @@
         "id": "recqjnBXaOQYKadrc",
         "createdTime": "2020-12-03T13:46:00.000Z",
         "fields": {
-            "title": "Death of Manasseh",
+            "title": "Смерть Манассии",
             "eventID": 230,
             "startDate": "-641",
             "duration": "1D",
@@ -25775,7 +25775,7 @@
         "id": "rec1X3krfmWLAKJXU",
         "createdTime": "2020-10-30T19:46:46.000Z",
         "fields": {
-            "title": "Reign of Amon",
+            "title": "Царствование Амона",
             "eventID": 231,
             "startDate": "-641",
             "duration": "2Y",
@@ -25833,7 +25833,7 @@
         "id": "recHieewSQcszdain",
         "createdTime": "2020-12-03T13:48:07.000Z",
         "fields": {
-            "title": "Death of Amon",
+            "title": "Смерть Амона",
             "eventID": 232,
             "startDate": "-639",
             "duration": "1D",
@@ -25867,7 +25867,7 @@
         "id": "recVf3eQjAq3nk94o",
         "createdTime": "2020-10-30T19:46:53.000Z",
         "fields": {
-            "title": "Reign of Josiah",
+            "title": "Царствование Иосии",
             "eventID": 233,
             "startDate": "-639",
             "duration": "31Y",
@@ -26084,7 +26084,7 @@
         "id": "rec5pDuWtEaOK7ehk",
         "createdTime": "2020-11-30T21:30:54.000Z",
         "fields": {
-            "title": "Prophecies of Jeremiah",
+            "title": "Пророчества Иеремии",
             "eventID": 234,
             "startDate": "-627",
             "duration": "67Y",
@@ -29404,7 +29404,7 @@
         "id": "recUkdsuAuRono8LY",
         "createdTime": "2020-11-30T21:30:13.000Z",
         "fields": {
-            "title": "Prophecies of Zephaniah",
+            "title": "Пророчества Зефании",
             "eventID": 235,
             "startDate": "-609",
             "duration": "1Y",
@@ -29545,7 +29545,7 @@
         "id": "recsdAcHVpiiWFtm0",
         "createdTime": "2020-12-03T13:51:53.000Z",
         "fields": {
-            "title": "Death of Josiah",
+            "title": "Смерть Иосии",
             "eventID": 236,
             "startDate": "-608",
             "duration": "1D",
@@ -29587,7 +29587,7 @@
         "id": "recmY05Xj0sxEcdCh",
         "createdTime": "2020-10-30T19:47:10.000Z",
         "fields": {
-            "title": "Reign of Jehoahaz (Shallum)",
+            "title": "Царствование Иегоахаза (Шаллума)",
             "eventID": 237,
             "startDate": "-608",
             "duration": "3M",
@@ -29643,7 +29643,7 @@
         "id": "reciunQ6bRGaY2gib",
         "createdTime": "2020-10-30T19:47:52.000Z",
         "fields": {
-            "title": "Reign of Jehoiakim",
+            "title": "Царствование Иегоиакима",
             "eventID": 238,
             "startDate": "-608",
             "duration": "11Y",
@@ -29706,7 +29706,7 @@
         "id": "rece1avzrB0YDK1Ln",
         "createdTime": "2020-11-30T21:29:31.000Z",
         "fields": {
-            "title": "Prophecies of Habakkuk",
+            "title": "Пророчества Аввакума",
             "eventID": 239,
             "startDate": "-606",
             "duration": "1Y",
@@ -29810,7 +29810,7 @@
         "id": "rec3iJVpZspQM64qQ",
         "createdTime": "2020-11-30T22:09:24.000Z",
         "fields": {
-            "title": "Prophecies of Daniel",
+            "title": "Пророчества Даниила",
             "eventID": 240,
             "startDate": "-605",
             "duration": "72Y",
@@ -30480,7 +30480,7 @@
         "id": "reczmi6XtMXALtcNn",
         "createdTime": "2020-10-30T20:19:05.000Z",
         "fields": {
-            "title": "Reign of Jeconiah",
+            "title": "Царствование Иеконии",
             "eventID": 241,
             "startDate": "-597",
             "duration": "3M10D",
@@ -30545,7 +30545,7 @@
         "id": "recW2cNLqUyMIV6O7",
         "createdTime": "2020-10-30T19:48:02.000Z",
         "fields": {
-            "title": "Reign of Zedekiah",
+            "title": "Царствование Зедекии",
             "eventID": 242,
             "startDate": "-596",
             "duration": "11Y",
@@ -30610,7 +30610,7 @@
         "id": "recGUuZfUbylFAytG",
         "createdTime": "2020-11-30T22:17:23.000Z",
         "fields": {
-            "title": "Prophecies of Ezekiel",
+            "title": "Пророчества Иезекииля",
             "eventID": 243,
             "startDate": "-592",
             "duration": "23Y",
@@ -32792,7 +32792,7 @@
         "id": "recdiXqPQiDIBRI0Q",
         "createdTime": "2020-11-30T22:19:10.000Z",
         "fields": {
-            "title": "Prophecies of Obadiah",
+            "title": "Пророчества Овадии",
             "eventID": 244,
             "startDate": "-584",
             "duration": "1Y",
@@ -32879,7 +32879,7 @@
         "id": "recQPoA7fH3wJi7v2",
         "createdTime": "2020-11-30T22:19:58.000Z",
         "fields": {
-            "title": "Prophecies of Haggai",
+            "title": "Пророчества Аггея",
             "eventID": 245,
             "startDate": "-519",
             "duration": "1Y",
@@ -33004,7 +33004,7 @@
         "id": "recebNaZjPvbOqk4r",
         "createdTime": "2020-12-01T13:45:07.000Z",
         "fields": {
-            "title": "Prophecies of Zechariah",
+            "title": "Пророчества Захарии",
             "eventID": 246,
             "startDate": "-519",
             "duration": "2Y",
@@ -33486,7 +33486,7 @@
         "id": "recpSNqfLiST1KQqq",
         "createdTime": "2020-12-01T13:50:59.000Z",
         "fields": {
-            "title": "Prophecies of Malachi",
+            "title": "Пророчества Малахии",
             "eventID": 247,
             "startDate": "-440",
             "duration": "1Y",
@@ -33631,7 +33631,7 @@
         "id": "recRd6H7B5gBuTYT9",
         "createdTime": "2021-01-06T20:41:44.000Z",
         "fields": {
-            "title": "Espousal of Mary",
+            "title": "Обручение Марии",
             "eventID": 249,
             "startDate": "-5",
             "duration": "1D",
@@ -33670,7 +33670,7 @@
         "id": "recOtonfrqZVuz2iF",
         "createdTime": "2021-01-06T20:42:35.000Z",
         "fields": {
-            "title": "John's birth predicted",
+            "title": "Предсказание о рождении Иоанна",
             "eventID": 248,
             "startDate": "-5",
             "duration": "1D",
@@ -33750,7 +33750,7 @@
         "id": "recchK9PHoqttFTdX",
         "createdTime": "2021-05-03T20:58:40.000Z",
         "fields": {
-            "title": "An Angel Speaks to Joseph in a Dream",
+            "title": "Ангел говорит с Иосифом во сне",
             "eventID": 253,
             "startDate": "-4",
             "duration": "1D",
@@ -33799,7 +33799,7 @@
         "id": "rec2xII53pVseJCB6",
         "createdTime": "2021-05-03T20:45:28.000Z",
         "fields": {
-            "title": "The Annunciation",
+            "title": "Благовещение",
             "eventID": 250,
             "startDate": "-4",
             "duration": "1D",
@@ -33866,7 +33866,7 @@
         "id": "recsMmYHDdduT021e",
         "createdTime": "2021-05-03T20:49:51.000Z",
         "fields": {
-            "title": "Mary Visits Elizabeth",
+            "title": "Мария посещает Елисавету",
             "eventID": 251,
             "startDate": "-4",
             "duration": "1D",
@@ -33925,7 +33925,7 @@
         "id": "recp7RblvtGupJInu",
         "createdTime": "2021-05-03T20:52:38.000Z",
         "fields": {
-            "title": "Birth of John the Baptist",
+            "title": "Рождение Иоанна Крестителя",
             "eventID": 252,
             "startDate": "-4",
             "duration": "1D",
@@ -33992,7 +33992,7 @@
         "id": "rec2fX249sj1mmGFr",
         "createdTime": "2021-05-06T20:37:21.000Z",
         "fields": {
-            "title": "Wise Men Visit Herod",
+            "title": "Мудрецы приходят к Ироду",
             "eventID": 255,
             "startDate": "-3",
             "duration": "1D",
@@ -34044,7 +34044,7 @@
         "id": "recVRh2awW5WGpXK4",
         "createdTime": "2021-05-06T20:42:33.000Z",
         "fields": {
-            "title": "Wise Men Visit Jesus",
+            "title": "Мудрецы приходят к Иисусу",
             "eventID": 256,
             "startDate": "-3",
             "duration": "1D",
@@ -34077,7 +34077,7 @@
         "id": "recHWkX7SvgnBZiuD",
         "createdTime": "2021-05-06T20:46:37.000Z",
         "fields": {
-            "title": "Joseph and Mary Flee to Egypt",
+            "title": "Иосиф и Мария бегут в Египет",
             "eventID": 257,
             "startDate": "-3",
             "duration": "1D",
@@ -34120,7 +34120,7 @@
         "id": "rec78vW2GDruKkctf",
         "createdTime": "2021-05-06T21:00:26.000Z",
         "fields": {
-            "title": "Herod slays male children",
+            "title": "Ирод убивает мальчиков",
             "eventID": 258,
             "startDate": "-3",
             "duration": "1D",
@@ -34158,7 +34158,7 @@
         "id": "recQdRNODeVwWG5Qx",
         "createdTime": "2021-05-06T21:10:42.000Z",
         "fields": {
-            "title": "Joseph and Mary return from Egypt",
+            "title": "Иосиф и Мария возвращаются из Египта",
             "eventID": 260,
             "startDate": "-3",
             "duration": "1D",
@@ -34204,7 +34204,7 @@
         "id": "rec40p7ak4u60WdPB",
         "createdTime": "2021-05-06T21:17:19.000Z",
         "fields": {
-            "title": "Joseph and Mary return to Nazareth",
+            "title": "Иосиф и Мария возвращаются в Назарет",
             "eventID": 262,
             "startDate": "-3",
             "duration": "1D",
@@ -34249,7 +34249,7 @@
         "id": "recg5KKSE8un6XLe6",
         "createdTime": "2021-05-06T20:32:26.000Z",
         "fields": {
-            "title": "Birth of Jesus",
+            "title": "Рождение Иисуса",
             "eventID": 254,
             "startDate": "-3",
             "duration": "1D",
@@ -34322,7 +34322,7 @@
         "id": "recVUI3XqN3CdNF1k",
         "createdTime": "2021-05-06T21:04:59.000Z",
         "fields": {
-            "title": "Jesus Circumcised",
+            "title": "Обрезание Иисуса",
             "eventID": 259,
             "startDate": "-3",
             "duration": "1D",
@@ -34350,7 +34350,7 @@
         "id": "recISCjAW413V6T1j",
         "createdTime": "2021-05-06T21:14:05.000Z",
         "fields": {
-            "title": "Temple Presentation of Jesus",
+            "title": "Принесение Иисуса в храм",
             "eventID": 261,
             "startDate": "-3",
             "duration": "1D",
@@ -34425,7 +34425,7 @@
         "id": "recHiT0IbNNmDry0s",
         "createdTime": "2021-05-06T21:19:24.000Z",
         "fields": {
-            "title": "Childhood of Jesus",
+            "title": "Детство Иисуса",
             "eventID": 263,
             "startDate": "-3",
             "duration": "1D",
@@ -34456,7 +34456,7 @@
         "id": "rec8FDMhG6menTpse",
         "createdTime": "2021-05-07T21:01:28.000Z",
         "fields": {
-            "title": "Jesus as a child in the Temple",
+            "title": "Отрок Иисус в храме",
             "eventID": 264,
             "startDate": "9",
             "duration": "1D",
@@ -34504,7 +34504,7 @@
         "id": "rec8aq3QrGCer9RqY",
         "createdTime": "2021-05-07T21:03:23.000Z",
         "fields": {
-            "title": "Jesus Growing Up",
+            "title": "Иисус взрослеет",
             "eventID": 265,
             "startDate": "9",
             "duration": "17Y",
@@ -34540,7 +34540,7 @@
         "id": "recW9F8RuUqf5HZkd",
         "createdTime": "2021-05-20T16:16:27.000Z",
         "fields": {
-            "title": "John the Baptist Begins Ministry",
+            "title": "Начало служения Иоанна Крестителя",
             "eventID": 266,
             "startDate": "26",
             "duration": "1D",
@@ -34662,7 +34662,7 @@
         "id": "rec8LSQHQdcYfC9La",
         "createdTime": "2021-05-20T16:25:11.000Z",
         "fields": {
-            "title": "John Baptizes Jesus",
+            "title": "Иоанн крестит Иисуса",
             "eventID": 267,
             "startDate": "26",
             "duration": "1D",
@@ -34724,7 +34724,7 @@
         "id": "rec7GKv3V8PLB1Wk1",
         "createdTime": "2021-05-20T16:29:19.000Z",
         "fields": {
-            "title": "Temptations of Jesus",
+            "title": "Искушения Иисуса",
             "eventID": 268,
             "startDate": "26",
             "duration": "1D",
@@ -34808,7 +34808,7 @@
         "id": "recThval8jPdpjMQd",
         "createdTime": "2021-07-06T13:03:36.000Z",
         "fields": {
-            "title": "Jesus Leaves Judea toward Galilee",
+            "title": "Иисус уходит из Иудеи в Галилею",
             "eventID": 277,
             "startDate": "27",
             "duration": "1D",
@@ -34863,7 +34863,7 @@
         "id": "recokV9koCd9sHkZo",
         "createdTime": "2021-07-07T18:43:47.000Z",
         "fields": {
-            "title": "Jesus visits Galilee",
+            "title": "Иисус посещает Галилею",
             "eventID": 279,
             "startDate": "27",
             "duration": "1D",
@@ -34939,7 +34939,7 @@
         "id": "recfKYBkGyK1iVyQ7",
         "createdTime": "2021-07-07T18:50:17.000Z",
         "fields": {
-            "title": "Jesus in Capernaum",
+            "title": "Иисус в Капернауме",
             "eventID": 281,
             "startDate": "27",
             "duration": "1D",
@@ -34992,7 +34992,7 @@
         "id": "recYIGeTJrnJFAHyB",
         "createdTime": "2021-07-07T18:55:23.000Z",
         "fields": {
-            "title": "Fishers of Men",
+            "title": "Ловцы людей",
             "eventID": 282,
             "startDate": "27",
             "duration": "1D",
@@ -35075,7 +35075,7 @@
         "id": "reczf8H4EoM3gfimU",
         "createdTime": "2021-07-07T19:24:56.000Z",
         "fields": {
-            "title": "Peter's Mother-in-law and Others Healed",
+            "title": "Исцеление тещи Петра и других больных",
             "eventID": 284,
             "startDate": "27",
             "duration": "1D",
@@ -35136,7 +35136,7 @@
         "id": "recbsEPvWlO2Ajcfo",
         "createdTime": "2021-07-06T12:54:45.000Z",
         "fields": {
-            "title": "John the Baptist Imprisoned",
+            "title": "Заключение Иоанна Крестителя в темницу",
             "eventID": 276,
             "startDate": "27",
             "duration": "1D",
@@ -35201,7 +35201,7 @@
         "id": "recVzgELtu6c6u0JJ",
         "createdTime": "2021-07-07T19:05:48.000Z",
         "fields": {
-            "title": "The Demoniac",
+            "title": "Одержимый",
             "eventID": 283,
             "startDate": "27",
             "duration": "1D",
@@ -35256,7 +35256,7 @@
         "id": "recDZ5yPUfsW2mQCB",
         "createdTime": "2021-07-07T18:48:02.000Z",
         "fields": {
-            "title": "Jesus Rejected at Nazareth",
+            "title": "Иисуса отвергают в Назарете",
             "eventID": 280,
             "startDate": "27",
             "duration": "1D",
@@ -35315,7 +35315,7 @@
         "id": "rec51NMfUoy8EBm5D",
         "createdTime": "2021-05-20T16:32:43.000Z",
         "fields": {
-            "title": "John's Witness",
+            "title": "Свидетельство Иоанна",
             "eventID": 269,
             "startDate": "27",
             "duration": "1D",
@@ -35385,7 +35385,7 @@
         "id": "rec2rWYKV739WLO4b",
         "createdTime": "2021-05-20T16:39:47.000Z",
         "fields": {
-            "title": "First Disciples Gathered",
+            "title": "Призвание первых учеников",
             "eventID": 270,
             "startDate": "27",
             "duration": "1D",
@@ -35474,7 +35474,7 @@
         "id": "recamPG0iyTXyCMRx",
         "createdTime": "2021-05-20T16:43:16.000Z",
         "fields": {
-            "title": "Water to Wine",
+            "title": "Превращение воды в вино",
             "eventID": 271,
             "startDate": "27",
             "duration": "1D",
@@ -35526,7 +35526,7 @@
         "id": "recBwb7o0eXRqj1Oa",
         "createdTime": "2021-05-20T16:45:54.000Z",
         "fields": {
-            "title": "Visiting Capernaum",
+            "title": "Посещение Капернаума",
             "eventID": 272,
             "startDate": "27",
             "duration": "1D",
@@ -35557,7 +35557,7 @@
         "id": "recajWYSuk71jMpgi",
         "createdTime": "2021-07-06T12:44:50.000Z",
         "fields": {
-            "title": "First Passover and Temple Cleansing",
+            "title": "Первая Пасха и очищение храма",
             "eventID": 273,
             "startDate": "27",
             "duration": "1D",
@@ -35611,7 +35611,7 @@
         "id": "recqe4jV2tmZC9XuG",
         "createdTime": "2021-07-06T12:48:45.000Z",
         "fields": {
-            "title": "Jesus and Nicodemus",
+            "title": "Иисус и Никодим",
             "eventID": 274,
             "startDate": "27",
             "duration": "1D",
@@ -35685,7 +35685,7 @@
         "id": "recj0lpW2pEiRfASU",
         "createdTime": "2021-07-06T12:50:32.000Z",
         "fields": {
-            "title": "John the Baptist Witnesses",
+            "title": "Свидетельство Иоанна Крестителя",
             "eventID": 275,
             "startDate": "27",
             "duration": "1D",
@@ -35752,7 +35752,7 @@
         "id": "recZVzEsSsBBuv6XX",
         "createdTime": "2021-07-06T13:06:07.000Z",
         "fields": {
-            "title": "The Samaritan Woman",
+            "title": "Самарянка",
             "eventID": 278,
             "startDate": "27",
             "duration": "1D",
@@ -35848,7 +35848,7 @@
         "id": "rec5EydSXHdbLbzk1",
         "createdTime": "2021-07-09T20:35:47.000Z",
         "fields": {
-            "title": "Sermon on the Mount",
+            "title": "Нагорная проповедь",
             "eventID": 296,
             "startDate": "28",
             "duration": "1D",
@@ -36054,7 +36054,7 @@
         "id": "recrx5gqQTez5Oz5h",
         "createdTime": "2021-07-07T20:00:54.000Z",
         "fields": {
-            "title": "Healing the Leper",
+            "title": "Исцеление прокаженного",
             "eventID": 286,
             "startDate": "28",
             "duration": "1D",
@@ -36103,7 +36103,7 @@
         "id": "rec6mNLyG5AVN4X1b",
         "createdTime": "2021-07-09T20:39:57.000Z",
         "fields": {
-            "title": "Healing Centurion's Servant",
+            "title": "Исцеление слуги сотника",
             "eventID": 297,
             "startDate": "28",
             "duration": "1D",
@@ -36168,7 +36168,7 @@
         "id": "recY3vd5gVnwqoRV1",
         "createdTime": "2022-03-15T20:11:03.000Z",
         "fields": {
-            "title": "Gadarene Demoniacs",
+            "title": "Одержимые в стране Гадаринской",
             "eventID": 387,
             "startDate": "28",
             "duration": "1D",
@@ -36263,7 +36263,7 @@
         "id": "rec9Ni8NXcob4ou2m",
         "createdTime": "2021-07-07T20:04:21.000Z",
         "fields": {
-            "title": "Healing the Man with Palsy",
+            "title": "Исцеление парализованного",
             "eventID": 287,
             "startDate": "28",
             "duration": "1D",
@@ -36348,7 +36348,7 @@
         "id": "recbiDrbxO70fDsta",
         "createdTime": "2021-07-07T20:14:55.000Z",
         "fields": {
-            "title": "Jesus Calls Matthew",
+            "title": "Иисус призывает Матфея",
             "eventID": 288,
             "startDate": "28",
             "duration": "1D",
@@ -36405,7 +36405,7 @@
         "id": "recbt0ME8XMDoNbVc",
         "createdTime": "2021-07-07T20:23:11.000Z",
         "fields": {
-            "title": "Fasting Question",
+            "title": "Вопрос о посте",
             "eventID": 289,
             "startDate": "28",
             "duration": "1D",
@@ -36450,7 +36450,7 @@
         "id": "rec4P9y8WdotpjMm9",
         "createdTime": "2021-07-07T20:28:41.000Z",
         "fields": {
-            "title": "Parable of the Winseskins",
+            "title": "Притча о винных мехах",
             "eventID": 290,
             "startDate": "28",
             "duration": "1D",
@@ -36485,7 +36485,7 @@
         "id": "recMTSIklCghjlACt",
         "createdTime": "2022-03-15T20:48:23.000Z",
         "fields": {
-            "title": "Capernaum Miracles",
+            "title": "Чудеса в Капернауме",
             "eventID": 388,
             "startDate": "28",
             "duration": "1D",
@@ -36585,7 +36585,7 @@
         "id": "recSpTfIckUAeEOLd",
         "createdTime": "2021-07-09T20:26:40.000Z",
         "fields": {
-            "title": "Apostles Chosen",
+            "title": "Избрание апостолов",
             "eventID": 295,
             "startDate": "28",
             "duration": "1D",
@@ -36684,7 +36684,7 @@
         "id": "recdgE4vWpwc2fVpK",
         "createdTime": "2021-07-09T20:56:47.000Z",
         "fields": {
-            "title": "Jesus' Message on John the Baptist",
+            "title": "Слова Иисуса об Иоанне Крестителе",
             "eventID": 299,
             "startDate": "28",
             "duration": "1D",
@@ -36777,7 +36777,7 @@
         "id": "recYaZ1gwefzzNB1V",
         "createdTime": "2021-07-09T21:02:28.000Z",
         "fields": {
-            "title": "Woe to Chorazin and Bethsaida",
+            "title": "Горе Хоразину и Вифсаиде",
             "eventID": 300,
             "startDate": "28",
             "duration": "1D",
@@ -36833,7 +36833,7 @@
         "id": "recDFt0ANS33dAxri",
         "createdTime": "2021-07-09T20:16:58.000Z",
         "fields": {
-            "title": "Corn on the Sabbath",
+            "title": "Колосья в субботу",
             "eventID": 292,
             "startDate": "28",
             "duration": "1D",
@@ -36897,7 +36897,7 @@
         "id": "reciGxBNHjPZwHKvO",
         "createdTime": "2021-07-09T20:19:49.000Z",
         "fields": {
-            "title": "Healing a Withered Hand",
+            "title": "Исцеление иссохшей руки",
             "eventID": 293,
             "startDate": "28",
             "duration": "1D",
@@ -36949,7 +36949,7 @@
         "id": "recpYSwD914PD9tHU",
         "createdTime": "2021-07-09T20:22:40.000Z",
         "fields": {
-            "title": "Healing Multitudes",
+            "title": "Исцеление множества людей",
             "eventID": 294,
             "startDate": "28",
             "duration": "1D",
@@ -37016,7 +37016,7 @@
         "id": "recqkOAX88FDIN0ee",
         "createdTime": "2021-07-09T21:14:48.000Z",
         "fields": {
-            "title": "Blind and Dumb Demoniac and Following Discourse",
+            "title": "Слепой и немой одержимый и последующая беседа",
             "eventID": 303,
             "startDate": "28",
             "duration": "1D",
@@ -37152,7 +37152,7 @@
         "id": "rec7WzLFXKdweuzOD",
         "createdTime": "2022-03-15T19:41:03.000Z",
         "fields": {
-            "title": "Seaside Parables and Miracle",
+            "title": "Притчи у моря и чудо",
             "eventID": 386,
             "startDate": "28",
             "duration": "1D",
@@ -37339,7 +37339,7 @@
         "id": "rechbRJbRUie1YGOk",
         "createdTime": "2021-07-07T19:32:12.000Z",
         "fields": {
-            "title": "Jesus' 1st Tour of Galilee",
+            "title": "Первое путешествие Иисуса по Галилее",
             "eventID": 285,
             "startDate": "28",
             "duration": "1D",
@@ -37393,7 +37393,7 @@
         "id": "recsTeovHSah64TzF",
         "createdTime": "2021-07-09T20:42:20.000Z",
         "fields": {
-            "title": "Widow's Son Resurrected",
+            "title": "Воскрешение сына вдовы",
             "eventID": 298,
             "startDate": "28",
             "duration": "1D",
@@ -37435,7 +37435,7 @@
         "id": "recXZv0xfad7smkqB",
         "createdTime": "2021-07-09T21:10:40.000Z",
         "fields": {
-            "title": "Anointed by a Sinner Woman",
+            "title": "Грешница помазывает Иисуса",
             "eventID": 301,
             "startDate": "28",
             "duration": "1D",
@@ -37486,7 +37486,7 @@
         "id": "recgL37NW080FcKh8",
         "createdTime": "2021-07-09T21:12:40.000Z",
         "fields": {
-            "title": "Jesus' 2nd Tour of Galilee",
+            "title": "Второе путешествие Иисуса по Галилее",
             "eventID": 302,
             "startDate": "28",
             "duration": "1D",
@@ -37527,7 +37527,7 @@
         "id": "recGpBzggp7LyILNR",
         "createdTime": "2021-07-09T20:15:09.000Z",
         "fields": {
-            "title": "Bethesda pool healing",
+            "title": "Исцеление у купальни Вифезда",
             "eventID": 291,
             "startDate": "28",
             "duration": "1D",
@@ -37645,7 +37645,7 @@
         "id": "rec6tRRdOlOUY9UNN",
         "createdTime": "2022-03-15T21:19:34.000Z",
         "fields": {
-            "title": "3rd Tour of Galilee",
+            "title": "Третье путешествие по Галилее",
             "eventID": 390,
             "startDate": "29",
             "duration": "1D",
@@ -37764,7 +37764,7 @@
         "id": "recnCLTHvWRdrFwVY",
         "createdTime": "2022-03-15T20:55:08.000Z",
         "fields": {
-            "title": "2nd Rejection at Nazareth",
+            "title": "Иисуса вторично отвергают в Назарете",
             "eventID": 389,
             "startDate": "29",
             "duration": "1D",
@@ -37817,7 +37817,7 @@
         "id": "rec5E1T7Mq1psBubn",
         "createdTime": "2022-03-15T21:23:51.000Z",
         "fields": {
-            "title": "John Beheaded",
+            "title": "Обезглавливание Иоанна",
             "eventID": 391,
             "startDate": "29",
             "duration": "1D",
@@ -37883,7 +37883,7 @@
         "id": "rec8AUk5qsGus2shA",
         "createdTime": "2023-01-16T14:59:32.000Z",
         "fields": {
-            "title": "Feeding of Five Thousand",
+            "title": "Насыщение пяти тысяч",
             "eventID": 393,
             "startDate": "29",
             "duration": "1D",
@@ -37981,7 +37981,7 @@
         "id": "recQ8WbFKwtwzK9Xm",
         "createdTime": "2023-01-16T15:08:51.000Z",
         "fields": {
-            "title": "Jesus Walks on Water",
+            "title": "Иисус идет по воде",
             "eventID": 394,
             "startDate": "29",
             "duration": "1D",
@@ -38056,7 +38056,7 @@
         "id": "recXbkZXIXcuKVF6d",
         "createdTime": "2023-01-16T15:10:53.000Z",
         "fields": {
-            "title": "Healing in Gennesaret",
+            "title": "Исцеления в Геннисарете",
             "eventID": 396,
             "startDate": "29",
             "duration": "1D",
@@ -38094,7 +38094,7 @@
         "id": "recMCgwIq1sw9Q779",
         "createdTime": "2023-01-16T19:57:06.000Z",
         "fields": {
-            "title": "Bread of Life Sermon",
+            "title": "Проповедь о хлебе жизни",
             "eventID": 397,
             "startDate": "29",
             "duration": "1D",
@@ -38221,7 +38221,7 @@
         "id": "recvfB75N6vrQwhWW",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "The Holy Spirit is promised",
+            "title": "Обещание Святого Духа",
             "eventID": 304,
             "startDate": "0030-05-01",
             "duration": "1D",
@@ -38263,7 +38263,7 @@
         "id": "rec06pcAZBChUBKxF",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Jesus ascends to Heaven",
+            "title": "Вознесение Иисуса на небо",
             "eventID": 305,
             "startDate": "0030-05-01",
             "duration": "1D",
@@ -38312,7 +38312,7 @@
         "id": "reczDqE366xgbgv2C",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Matthias replaces Judas",
+            "title": "Избрание Матфия вместо Иуды",
             "eventID": 306,
             "startDate": "0030-05-01",
             "duration": "1D",
@@ -38404,7 +38404,7 @@
         "id": "recIu7xhASS4Ufyfd",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "The Holy Spirit comes",
+            "title": "Сошествие Святого Духа",
             "eventID": 307,
             "startDate": "0030-05-02",
             "duration": "1D",
@@ -38466,7 +38466,7 @@
         "id": "recQoK9KFveLh556S",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Peter preaches at Pentecost",
+            "title": "Проповедь Петра в день Пятидесятницы",
             "eventID": 308,
             "startDate": "0030-05-02",
             "duration": "1D",
@@ -38561,7 +38561,7 @@
         "id": "recVrh6Nbm3PruADf",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "The church grows",
+            "title": "Рост церкви",
             "eventID": 309,
             "startDate": "0030",
             "duration": "1D",
@@ -38595,7 +38595,7 @@
         "id": "recLnDbrahKzEue0K",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Lame man healed",
+            "title": "Исцеление хромого",
             "eventID": 310,
             "startDate": "0030",
             "duration": "1D",
@@ -38650,7 +38650,7 @@
         "id": "reciu7dT92C4dTrfl",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Peter preaches in Solomon's Portico",
+            "title": "Петр проповедует в притворе Соломона",
             "eventID": 311,
             "startDate": "0030",
             "duration": "1D",
@@ -38724,7 +38724,7 @@
         "id": "rech8qvzNnkDTqCi3",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Peter and John's Trial",
+            "title": "Суд над Петром и Иоанном",
             "eventID": 312,
             "startDate": "0030",
             "duration": "1D",
@@ -38802,7 +38802,7 @@
         "id": "recNQxwdQFjZidQTP",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Believers pray for boldness",
+            "title": "Верующие молятся о смелости",
             "eventID": 313,
             "startDate": "0030",
             "duration": "1D",
@@ -38852,7 +38852,7 @@
         "id": "rec5Y0EXegwQ5m9mX",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Believers share all things",
+            "title": "У верующих все общее",
             "eventID": 314,
             "startDate": "0030",
             "duration": "1D",
@@ -38892,7 +38892,7 @@
         "id": "recnjhZVhcbtc7WL0",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Ananias and Sapphira lie to God",
+            "title": "Анания и Сапфира лгут Богу",
             "eventID": 315,
             "startDate": "0030",
             "duration": "1D",
@@ -38949,7 +38949,7 @@
         "id": "rectkWZqlKG1cfOQT",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Apostles work signs and wonders in Solomon's Portico",
+            "title": "Апостолы совершают знамения и чудеса в притворе Соломона",
             "eventID": 316,
             "startDate": "0030",
             "duration": "1D",
@@ -38994,7 +38994,7 @@
         "id": "recCcRDJtUxaIqXnD",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Apostles arrested, put on trial",
+            "title": "Арест и суд над апостолами",
             "eventID": 317,
             "startDate": "0030",
             "duration": "1D",
@@ -39055,7 +39055,7 @@
         "id": "rec1qE6wAe0XINRoV",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Gamaliel advises the council and Apostles freed",
+            "title": "По совету Гамалиила апостолов отпускают",
             "eventID": 318,
             "startDate": "0030",
             "duration": "1D",
@@ -39102,7 +39102,7 @@
         "id": "recXUpfeHouc4qLEl",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Seven chosen to serve",
+            "title": "Избрание семи для служения",
             "eventID": 319,
             "startDate": "0030",
             "duration": "1D",
@@ -39163,7 +39163,7 @@
         "id": "reclAFi4IpJvlWCDp",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Stephen is seized",
+            "title": "Арест Стефана",
             "eventID": 320,
             "startDate": "0030",
             "duration": "1D",
@@ -39211,7 +39211,7 @@
         "id": "recNZVX1qwBc7F9AU",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Stephen addresses the council",
+            "title": "Речь Стефана перед советом",
             "eventID": 321,
             "startDate": "0030",
             "duration": "1D",
@@ -39368,7 +39368,7 @@
         "id": "recgcZKRVZDvMUMOa",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Stephen is stoned",
+            "title": "Стефана побивают камнями",
             "eventID": 322,
             "startDate": "0031",
             "duration": "1D",
@@ -39414,7 +39414,7 @@
         "id": "recVjdJplfI1wSxYk",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Saul persecutes the church",
+            "title": "Саул преследует церковь",
             "eventID": 323,
             "startDate": "0031",
             "duration": "1D",
@@ -39455,7 +39455,7 @@
         "id": "recP6mZs3oSlZdrT0",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Philip preaches in Samaria",
+            "title": "Филипп проповедует в Самарии",
             "eventID": 324,
             "startDate": "0031",
             "duration": "1D",
@@ -39543,7 +39543,7 @@
         "id": "recvI0SgATGCasGsV",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Conversion of Ethiopian Eunuch",
+            "title": "Обращение эфиопского евнуха",
             "eventID": 325,
             "startDate": "0032",
             "duration": "1D",
@@ -39616,7 +39616,7 @@
         "id": "recCz7opcoITkiZiq",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Saul is converted",
+            "title": "Обращение Саула",
             "eventID": 326,
             "startDate": "0032",
             "duration": "1D",
@@ -39699,7 +39699,7 @@
         "id": "reczeOH6wbjkZHP1w",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Saul proclaims Jesus",
+            "title": "Саул проповедует Иисуса",
             "eventID": 327,
             "startDate": "0038",
             "duration": "1D",
@@ -39768,7 +39768,7 @@
         "id": "recxH9n2Xk1PM6DvB",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Peter heals Aeneas and Dorcas",
+            "title": "Петр исцеляет Энея и воскрешает Доркас",
             "eventID": 328,
             "startDate": "0038",
             "duration": "1D",
@@ -39838,7 +39838,7 @@
         "id": "rec4fFrtrUuDVkTNK",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Peter meets Cornelius",
+            "title": "Встреча Петра с Корнелием",
             "eventID": 329,
             "startDate": "0038",
             "duration": "1D",
@@ -39948,7 +39948,7 @@
         "id": "recCef9mlyuV3XWd3",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Peter preaches to gentiles in Caesarea",
+            "title": "Петр проповедует язычникам в Цезарии",
             "eventID": 330,
             "startDate": "0038",
             "duration": "1D",
@@ -40018,7 +40018,7 @@
         "id": "recNnOBWct1TV6CUZ",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Peter defends Gentile salvation",
+            "title": "Петр отстаивает спасение язычников",
             "eventID": 331,
             "startDate": "0038",
             "duration": "1D",
@@ -40087,7 +40087,7 @@
         "id": "recn2U67FPmywxqcb",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Disciples first called Christians",
+            "title": "Учеников впервые называют христианами",
             "eventID": 332,
             "startDate": "0040",
             "duration": "1D",
@@ -40160,7 +40160,7 @@
         "id": "recCCk6aW2ZbOCRTd",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Herod kills James",
+            "title": "Ирод убивает Иакова",
             "eventID": 333,
             "startDate": "0040",
             "duration": "1D",
@@ -40195,7 +40195,7 @@
         "id": "recDiHn0k1yUMCdjc",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Herod imprisons Peter",
+            "title": "Ирод заключает Петра в темницу",
             "eventID": 334,
             "startDate": "0040",
             "duration": "1D",
@@ -40231,7 +40231,7 @@
         "id": "recMhkv38hrlSmT3K",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "An angel rescues Peter from prison",
+            "title": "Ангел освобождает Петра из темницы",
             "eventID": 335,
             "startDate": "0040",
             "duration": "1D",
@@ -40299,7 +40299,7 @@
         "id": "recTAdkQX4sglPtLl",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Herod dies",
+            "title": "Смерть Ирода",
             "eventID": 336,
             "startDate": "0045",
             "duration": "1D",
@@ -40341,7 +40341,7 @@
         "id": "recJl6YAS1kSQ6t8W",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "First missionary journey begins",
+            "title": "Начало первого миссионерского путешествия",
             "eventID": 337,
             "startDate": "0045-04-01",
             "duration": "1D",
@@ -40403,7 +40403,7 @@
         "id": "recUWXmZlrKxIx99u",
         "createdTime": "2020-08-28T19:52:59.000Z",
         "fields": {
-            "title": "First Missionary Journey",
+            "title": "Первое миссионерское путешествие",
             "eventID": 338,
             "startDate": "0045",
             "duration": "1Y",
@@ -40650,7 +40650,7 @@
         "id": "recJeAtSLg0KP2loe",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Barnabas and Saul go to Cyprus",
+            "title": "Варнава и Саул отправляются на Кипр",
             "eventID": 339,
             "startDate": "0045-04-01",
             "duration": "1D",
@@ -40718,7 +40718,7 @@
         "id": "recGlchVqaW39mkY0",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Mission to Antioch in Pisidia",
+            "title": "Проповедь в Антиохии Писидийской",
             "eventID": 340,
             "startDate": "0045-07-01",
             "duration": "3M",
@@ -40853,7 +40853,7 @@
         "id": "receeGDZ90DJxYxnX",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Mission to Iconium",
+            "title": "Проповедь в Иконии",
             "eventID": 341,
             "startDate": "0046-01-01",
             "duration": "5M",
@@ -40895,7 +40895,7 @@
         "id": "recrre0r2IHdN3Y7Z",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Mission to Lystra and Derbe",
+            "title": "Проповедь в Листре и Дервии",
             "eventID": 342,
             "startDate": "0046-03-01",
             "duration": "4M",
@@ -40963,7 +40963,7 @@
         "id": "reckt5soySSqCZnoa",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Return to Antioch in Syria",
+            "title": "Возвращение в Антиохию Сирийскую",
             "eventID": 343,
             "startDate": "0046-08-01",
             "duration": "1D",
@@ -41025,7 +41025,7 @@
         "id": "recwmsQ1HEDGztu9O",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Jerusalem Council",
+            "title": "Совет в Иерусалиме",
             "eventID": 344,
             "startDate": "0046",
             "duration": "1D",
@@ -41146,7 +41146,7 @@
         "id": "reciR4wcxOAcLxak0",
         "createdTime": "2020-08-28T19:59:16.000Z",
         "fields": {
-            "title": "Second Missionary Journey",
+            "title": "Второе миссионерское путешествие",
             "eventID": 345,
             "startDate": "0046",
             "duration": "3Y",
@@ -41520,7 +41520,7 @@
         "id": "recW2x0namY3sL2iX",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul and Barnabas part ways",
+            "title": "Павел и Варнава расстаются",
             "eventID": 346,
             "startDate": "0047",
             "duration": "1D",
@@ -41576,7 +41576,7 @@
         "id": "reco0fEiYQ6hKFYc5",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul Writes Galatians",
+            "title": "Павел пишет Послание к Галатам",
             "eventID": 347,
             "startDate": "0049-10-01",
             "duration": "1D",
@@ -41606,7 +41606,7 @@
         "id": "recsnRcoxqD4pQGHp",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Second Missionary Journey begins",
+            "title": "Начало второго миссионерского путешествия",
             "eventID": 348,
             "startDate": "0047-04-01",
             "duration": "1M",
@@ -41650,7 +41650,7 @@
         "id": "recinOtqH81aspLoO",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Timothy Joins Paul and Silas",
+            "title": "Тимофей присоединяется к Павлу и Силе",
             "eventID": 349,
             "startDate": "0047-05-01",
             "duration": "1M",
@@ -41699,7 +41699,7 @@
         "id": "recayBHkzCbMe6dnD",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Mission to Phrygia, Galatia and Asia",
+            "title": "Проповедь во Фригии, Галатии и Азии",
             "eventID": 350,
             "startDate": "0047-06-01",
             "duration": "1M",
@@ -41752,7 +41752,7 @@
         "id": "recmIpAsHFs5pOzZ6",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Call to Macedonia",
+            "title": "Призыв в Македонию",
             "eventID": 351,
             "startDate": "0047-07-01",
             "duration": "4M",
@@ -41806,7 +41806,7 @@
         "id": "reczE4p2AzSrs4ppP",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Lydia's Conversion",
+            "title": "Обращение Лидии",
             "eventID": 352,
             "startDate": "0047",
             "duration": "1D",
@@ -41853,7 +41853,7 @@
         "id": "rec1Olk9cxeWoT5Jl",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul casts demon out of soothsayer",
+            "title": "Павел изгоняет духа из прорицательницы",
             "eventID": 353,
             "startDate": "0047",
             "duration": "1D",
@@ -41895,7 +41895,7 @@
         "id": "recVY5whVRxmh37rH",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul and Silas imprisoned",
+            "title": "Павла и Силу заключают в темницу",
             "eventID": 354,
             "startDate": "0047",
             "duration": "1D",
@@ -41955,7 +41955,7 @@
         "id": "recX4DzqXgIe0R2T4",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Philippian jailer converted",
+            "title": "Обращение тюремщика в Филиппах",
             "eventID": 355,
             "startDate": "0047",
             "duration": "1D",
@@ -42007,7 +42007,7 @@
         "id": "rec611BDzVM1WOUa5",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul and Silas released",
+            "title": "Освобождение Павла и Силы",
             "eventID": 356,
             "startDate": "0047",
             "duration": "1D",
@@ -42050,7 +42050,7 @@
         "id": "recrnXnFkh9CGTgkn",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Uproar in Thessalonica",
+            "title": "Волнение в Фессалонике",
             "eventID": 357,
             "startDate": "0048-01-01",
             "duration": "3M",
@@ -42107,7 +42107,7 @@
         "id": "recF289Cj0XMYVOmr",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Mission to Berea",
+            "title": "Проповедь в Верии",
             "eventID": 358,
             "startDate": "0048-02-01",
             "duration": "1M",
@@ -42164,7 +42164,7 @@
         "id": "reclKAhjHwMnSyOB2",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul preaches in Athens",
+            "title": "Павел проповедует в Афинах",
             "eventID": 359,
             "startDate": "0048-02-01",
             "duration": "1D",
@@ -42237,7 +42237,7 @@
         "id": "recZLqdKx9mrT0bCv",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Mission to Corinth, 1&2 Thess Written",
+            "title": "Проповедь в Коринфе и написание двух посланий к Фессалоникийцам",
             "eventID": 360,
             "startDate": "0049-03-01",
             "duration": "19M",
@@ -42326,7 +42326,7 @@
         "id": "recxAgEs5O3piUpAG",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Return from Second Missionary Journey",
+            "title": "Возвращение из второго миссионерского путешествия",
             "eventID": 361,
             "startDate": "0050-09-01",
             "duration": "1M",
@@ -42386,7 +42386,7 @@
         "id": "receG7A0Y0VjWPff1",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Third Missionary Journey Begins",
+            "title": "Начало третьего миссионерского путешествия",
             "eventID": 362,
             "startDate": "0050-04-01",
             "duration": "4M",
@@ -42438,7 +42438,7 @@
         "id": "rec4bAiAcAOo9mPwO",
         "createdTime": "2020-08-28T20:02:50.000Z",
         "fields": {
-            "title": "Third Missionary Journey",
+            "title": "Третье миссионерское путешествие",
             "eventID": 363,
             "startDate": "0050",
             "duration": "4Y",
@@ -42632,7 +42632,7 @@
         "id": "rec2buqN0Q38Yuqme",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Mission to Ephesus/1 Cor Written",
+            "title": "Проповедь в Эфесе и написание Первого послания к Коринфянам",
             "eventID": 364,
             "startDate": "0053-09-01",
             "duration": "2.5Y",
@@ -42728,7 +42728,7 @@
         "id": "recl2rPfuRl5ZYiYP",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Riot in Ephesus",
+            "title": "Мятеж в Эфесе",
             "eventID": 365,
             "startDate": "0053-05-01",
             "duration": "1D",
@@ -42803,7 +42803,7 @@
         "id": "recGXoNtdiKu28Wff",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Mission to Macedonia and Greece",
+            "title": "Проповедь в Македонии и Греции",
             "eventID": 366,
             "startDate": "0054-06-01",
             "duration": "1Y",
@@ -42870,7 +42870,7 @@
         "id": "recCiHwYp3CSqFWrK",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Eutychus revived",
+            "title": "Возвращение Евтиха к жизни",
             "eventID": 367,
             "startDate": "0054-04-01",
             "duration": "1D",
@@ -42914,7 +42914,7 @@
         "id": "recbGb0Cb2yIRqmle",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Voyage to Miletus",
+            "title": "Плавание в Милит",
             "eventID": 368,
             "startDate": "0054-04-02",
             "duration": "1W",
@@ -42971,7 +42971,7 @@
         "id": "recwlxgjUu5AwPX9D",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul speaks to Ephesian Elders",
+            "title": "Речь Павла перед старейшинами Эфеса",
             "eventID": 369,
             "startDate": "0054-04-02",
             "duration": "4D",
@@ -43045,7 +43045,7 @@
         "id": "recxOoLkd6wFyKysC",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Voyage from Miletus to Jerusalem",
+            "title": "Плавание из Милита в Иерусалим",
             "eventID": 370,
             "startDate": "0054-05-03",
             "duration": "1M",
@@ -43140,7 +43140,7 @@
         "id": "recYE6hOLCtnqejur",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul visits elders in Jerusalem",
+            "title": "Павел посещает старейшин в Иерусалиме",
             "eventID": 371,
             "startDate": "0054",
             "duration": "1D",
@@ -43189,7 +43189,7 @@
         "id": "recuV2kc7FiAUIuBQ",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul arrested in the Temple",
+            "title": "Арест Павла в храме",
             "eventID": 372,
             "startDate": "0054",
             "duration": "1D",
@@ -43240,7 +43240,7 @@
         "id": "recR2Yyty10Qn41wQ",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul gives his testimony",
+            "title": "Свидетельство Павла",
             "eventID": 373,
             "startDate": "0054",
             "duration": "1D",
@@ -43335,7 +43335,7 @@
         "id": "rec9DRZs8DbQy0fv5",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul goes before the Council",
+            "title": "Павел перед советом",
             "eventID": 374,
             "startDate": "0054",
             "duration": "1D",
@@ -43397,7 +43397,7 @@
         "id": "rectG8MR4Z2zb8mwZ",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "The conspiracy to kill Paul",
+            "title": "Заговор с целью убить Павла",
             "eventID": 375,
             "startDate": "0054",
             "duration": "1D",
@@ -43446,7 +43446,7 @@
         "id": "recODnfv69EyvRMvA",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul sent to Felix",
+            "title": "Павла отправляют к Феликсу",
             "eventID": 376,
             "startDate": "0056",
             "duration": "2Y",
@@ -43560,7 +43560,7 @@
         "id": "recjSyWPVWxolQ2r4",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul appeals to Caesar",
+            "title": "Павел требует суда Цезаря",
             "eventID": 377,
             "startDate": "0056",
             "duration": "1D",
@@ -43624,7 +43624,7 @@
         "id": "recZZnST3yj4b1akY",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Agrippa and Bernice meet Festus",
+            "title": "Встреча Агриппы и Верники с Фестом",
             "eventID": 378,
             "startDate": "0056",
             "duration": "1D",
@@ -43685,7 +43685,7 @@
         "id": "recltAvLmGRfERhYp",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul goes before Agrippa",
+            "title": "Павел перед Агриппой",
             "eventID": 379,
             "startDate": "0056",
             "duration": "1D",
@@ -43806,7 +43806,7 @@
         "id": "recJWNH2OCuUoOz6e",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Journey to Rome begins",
+            "title": "Начало путешествия в Рим",
             "eventID": 380,
             "startDate": "0056",
             "duration": "1D",
@@ -43896,7 +43896,7 @@
         "id": "recAIElabptRPkpxz",
         "createdTime": "2020-08-28T20:05:45.000Z",
         "fields": {
-            "title": "Paul's Journey to Rome",
+            "title": "Путешествие Павла в Рим",
             "eventID": 381,
             "startDate": "0056",
             "duration": "4Y",
@@ -44100,7 +44100,7 @@
         "id": "recXiU82RVp1vo67a",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul is shipwrecked by a storm",
+            "title": "Кораблекрушение во время бури на пути Павла в Рим",
             "eventID": 382,
             "startDate": "0057",
             "duration": "1D",
@@ -44186,7 +44186,7 @@
         "id": "recXUXZhzA47ZRt5F",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul stays at Malta",
+            "title": "Пребывание Павла на Мелите",
             "eventID": 383,
             "startDate": "0057",
             "duration": "1D",
@@ -44239,7 +44239,7 @@
         "id": "recuZhS7z4CatBOO0",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul arrives at Rome",
+            "title": "Прибытие Павла в Рим",
             "eventID": 384,
             "startDate": "0057",
             "duration": "1D",
@@ -44298,7 +44298,7 @@
         "id": "recGrIgOxWnxVl8h0",
         "createdTime": "2020-08-27T01:23:21.000Z",
         "fields": {
-            "title": "Paul's First Roman imprisonment",
+            "title": "Первое заключение Павла в Риме",
             "eventID": 385,
             "startDate": "0057",
             "duration": "3Y",
@@ -44363,7 +44363,7 @@
         "id": "recah9fwlW8Xyk4gn",
         "createdTime": "2024-02-02T02:24:32.000Z",
         "fields": {
-            "title": "Commandments and Tradition Discourse",
+            "title": "Беседа о заповедях и предании",
             "eventID": 398,
             "startDate": "29",
             "duration": "1D",
@@ -44457,7 +44457,7 @@
         "id": "rec7Xd0T6QiyeeChg",
         "createdTime": "2024-02-02T02:29:19.000Z",
         "fields": {
-            "title": "Healing Canaanite Daughter",
+            "title": "Исцеление дочери канаанской женщины",
             "eventID": 399,
             "startDate": "29",
             "duration": "1D",
@@ -44517,7 +44517,7 @@
         "id": "rechQpDJIE2FCEYTU",
         "createdTime": "2024-02-02T02:33:37.000Z",
         "fields": {
-            "title": "Healing a Crowd near Sea of Galilee",
+            "title": "Исцеление множества людей у Галилейского моря",
             "eventID": 400,
             "startDate": "29",
             "duration": "1D",
@@ -44567,7 +44567,7 @@
         "id": "reccrRGqDRLWjCHog",
         "createdTime": "2024-02-02T02:42:44.000Z",
         "fields": {
-            "title": "Feeding of Four Thousand",
+            "title": "Насыщение четырех тысяч",
             "eventID": 401,
             "startDate": "29",
             "duration": "1D",
@@ -44622,7 +44622,7 @@
         "id": "recqtoV4JQiYCmkZN",
         "createdTime": "2024-02-02T02:48:52.000Z",
         "fields": {
-            "title": "Discourse with Pharisees and Sadducees",
+            "title": "Беседа с фарисеями и саддукеями",
             "eventID": 402,
             "startDate": "29",
             "duration": "1D",
@@ -44688,7 +44688,7 @@
         "id": "rec1QOmEc6elW8boO",
         "createdTime": "2024-02-02T02:54:17.000Z",
         "fields": {
-            "title": "Healing a Blind Man at Bethsaida",
+            "title": "Исцеление слепого в Вифсаиде",
             "eventID": 403,
             "startDate": "29",
             "duration": "1D",
@@ -44723,7 +44723,7 @@
         "id": "recBuPmgXN9v9X6WI",
         "createdTime": "2024-02-02T02:57:03.000Z",
         "fields": {
-            "title": "Peter's Confession \"Upon this Rock\"",
+            "title": "Исповедание Петра и слова о скале",
             "eventID": 404,
             "startDate": "29",
             "duration": "1D",
@@ -44798,7 +44798,7 @@
         "id": "rec4eZvHbmI1QToIw",
         "createdTime": "2025-01-22T20:55:57.000Z",
         "fields": {
-            "title": "Foretelling the Death and Resurrection",
+            "title": "Предсказание смерти и воскресения",
             "eventID": 405,
             "startDate": "29",
             "duration": "1D",
@@ -44879,7 +44879,7 @@
         "id": "recbbehq3RkfnSmCE",
         "createdTime": "2025-01-22T20:59:14.000Z",
         "fields": {
-            "title": "The Transfiguration",
+            "title": "Преображение",
             "eventID": 406,
             "startDate": "29",
             "duration": "1D",
@@ -45000,7 +45000,7 @@
         "id": "recXhKGCw4B1CjXQB",
         "createdTime": "2025-01-22T21:25:51.000Z",
         "fields": {
-            "title": "Healing a Boy with a Demon",
+            "title": "Исцеление одержимого мальчика",
             "eventID": 407,
             "startDate": "29",
             "duration": "1D",
@@ -45073,7 +45073,7 @@
         "id": "recyFfX2l12rwEkqk",
         "createdTime": "2025-01-22T22:10:54.000Z",
         "fields": {
-            "title": "Second Foretelling of Death and Resurrection",
+            "title": "Второе предсказание смерти и воскресения",
             "eventID": 408,
             "startDate": "29",
             "duration": "1D",
@@ -45122,7 +45122,7 @@
         "id": "recvkY2icLy3QDClR",
         "createdTime": "2025-01-22T22:15:10.000Z",
         "fields": {
-            "title": "Tax Coin in a Fish's Mouth",
+            "title": "Монета для уплаты подати во рту рыбы",
             "eventID": 409,
             "startDate": "29",
             "duration": "1D",
@@ -45168,7 +45168,7 @@
         "id": "recIZ6XquF0X7jaNE",
         "createdTime": "2025-01-22T22:19:06.000Z",
         "fields": {
-            "title": "Teachings on Humility/Temptation/Reconciliation",
+            "title": "Учение о смирении, искушении и примирении",
             "eventID": 410,
             "startDate": "29",
             "duration": "1D",
@@ -45279,7 +45279,7 @@
         "id": "recZcjp3TlQQqapTX",
         "createdTime": "2025-01-22T22:40:52.000Z",
         "fields": {
-            "title": "Feast of Tabernacles",
+            "title": "Праздник кущей",
             "eventID": 412,
             "startDate": "0029-10-09",
             "duration": "7D",
@@ -45395,7 +45395,7 @@
         "id": "recWT2eiDCOXEAbGB",
         "createdTime": "2025-01-22T22:48:52.000Z",
         "fields": {
-            "title": "Woman Caught in Adultery",
+            "title": "Женщина, застигнутая в прелюбодеянии",
             "eventID": 419,
             "startDate": "29",
             "duration": "1D",
@@ -45449,7 +45449,7 @@
         "id": "recD6VSiTfaITZLz4",
         "createdTime": "2025-04-26T01:32:46.000Z",
         "fields": {
-            "title": "Light of the World/I am discourse",
+            "title": "Свет мира и слова «Я есмь»",
             "eventID": 420,
             "startDate": "29",
             "duration": "1D",
@@ -45568,7 +45568,7 @@
         "id": "recO855E9csJLnyFO",
         "createdTime": "2025-04-26T01:35:12.000Z",
         "fields": {
-            "title": "Samaritans Reject Jesus",
+            "title": "Самаряне отвергают Иисуса",
             "eventID": 421,
             "startDate": "29",
             "duration": "1D",
@@ -45612,7 +45612,7 @@
         "id": "rec5EAcIz2rHZRN8q",
         "createdTime": "2025-04-26T01:37:01.000Z",
         "fields": {
-            "title": "70 Sent Out",
+            "title": "Послание семидесяти учеников",
             "eventID": 422,
             "startDate": "29",
             "duration": "1D",
@@ -45685,7 +45685,7 @@
         "id": "recm9poq0bKg2RuU5",
         "createdTime": "2025-04-26T01:40:09.000Z",
         "fields": {
-            "title": "Good Samaritan Parable Taught",
+            "title": "Притча о добром самарянине",
             "eventID": 423,
             "startDate": "29",
             "duration": "1D",
@@ -45736,7 +45736,7 @@
         "id": "recycS0pNycJe2Xet",
         "createdTime": "2025-04-26T01:42:39.000Z",
         "fields": {
-            "title": "Jesus meets Martha and Mary",
+            "title": "Встреча Иисуса с Марфой и Марией",
             "eventID": 424,
             "startDate": "29",
             "duration": "1D",
@@ -45780,7 +45780,7 @@
         "id": "reco0PVfMeFcQrURu",
         "createdTime": "2025-04-26T01:51:43.000Z",
         "fields": {
-            "title": "Lord's Prayer Taught",
+            "title": "Иисус учит молитве Господней",
             "eventID": 425,
             "startDate": "29",
             "duration": "1D",
@@ -45824,7 +45824,7 @@
         "id": "recxURN2uAbTe7CGr",
         "createdTime": "2025-04-28T01:39:20.000Z",
         "fields": {
-            "title": "Blind Man Healed",
+            "title": "Исцеление слепого",
             "eventID": 426,
             "startDate": "29",
             "duration": "1D",
@@ -45919,7 +45919,7 @@
         "id": "recs2ESnv8JHoLJNs",
         "createdTime": "2025-04-28T01:43:53.000Z",
         "fields": {
-            "title": "The Good Shepherd Teaching",
+            "title": "Учение о добром пастыре",
             "eventID": 427,
             "startDate": "29",
             "duration": "1D",
@@ -45974,7 +45974,7 @@
         "id": "recrSSo7ihKbdos1g",
         "createdTime": "2025-04-30T22:15:39.000Z",
         "fields": {
-            "title": "Woes and Parables with Pharisees",
+            "title": "Обличения и притчи в беседе с фарисеями",
             "eventID": 428,
             "startDate": "29",
             "duration": "1D",
@@ -46121,7 +46121,7 @@
         "id": "receThtYDpzQmFpc1",
         "createdTime": "2025-04-30T22:18:24.000Z",
         "fields": {
-            "title": "Healing Woman With 18-year Infirmity",
+            "title": "Исцеление женщины, болевшей восемнадцать лет",
             "eventID": 429,
             "startDate": "29",
             "duration": "1D",
@@ -46161,7 +46161,7 @@
         "id": "recoUkvcVV6nR1G2D",
         "createdTime": "2025-04-30T22:20:14.000Z",
         "fields": {
-            "title": "Mustard Seed and Leaven Teaching",
+            "title": "Учение о горчичном зерне и закваске",
             "eventID": 430,
             "startDate": "29",
             "duration": "1D",
@@ -46193,7 +46193,7 @@
         "id": "recs1VxMp6PJ11GLW",
         "createdTime": "2025-04-30T22:22:12.000Z",
         "fields": {
-            "title": "Feast of Dedication",
+            "title": "Праздник обновления",
             "eventID": 431,
             "startDate": "0029-12-17",
             "duration": "1D",
@@ -46226,7 +46226,7 @@
             "locations": [
                 "recL1WV82pXaRBQ59"
             ],
-            "notes": "Kislev 25, Mon Dec 17th 29 AD\n",
+            "notes": "25 кислева, понедельник, 17 декабря 29 г. н. э.",
             "verseSort": "43010022",
             "modified": "2026-10-23T04:46:42.000Z",
             "sortKey": 29.43010022,
@@ -46260,7 +46260,7 @@
         "id": "rec70ZLu9pdrEWXR9",
         "createdTime": "2025-04-30T22:27:28.000Z",
         "fields": {
-            "title": "Teaching and Healing in Perea to Jerusalem",
+            "title": "Учение и исцеления в Перее по пути в Иерусалим",
             "eventID": 432,
             "startDate": "30",
             "duration": "1D",
@@ -46403,7 +46403,7 @@
             "groups": [
                 "recDquhyNAst5bTvn"
             ],
-            "notes": "Perea, not listed in place table\n",
+            "notes": "Перея отсутствует в таблице мест.",
             "verseSort": "43010040",
             "modified": "2026-10-23T04:49:15.000Z",
             "sortKey": 30.4301004,
@@ -46464,7 +46464,7 @@
         "id": "reclZp6jMKWzYmop9",
         "createdTime": "2025-04-30T22:35:22.000Z",
         "fields": {
-            "title": "Lazarus Raised from the Dead",
+            "title": "Воскрешение Лазаря",
             "eventID": 433,
             "startDate": "30",
             "duration": "1D",
@@ -46601,7 +46601,7 @@
         "id": "recZhxqZJmXuGMdvd",
         "createdTime": "2025-05-01T01:20:02.000Z",
         "fields": {
-            "title": "Chief Priests Conspire Against Jesus",
+            "title": "Заговор главных священников против Иисуса",
             "eventID": 434,
             "startDate": "30",
             "duration": "1D",
@@ -46643,7 +46643,7 @@
         "id": "recMIEeRCAf7IGRwc",
         "createdTime": "2025-05-01T01:21:35.000Z",
         "fields": {
-            "title": "Jesus Withdraws to Ephraim",
+            "title": "Иисус удаляется в Ефрем",
             "eventID": 435,
             "startDate": "30",
             "duration": "1D",
@@ -46686,7 +46686,7 @@
         "id": "recTplXPehmPfFUiG",
         "createdTime": "2025-05-06T22:49:15.000Z",
         "fields": {
-            "title": "Lepers Healed",
+            "title": "Исцеление прокаженных",
             "eventID": 436,
             "startDate": "30",
             "duration": "1D",
@@ -46710,7 +46710,7 @@
             "locations": [
                 "recmL1lWBqWP3mAq3"
             ],
-            "notes": "Between Samaria and Galilee in an unnamed village\n",
+            "notes": "В безымянном селении между Самарией и Галилеей.",
             "verseSort": "42017011",
             "modified": "2026-10-23T04:47:48.000Z",
             "sortKey": 30.42017011,
@@ -46734,7 +46734,7 @@
         "id": "recrwlbTDWOETPpei",
         "createdTime": "2025-05-06T22:52:57.000Z",
         "fields": {
-            "title": "Discourse on the Kingdom and Other Parables",
+            "title": "Беседа о царстве и другие притчи",
             "eventID": 437,
             "startDate": "30",
             "duration": "1D",
@@ -46820,7 +46820,7 @@
         "id": "recR3zid90odgmB6g",
         "createdTime": "2025-05-06T23:02:36.000Z",
         "fields": {
-            "title": "Jesus Teaches in Perea",
+            "title": "Иисус учит в Перее",
             "eventID": 438,
             "startDate": "30",
             "duration": "1D",
@@ -47045,7 +47045,7 @@
         "id": "recN2veKNMtB7HzFi",
         "createdTime": "2025-05-07T01:22:43.000Z",
         "fields": {
-            "title": "Healing Blind Bartimaeus",
+            "title": "Исцеление слепого Вартимея",
             "eventID": 439,
             "startDate": "30",
             "duration": "1D",
@@ -47130,7 +47130,7 @@
         "id": "reccSs8loWRLm8LAb",
         "createdTime": "2025-05-07T01:37:35.000Z",
         "fields": {
-            "title": "Zacchaeus Converted and Parable of the Pounds",
+            "title": "Обращение Закхея и притча о фунтах",
             "eventID": 440,
             "startDate": "30",
             "duration": "1D",
@@ -47207,7 +47207,7 @@
         "id": "recrB2eWea9OCFtOz",
         "createdTime": "2025-05-07T01:40:01.000Z",
         "fields": {
-            "title": "Mary Anoints Jesus",
+            "title": "Мария помазывает Иисуса",
             "eventID": 441,
             "startDate": "0030-03-30",
             "duration": "1D",
@@ -47266,7 +47266,7 @@
         "id": "recmXmhZt51doQu7o",
         "createdTime": "2025-06-30T14:31:45.000Z",
         "fields": {
-            "title": "Holy Week",
+            "title": "Страстная неделя",
             "eventID": 443,
             "startDate": "0030-03-31",
             "duration": "8D",
@@ -49249,7 +49249,7 @@
         "id": "recBsshyiGaHc6bgC",
         "createdTime": "2025-06-30T14:34:00.000Z",
         "fields": {
-            "title": "Triumphal Entry",
+            "title": "Торжественный вход в Иерусалим",
             "eventID": 444,
             "startDate": "0030-03-31",
             "duration": "1D",
@@ -49370,7 +49370,7 @@
         "id": "rece7YQZcZkN73mF8",
         "createdTime": "2025-06-30T14:38:29.000Z",
         "fields": {
-            "title": "Temple Cleansed",
+            "title": "Очищение храма",
             "eventID": 445,
             "startDate": "0030-04-01",
             "duration": "1D",
@@ -49430,7 +49430,7 @@
         "id": "recotN6XCwPBF0OzT",
         "createdTime": "2025-06-30T15:13:21.000Z",
         "fields": {
-            "title": "Fig Tree Cursed",
+            "title": "Проклятие фигового дерева",
             "eventID": 446,
             "startDate": "0030-04-01",
             "duration": "1D",
@@ -49478,7 +49478,7 @@
         "id": "recYOqX5Qe2a0FHvw",
         "createdTime": "2025-07-01T13:07:02.000Z",
         "fields": {
-            "title": "Teaching by the Fig Tree",
+            "title": "Урок у фигового дерева",
             "eventID": 447,
             "startDate": "0030-04-02",
             "duration": "1D",
@@ -49530,7 +49530,7 @@
         "id": "recOZxrWd00qyF4Ej",
         "createdTime": "2025-07-01T13:15:51.000Z",
         "fields": {
-            "title": "Debates in the Temple",
+            "title": "Споры в храме",
             "eventID": 448,
             "startDate": "0030-04-02",
             "duration": "1D",
@@ -49888,7 +49888,7 @@
         "id": "recN1gyMPKbPPQIMa",
         "createdTime": "2025-07-01T15:03:19.000Z",
         "fields": {
-            "title": "Olivet Discourse",
+            "title": "Беседа на горе Олив",
             "eventID": 449,
             "startDate": "0030-04-02",
             "duration": "1D",
@@ -50146,7 +50146,7 @@
         "id": "recym9Dfibw7KdshX",
         "createdTime": "2025-07-04T03:00:50.000Z",
         "fields": {
-            "title": "Sanhedrin Conspiracy",
+            "title": "Заговор синедриона",
             "eventID": 450,
             "startDate": "0030-04-02",
             "duration": "1D",
@@ -50195,7 +50195,7 @@
         "id": "rec3IGuoFfX4wwc0u",
         "createdTime": "2025-07-04T03:12:21.000Z",
         "fields": {
-            "title": "Judas Plans Betrayal",
+            "title": "Иуда замышляет предательство",
             "eventID": 451,
             "startDate": "0030-04-03",
             "duration": "1D",
@@ -50243,7 +50243,7 @@
         "id": "recehyRQPiIuEscz4",
         "createdTime": "2025-07-04T03:25:12.000Z",
         "fields": {
-            "title": "The Last Supper",
+            "title": "Последняя вечеря",
             "eventID": 452,
             "startDate": "0030-04-04",
             "duration": "1D",
@@ -50442,7 +50442,7 @@
         "id": "recu6M6co9Iaw0Ow5",
         "createdTime": "2025-07-31T05:01:50.000Z",
         "fields": {
-            "title": "Upper Room Discourse",
+            "title": "Беседа в верхней комнате",
             "eventID": 453,
             "startDate": "0030-04-04",
             "duration": "1D",
@@ -50679,7 +50679,7 @@
         "id": "recNQ0XuoN4rfJR3o",
         "createdTime": "2025-07-31T05:09:11.000Z",
         "fields": {
-            "title": "Prayer and Betrayal in Gethsemane",
+            "title": "Молитва и предательство в Гефсимании",
             "eventID": 454,
             "startDate": "0030-04-04",
             "duration": "1D",
@@ -50839,7 +50839,7 @@
         "id": "recP6WhPl8eV4tavO",
         "createdTime": "2025-07-31T05:20:45.000Z",
         "fields": {
-            "title": "Jewish Trials",
+            "title": "Суд у иудеев",
             "eventID": 455,
             "startDate": "0030-04-04",
             "duration": "1D",
@@ -51012,7 +51012,7 @@
         "id": "recUlD55WynUKdHAo",
         "createdTime": "2025-07-31T05:24:34.000Z",
         "fields": {
-            "title": "Roman Trials",
+            "title": "Суд у римлян",
             "eventID": 456,
             "startDate": "0030-04-04",
             "duration": "1D",
@@ -51227,7 +51227,7 @@
         "id": "recvsq3X87BSBcInj",
         "createdTime": "2025-07-31T05:28:38.000Z",
         "fields": {
-            "title": "Judas' Suicide",
+            "title": "Самоубийство Иуды",
             "eventID": 457,
             "startDate": "0030-04-04",
             "duration": "1D",
@@ -51278,7 +51278,7 @@
         "id": "rec7pLeyxV0yEdrcl",
         "createdTime": "2025-07-31T05:45:24.000Z",
         "fields": {
-            "title": "Bearing Cross to Golgotha",
+            "title": "Несение креста на Голгофу",
             "eventID": 458,
             "startDate": "0030-04-04",
             "duration": "1D",
@@ -51344,7 +51344,7 @@
         "id": "rechX4p94qqiHLqLx",
         "createdTime": "2025-08-21T22:24:54.000Z",
         "fields": {
-            "title": "Crucifixion and Burial",
+            "title": "Распятие и погребение",
             "eventID": 459,
             "startDate": "0030-04-04",
             "duration": "1D",
@@ -51588,7 +51588,7 @@
         "id": "recwQXXtK8ZbnYuIJ",
         "createdTime": "2025-08-21T23:21:01.000Z",
         "fields": {
-            "title": "Resurrection and Ascension",
+            "title": "Воскресение и вознесение",
             "eventID": 460,
             "startDate": "0030-04-07",
             "duration": "1D",
@@ -51847,7 +51847,7 @@
         "id": "recwYYlZM2GhIvGOM",
         "createdTime": "2026-11-14T19:52:13.000Z",
         "fields": {
-            "title": "Babylonian Captivity",
+            "title": "Вавилонское пленение",
             "eventID": 461,
             "startDate": "-605",
             "duration": "70Y",
@@ -51864,7 +51864,7 @@
                 "recHfJsOhpZ7mtNrG",
                 "rech3Ve2oYc2QiLcz"
             ],
-            "notes": "70 years of servitude to Babylon (Jer 25:11, 29:10), counted by Jones/Ussher from the first deportation in Jehoiakim's 3rd year (606 BC) to Cyrus's decree (536 BC).\n",
+            "notes": "70 лет служения Вавилону (Иер. 25:11, 29:10). Джонс и Ашер отсчитывают их от первого переселения на третьем году правления Иегоиакима (606 г. до н. э.) до указа Кира (536 г. до н. э.).",
             "verseSort": "24025011",
             "modified": "2026-11-15T00:05:49.000Z",
             "sortKey": -604.75974989,
@@ -51894,7 +51894,7 @@
         "id": "rec0okRIFO8liLygG",
         "createdTime": "2026-11-14T19:52:13.000Z",
         "fields": {
-            "title": "Jehoiakim becomes Nebuchadnezzar's servant",
+            "title": "Иегоиаким становится слугой Навуходоносора",
             "eventID": 462,
             "startDate": "-605",
             "duration": "1D",
@@ -51951,7 +51951,7 @@
         "id": "rec2zrYWSzS1HlfWP",
         "createdTime": "2026-11-14T19:52:13.000Z",
         "fields": {
-            "title": "First deportation to Babylon",
+            "title": "Первое переселение в Вавилон",
             "eventID": 463,
             "startDate": "-605",
             "duration": "1D",
@@ -52004,7 +52004,7 @@
         "id": "receGE8PyBTLzcHyC",
         "createdTime": "2026-11-14T19:52:13.000Z",
         "fields": {
-            "title": "Nebuchadnezzar defeats Pharaoh-nechoh at Carchemish",
+            "title": "Навуходоносор побеждает Фараон-нехо при Кархемише",
             "eventID": 464,
             "startDate": "-604",
             "duration": "1D",
@@ -52052,7 +52052,7 @@
         "id": "rec4iSJq8hw43xam3",
         "createdTime": "2026-11-14T19:52:13.000Z",
         "fields": {
-            "title": "Reign of Nebuchadnezzar",
+            "title": "Царствование Навуходоносора",
             "eventID": 465,
             "startDate": "-604",
             "duration": "43Y",
@@ -52071,7 +52071,7 @@
             "locations": [
                 "recpqKANUDcRgN4HU"
             ],
-            "notes": "Counted from his accession year, 605 BC (Jer 25:1: Jehoiakim's 4th = Nebuchadnezzar's 1st). 43 years.\n",
+            "notes": "43 года с момента вступления на престол в 605 г. до н. э. Согласно Иер. 25:1, четвертый год Иегоиакима совпадает с первым годом Навуходоносора.",
             "verseSort": "24025001",
             "modified": "2026-11-15T00:05:49.000Z",
             "sortKey": -603.75974999,
@@ -52097,7 +52097,7 @@
         "id": "reckkkmzymtS0RnfL",
         "createdTime": "2026-11-14T19:52:13.000Z",
         "fields": {
-            "title": "Daniel interprets Nebuchadnezzar's dream",
+            "title": "Даниил толкует сон Навуходоносора",
             "eventID": 466,
             "startDate": "-603",
             "duration": "1D",
@@ -52171,7 +52171,7 @@
             "locations": [
                 "recpqKANUDcRgN4HU"
             ],
-            "notes": "Dan 2:1 says the second year; Jones dates the dream to 604 BC, Nebuchadnezzar's first official year.\n",
+            "notes": "В Дан. 2:1 указан второй год. Джонс относит сон к 604 г. до н. э., первому официальному году правления Навуходоносора.",
             "verseSort": "27002001",
             "modified": "2026-11-15T00:05:49.000Z",
             "sortKey": -602.72997999,
@@ -52231,7 +52231,7 @@
         "id": "rec1u7bHcfIaphZL5",
         "createdTime": "2026-11-14T19:52:13.000Z",
         "fields": {
-            "title": "Chaldean raiders take captives from Judah",
+            "title": "Халдеи уводят пленных из Иуды",
             "eventID": 467,
             "startDate": "-597",
             "duration": "1D",
@@ -52271,7 +52271,7 @@
         "id": "recRk3TUq6rNlELsj",
         "createdTime": "2026-11-14T19:52:13.000Z",
         "fields": {
-            "title": "Second deportation to Babylon",
+            "title": "Второе переселение в Вавилон",
             "eventID": 468,
             "startDate": "-596",
             "duration": "1D",
@@ -52337,7 +52337,7 @@
         "id": "recrXDCxfIZNDkVus",
         "createdTime": "2026-11-14T19:52:13.000Z",
         "fields": {
-            "title": "Zedekiah goes to Babylon",
+            "title": "Зедекия отправляется в Вавилон",
             "eventID": 469,
             "startDate": "-592",
             "duration": "1D",
@@ -52396,7 +52396,7 @@
         "id": "recRkykhV2Cjx0w3e",
         "createdTime": "2026-11-14T19:52:13.000Z",
         "fields": {
-            "title": "The glory of the LORD leaves the Temple",
+            "title": "Слава ГОСПОДА покидает храм",
             "eventID": 470,
             "startDate": "-591",
             "duration": "1D",
@@ -52450,7 +52450,7 @@
         "id": "receKNn5dTqcCbNK6",
         "createdTime": "2026-11-14T19:53:07.000Z",
         "fields": {
-            "title": "Zedekiah rebels against Nebuchadnezzar",
+            "title": "Зедекия восстает против Навуходоносора",
             "eventID": 471,
             "startDate": "-588",
             "duration": "1D",
@@ -52502,7 +52502,7 @@
         "id": "recSv1MVzAUoKfHds",
         "createdTime": "2026-11-14T19:53:07.000Z",
         "fields": {
-            "title": "Nebuchadnezzar besieges Jerusalem",
+            "title": "Навуходоносор осаждает Иерусалим",
             "eventID": 472,
             "startDate": "-587",
             "duration": "18M",
@@ -52561,7 +52561,7 @@
         "id": "recn1qUN0XBRzSuhG",
         "createdTime": "2026-11-14T19:53:07.000Z",
         "fields": {
-            "title": "Chaldeans withdraw from Jerusalem",
+            "title": "Халдеи отступают от Иерусалима",
             "eventID": 473,
             "startDate": "-587",
             "duration": "1D",
@@ -52623,7 +52623,7 @@
         "id": "recWgGipPU3xrdLTO",
         "createdTime": "2026-11-14T19:53:07.000Z",
         "fields": {
-            "title": "Fall of Jerusalem",
+            "title": "Падение Иерусалима",
             "eventID": 474,
             "startDate": "-585",
             "duration": "1M",
@@ -52765,7 +52765,7 @@
         "id": "recHzzfCcXm9ut4oF",
         "createdTime": "2026-11-14T19:53:07.000Z",
         "fields": {
-            "title": "Third deportation to Babylon",
+            "title": "Третье переселение в Вавилон",
             "eventID": 475,
             "startDate": "-585",
             "duration": "1D",
@@ -52844,7 +52844,7 @@
         "id": "recRaTe0Fb3yf3jLs",
         "createdTime": "2026-11-14T19:53:07.000Z",
         "fields": {
-            "title": "Nebuzar-adan carries away 745 Jews",
+            "title": "Невузар-адан уводит в плен 745 иудеев",
             "eventID": 476,
             "startDate": "-581",
             "duration": "1D",
@@ -52882,7 +52882,7 @@
         "id": "recrem0wHnJazvtI4",
         "createdTime": "2026-11-14T19:53:07.000Z",
         "fields": {
-            "title": "Jeconiah released from prison",
+            "title": "Освобождение Иеконии из темницы",
             "eventID": 477,
             "startDate": "-560",
             "duration": "1D",
@@ -52936,7 +52936,7 @@
         "id": "recznSTAmZ0pXkzt0",
         "createdTime": "2026-11-14T19:53:07.000Z",
         "fields": {
-            "title": "Fall of Babylon",
+            "title": "Падение Вавилона",
             "eventID": 478,
             "startDate": "-538",
             "duration": "1D",
@@ -53027,7 +53027,7 @@
         "id": "recCbUT2ysQKNMMfh",
         "createdTime": "2026-11-14T19:53:07.000Z",
         "fields": {
-            "title": "Return from Exile",
+            "title": "Возвращение из плена",
             "eventID": 479,
             "startDate": "-535",
             "duration": "96Y",
@@ -53037,7 +53037,7 @@
             "verses": [
                 "recwGyFev3S5m2Cvp"
             ],
-            "notes": "From Cyrus's decree and the first return (536 BC) to the close of the Old Testament record (Nehemiah's second term, Malachi).\n",
+            "notes": "От указа Кира и первого возвращения в 536 г. до н. э. до конца повествования Старого Завета (второе правление Неемии и служение Малахии).",
             "verseSort": "15001001",
             "modified": "2026-11-15T00:06:57.000Z",
             "sortKey": -534.84998999,
@@ -53058,7 +53058,7 @@
         "id": "recB2WT4IyydTwdjj",
         "createdTime": "2026-11-14T19:53:07.000Z",
         "fields": {
-            "title": "Cyrus decrees the rebuilding of the Temple",
+            "title": "Указ Кира о восстановлении храма",
             "eventID": 480,
             "startDate": "-535",
             "duration": "1D",
@@ -53119,7 +53119,7 @@
         "id": "recOybRzX2OkVjb7v",
         "createdTime": "2026-11-14T19:54:24.000Z",
         "fields": {
-            "title": "Exiles return with Zerubbabel",
+            "title": "Возвращение пленников с Зеруввавелем",
             "eventID": 481,
             "startDate": "-535",
             "duration": "1D",
@@ -53377,7 +53377,7 @@
         "id": "recR22ucCsXxl7LSe",
         "createdTime": "2026-11-14T19:54:24.000Z",
         "fields": {
-            "title": "Construction of the Second Temple",
+            "title": "Строительство второго храма",
             "eventID": 482,
             "startDate": "-534",
             "duration": "19Y",
@@ -53620,7 +53620,7 @@
         "id": "rec3wIXTr811hcTfe",
         "createdTime": "2026-11-14T19:54:24.000Z",
         "fields": {
-            "title": "Temple work is stopped",
+            "title": "Остановка работ в храме",
             "eventID": 483,
             "startDate": "-521",
             "duration": "1D",
@@ -53732,7 +53732,7 @@
         "id": "recaKsx5yVOsPhZSH",
         "createdTime": "2026-11-14T19:54:24.000Z",
         "fields": {
-            "title": "Reign of Darius (Ahasuerus)",
+            "title": "Царствование Дария (Ахасуэруса)",
             "eventID": 484,
             "startDate": "-520",
             "duration": "35Y",
@@ -53756,7 +53756,7 @@
             "locations": [
                 "receX4PMAVfHZyoCO"
             ],
-            "notes": "Darius I Hystaspis, counted from his first year (521 BC). Jones and Ussher identify him with the Ahasuerus of Esther.\n",
+            "notes": "Дарий I Гистасп. Отсчет ведется с первого года его правления (521 г. до н. э.). Джонс и Ашер отождествляют его с Ахасуэрусом из Книги Есфири.",
             "verseSort": "15004024",
             "modified": "2026-11-15T00:08:13.000Z",
             "sortKey": -519.84995976,
@@ -53782,7 +53782,7 @@
         "id": "recTGv8WI8lMkUiww",
         "createdTime": "2026-11-14T19:54:24.000Z",
         "fields": {
-            "title": "Temple work resumes",
+            "title": "Возобновление работ в храме",
             "eventID": 485,
             "startDate": "-519",
             "duration": "1D",
@@ -53927,7 +53927,7 @@
         "id": "recLQ6GSqoz2ZBhNW",
         "createdTime": "2026-11-14T19:54:24.000Z",
         "fields": {
-            "title": "Ahasuerus feasts and Vashti is deposed",
+            "title": "Пир Ахасуэруса и лишение Вашти царского достоинства",
             "eventID": 486,
             "startDate": "-518",
             "duration": "187D",
@@ -54028,7 +54028,7 @@
         "id": "recAG96UJgzuHufga",
         "createdTime": "2026-11-14T19:54:24.000Z",
         "fields": {
-            "title": "Second Temple dedicated",
+            "title": "Посвящение второго храма",
             "eventID": 487,
             "startDate": "-515",
             "duration": "1M",
@@ -54099,7 +54099,7 @@
         "id": "rec9vutxpJpiaj7yT",
         "createdTime": "2026-11-14T19:54:24.000Z",
         "fields": {
-            "title": "Esther is made queen",
+            "title": "Есфирь становится царицей",
             "eventID": 488,
             "startDate": "-514",
             "duration": "1D",
@@ -54195,7 +54195,7 @@
         "id": "reclQBZ30duJ2vpqB",
         "createdTime": "2026-11-14T19:54:24.000Z",
         "fields": {
-            "title": "Haman plots to destroy the Jews",
+            "title": "Хаман замышляет истребить иудеев",
             "eventID": 489,
             "startDate": "-509",
             "duration": "1D",
@@ -54317,7 +54317,7 @@
         "id": "reczXoJBwhE9j4qMW",
         "createdTime": "2026-11-14T19:54:24.000Z",
         "fields": {
-            "title": "Ahasuerus honors Mordecai",
+            "title": "Ахасуэрус оказывает почести Мордекаю",
             "eventID": 490,
             "startDate": "-509",
             "duration": "1D",
@@ -54351,7 +54351,7 @@
             "locations": [
                 "receX4PMAVfHZyoCO"
             ],
-            "notes": "Nisan 510 BC, the same Nisan as Haman's decree (Esth 3:12), per Jones's Chart 5; his Appendix F prints 509 BC.\n",
+            "notes": "По таблице 5 Джонса, это нисан 510 г. до н. э., месяц указа Хамана (Есф. 3:12). В приложении F указан 509 г. до н. э.",
             "verseSort": "17006001",
             "modified": "2026-11-16T21:56:00.000Z",
             "sortKey": -508.82993999,
@@ -54387,7 +54387,7 @@
         "id": "rece37edNLjJxO4YD",
         "createdTime": "2026-11-14T19:55:48.000Z",
         "fields": {
-            "title": "Haman is hanged",
+            "title": "Хамана вешают",
             "eventID": 491,
             "startDate": "-509",
             "duration": "1D",
@@ -54459,7 +54459,7 @@
         "id": "recVfc4YiI2uLua95",
         "createdTime": "2026-11-14T19:55:48.000Z",
         "fields": {
-            "title": "The Jews defeat their enemies",
+            "title": "Иудеи побеждают своих врагов",
             "eventID": 492,
             "startDate": "-508",
             "duration": "3D",
@@ -54531,7 +54531,7 @@
             "locations": [
                 "receX4PMAVfHZyoCO"
             ],
-            "notes": "Adar of Darius's 12th year, which falls in 509 BC (Jones).\n",
+            "notes": "Адар двенадцатого года правления Дария приходится на 509 г. до н. э. по хронологии Джонса.",
             "verseSort": "17008003",
             "modified": "2026-11-15T00:09:37.000Z",
             "sortKey": -507.82991997,
@@ -54610,7 +54610,7 @@
         "id": "recGrQ5StK2c32HUH",
         "createdTime": "2026-11-14T19:55:48.000Z",
         "fields": {
-            "title": "Reign of Artaxerxes",
+            "title": "Царствование Артаксеркса",
             "eventID": 493,
             "startDate": "-472",
             "duration": "49Y",
@@ -54630,7 +54630,7 @@
             "locations": [
                 "receX4PMAVfHZyoCO"
             ],
-            "notes": "Artaxerxes I Longimanus, counted from 473 BC when Xerxes made him pro-rex (Ussher, Jones).\n",
+            "notes": "Артаксеркс I Долгорукий. Ашер и Джонс ведут отсчет с 473 г. до н. э., когда Ксеркс сделал его своим соправителем.",
             "verseSort": "15007001",
             "modified": "2026-11-16T03:58:10.000Z",
             "sortKey": -471.84992999,
@@ -54654,7 +54654,7 @@
         "id": "recMhCrV1knK4DYto",
         "createdTime": "2026-11-14T19:55:48.000Z",
         "fields": {
-            "title": "Ezra leads exiles to Jerusalem",
+            "title": "Езра ведет пленников в Иерусалим",
             "eventID": 494,
             "startDate": "-466",
             "duration": "4M",
@@ -54917,7 +54917,7 @@
         "id": "rec0xXsPuBC6VppTt",
         "createdTime": "2026-11-14T19:55:48.000Z",
         "fields": {
-            "title": "Exiles put away their foreign wives",
+            "title": "Вернувшиеся из плена отсылают чужеземных жен",
             "eventID": 495,
             "startDate": "-466",
             "duration": "3M",
@@ -55178,7 +55178,7 @@
         "id": "recn8G5iA4vEjtwmC",
         "createdTime": "2026-11-14T19:55:48.000Z",
         "fields": {
-            "title": "Nehemiah mourns for Jerusalem",
+            "title": "Неемия оплакивает Иерусалим",
             "eventID": 496,
             "startDate": "-454",
             "duration": "1D",
@@ -55210,7 +55210,7 @@
             "locations": [
                 "receX4PMAVfHZyoCO"
             ],
-            "notes": "Chislev of the 20th year falls before the Nisan of Neh 2:1, so Jones dates it to 455 BC.\n",
+            "notes": "Кислев двадцатого года предшествует нисану из Неем. 2:1, поэтому Джонс относит его к 455 г. до н. э.",
             "verseSort": "16001001",
             "modified": "2026-11-15T00:09:37.000Z",
             "sortKey": -453.83998999,
@@ -55239,7 +55239,7 @@
         "id": "recM7H5P74uYMbgnc",
         "createdTime": "2026-11-14T19:55:48.000Z",
         "fields": {
-            "title": "Artaxerxes sends Nehemiah to Jerusalem",
+            "title": "Артаксеркс отправляет Неемию в Иерусалим",
             "eventID": 497,
             "startDate": "-453",
             "duration": "1D",
@@ -55268,7 +55268,7 @@
             "locations": [
                 "receX4PMAVfHZyoCO"
             ],
-            "notes": "Jones starts Daniel's 70 weeks (Dan 9:25) from this decree.\n",
+            "notes": "От этого указа Джонс отсчитывает семьдесят недель Даниила (Дан. 9:25).",
             "verseSort": "16002001",
             "modified": "2026-11-15T00:09:37.000Z",
             "sortKey": -452.83997999,
@@ -55290,7 +55290,7 @@
         "id": "recSK9lo47QZ0KmoS",
         "createdTime": "2026-11-14T19:55:48.000Z",
         "fields": {
-            "title": "Nehemiah arrives at Jerusalem",
+            "title": "Прибытие Неемии в Иерусалим",
             "eventID": 498,
             "startDate": "-453",
             "duration": "1D",
@@ -55360,7 +55360,7 @@
         "id": "reccpBvYOakeJEiVy",
         "createdTime": "2026-11-14T19:55:48.000Z",
         "fields": {
-            "title": "Nehemiah rebuilds the wall of Jerusalem",
+            "title": "Неемия восстанавливает стену Иерусалима",
             "eventID": 499,
             "startDate": "-453",
             "duration": "52D",
@@ -55731,7 +55731,7 @@
         "id": "recGGEvpMiLXViisc",
         "createdTime": "2026-11-14T19:55:48.000Z",
         "fields": {
-            "title": "Nehemiah goes back to Artaxerxes",
+            "title": "Неемия возвращается к Артаксерксу",
             "eventID": 500,
             "startDate": "-441",
             "duration": "1D",
@@ -55786,7 +55786,7 @@
         "id": "recB0iCUqRuKrUdN8",
         "createdTime": "2026-11-16T04:10:30.000Z",
         "fields": {
-            "title": "Birth of Joshua",
+            "title": "Рождение Иошуа",
             "eventID": 501,
             "startDate": "-1533",
             "duration": "1D",
@@ -55827,7 +55827,7 @@
         "id": "recpfaeNXeYrmVIiB",
         "createdTime": "2026-11-16T21:55:48.000Z",
         "fields": {
-            "title": "Death of Jehoiakim",
+            "title": "Смерть Иегоиакима",
             "eventID": 502,
             "startDate": "-597",
             "duration": "1D",
@@ -55849,7 +55849,7 @@
             "locations": [
                 "recL1WV82pXaRBQ59"
             ],
-            "notes": "Jehoiakim died in Dec. 598 BC during Nebuchadnezzar's siege (Jones); Jeremiah foretold he would have 'the burial of an ass'.\n",
+            "notes": "По Джонсу, Иегоиаким умер в декабре 598 г. до н. э., когда Навуходоносор осаждал город. Иеремия предсказал ему погребение осла.",
             "verseSort": "12024006",
             "modified": "2026-11-16T22:20:52.000Z",
             "sortKey": -596.87975994,
@@ -55875,7 +55875,7 @@
         "id": "recopCn3BPdN3cBcS",
         "createdTime": "2026-11-16T21:55:48.000Z",
         "fields": {
-            "title": "Gedaliah is made governor",
+            "title": "Гедалия назначен правителем",
             "eventID": 503,
             "startDate": "-585",
             "duration": "1D",
@@ -55912,7 +55912,7 @@
                 "recGdQVod5SbLO87Z",
                 "rectFOmd9oBb0DoQ1"
             ],
-            "notes": "After the fall of Jerusalem, Nebuchadnezzar made Gedaliah son of Ahikam governor over the people left in Judah, at Mizpah.\n",
+            "notes": "После падения Иерусалима Навуходоносор поставил Гедалию, сына Ахикама, правителем оставшихся в Иуде людей с резиденцией в Мицпе.",
             "verseSort": "12025022",
             "modified": "2026-11-16T22:20:52.000Z",
             "sortKey": -584.87974978,
@@ -55993,7 +55993,7 @@
         "id": "recI4D0gZzlPtmDTC",
         "createdTime": "2026-11-16T21:55:48.000Z",
         "fields": {
-            "title": "Ishmael kills Gedaliah",
+            "title": "Измаил убивает Гедалию",
             "eventID": 504,
             "startDate": "-585",
             "duration": "1D",
@@ -56035,7 +56035,7 @@
                 "recGdQVod5SbLO87Z",
                 "recYsXWjhw6FUqHLY"
             ],
-            "notes": "Ishmael son of Nethaniah, sent by Baalis king of the Ammonites, murdered Gedaliah at Mizpah in the seventh month.\n",
+            "notes": "В седьмом месяце Измаил, сын Нефании, посланный Баалисом, царем аммонитян, убил Гедалию в Мицпе.",
             "verseSort": "12025025",
             "modified": "2026-11-16T22:20:52.000Z",
             "sortKey": -584.87974975,
@@ -56133,7 +56133,7 @@
         "id": "recgESLpuqbPEKQ8T",
         "createdTime": "2026-11-16T21:55:48.000Z",
         "fields": {
-            "title": "The remnant flees to Egypt",
+            "title": "Остаток народа бежит в Египет",
             "eventID": 505,
             "startDate": "-585",
             "duration": "1D",
@@ -56189,7 +56189,7 @@
                 "recfrXyxhuYOczKTm",
                 "rec7RMIt09whPuuSU"
             ],
-            "notes": "Fearing Babylon after Gedaliah's murder, Johanan led the remnant of Judah to Egypt against the word of the LORD, taking Jeremiah and Baruch with them.\n",
+            "notes": "Опасаясь Вавилона после убийства Гедалии, Иоханан вопреки слову ГОСПОДА увел остаток Иуды в Египет. С собой они взяли Иеремию и Варуха.",
             "verseSort": "12025026",
             "modified": "2026-11-16T22:20:52.000Z",
             "sortKey": -584.87974974,
@@ -56283,7 +56283,7 @@
         "id": "recJgiI6WzYiQuZRD",
         "createdTime": "2026-11-16T21:55:48.000Z",
         "fields": {
-            "title": "Daniel in the lions' den",
+            "title": "Даниил во рву со львами",
             "eventID": 506,
             "startDate": "-537",
             "duration": "1D",
@@ -56332,7 +56332,7 @@
             "locations": [
                 "recpqKANUDcRgN4HU"
             ],
-            "notes": "Daniel was cast into the den of lions for praying to his God against Darius's decree, and God shut the lions' mouths.\n",
+            "notes": "За молитву своему Богу вопреки указу Дария Даниила бросили в ров со львами. Бог закрыл пасти львов.",
             "verseSort": "27006001",
             "modified": "2026-11-16T22:20:52.000Z",
             "sortKey": -536.72993999,
@@ -56383,7 +56383,7 @@
         "id": "recxLPEiIoeEMWMdl",
         "createdTime": "2026-11-16T21:55:48.000Z",
         "fields": {
-            "title": "The altar is rebuilt",
+            "title": "Восстановление жертвенника",
             "eventID": 507,
             "startDate": "-535",
             "duration": "1M",
@@ -56409,7 +56409,7 @@
             "locations": [
                 "recL1WV82pXaRBQ59"
             ],
-            "notes": "In the seventh month after the return, Jeshua and Zerubbabel built the altar and restored the burnt offerings and the feast of tabernacles, before the Temple foundation was laid.\n",
+            "notes": "В седьмом месяце после возвращения, еще до закладки основания храма, Иешуа и Зеруввавель построили жертвенник, возобновили всесожжения и празднование праздника кущей.",
             "verseSort": "15003001",
             "modified": "2026-11-16T22:21:48.000Z",
             "sortKey": -534.84996999,
@@ -56441,7 +56441,7 @@
         "id": "recIUEZuambXzSyIK",
         "createdTime": "2026-11-16T21:55:48.000Z",
         "fields": {
-            "title": "Ezra reads the Law",
+            "title": "Езра читает закон",
             "eventID": 508,
             "startDate": "-535",
             "duration": "1M",
@@ -56557,7 +56557,7 @@
                 "recL1WV82pXaRBQ59",
                 "recF7TDLi8QE5kF4P"
             ],
-            "notes": "Ezra read the book of the Law to the assembly in the seventh month; the people kept the feast of tabernacles, confessed their sins and sealed a covenant under Nehemiah the Tirshatha.\n",
+            "notes": "В седьмом месяце Езра прочитал собранию книгу закона. Народ отпраздновал праздник кущей, исповедал свои грехи и скрепил печатями завет при Тиршафе Неемии.",
             "verseSort": "16008001",
             "modified": "2026-11-16T22:21:48.000Z",
             "sortKey": -534.83991999,
@@ -56767,7 +56767,7 @@
         "id": "recQRyi08hwxoG1km",
         "createdTime": "2026-11-16T21:55:48.000Z",
         "fields": {
-            "title": "Mordecai uncovers a plot against the king",
+            "title": "Мордекай раскрывает заговор против царя",
             "eventID": 509,
             "startDate": "-514",
             "duration": "1D",
@@ -56792,7 +56792,7 @@
             "locations": [
                 "receX4PMAVfHZyoCO"
             ],
-            "notes": "Mordecai learned of a plot by Bigthan and Teresh to kill King Ahasuerus and told Esther; the plot was recorded in the chronicles.\n",
+            "notes": "Мордекай узнал, что Бигфан и Тереш замышляют убить царя Ахасуэруса, и сообщил Есфири. Заговор записали в летописи.",
             "verseSort": "17002021",
             "modified": "2026-11-16T22:21:48.000Z",
             "sortKey": -513.82997979,
@@ -56813,7 +56813,7 @@
         "id": "rec1Fm6Y4eYD5WQt4",
         "createdTime": "2026-11-16T21:55:48.000Z",
         "fields": {
-            "title": "Esther goes before the king",
+            "title": "Есфирь предстает перед царем",
             "eventID": 510,
             "startDate": "-509",
             "duration": "1D",
@@ -56849,7 +56849,7 @@
             "locations": [
                 "receX4PMAVfHZyoCO"
             ],
-            "notes": "On the third day of the fast Esther went in to the king unbidden; he held out the sceptre, and she invited him and Haman to a banquet.\n",
+            "notes": "На третий день поста Есфирь вошла к царю без приглашения. Он протянул ей скипетр, и она пригласила его и Хамана на пир.",
             "verseSort": "17005001",
             "modified": "2026-11-16T22:21:48.000Z",
             "sortKey": -508.82994999,
@@ -56895,7 +56895,7 @@
         "id": "recbPhZ5Xyv7DzKOX",
         "createdTime": "2026-11-16T21:55:48.000Z",
         "fields": {
-            "title": "Nehemiah's reforms",
+            "title": "Преобразования Неемии",
             "eventID": 511,
             "startDate": "-441",
             "duration": "1Y",
@@ -56941,7 +56941,7 @@
             "locations": [
                 "recL1WV82pXaRBQ59"
             ],
-            "notes": "Returning from the king, Nehemiah threw Tobiah out of the Temple chamber, restored the Levites' portions, enforced the Sabbath and dealt with the foreign marriages.\n",
+            "notes": "Вернувшись от царя, Неемия изгнал Товию из храмовой комнаты, восстановил доли левитов, потребовал соблюдать субботу и принял меры в связи с браками с чужеземками.",
             "verseSort": "16013007",
             "modified": "2026-11-16T22:21:48.000Z",
             "sortKey": -440.83986993,

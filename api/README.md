@@ -1,22 +1,22 @@
-# Theographic Bible Metadata GraphQL API
+# GraphQL API Theographic Bible Metadata
 
-This directory contains the GraphQL API for Theographic Bible Metadata. It is a Netlify function that serves the JSON files in `../json`.
+В этом каталоге находится GraphQL API проекта Theographic Bible Metadata. Функция Netlify предоставляет доступ к JSON-файлам из `../json`.
 
-**Live endpoint:** `https://theographic-api.netlify.app/api/graphql`
+**Адрес API:** `https://theographic-api.netlify.app/api/graphql`
 
-## Structure
+## Структура
 
-- `netlify/functions/graphql.js`: schema, resolvers, and the serverless handler
-- `netlify.toml`: build configuration (copies `../json` into the function bundle) and the `/api/graphql` route
-- `tests/graphql.test.js`: tests that run against the deployed endpoint
+- `netlify/functions/graphql.js`: схема, резолверы и обработчик бессерверной функции.
+- `netlify.toml`: конфигурация сборки (копирует `../json` в пакет функции) и маршрут `/api/graphql`.
+- `tests/graphql.test.js`: тесты API; адрес можно изменить переменной `API_URL`.
 
-## Development
+## Разработка
 
-1. Install dependencies: `npm install`
-2. Start the local server: `npm start`
-3. Open `http://localhost:8888/api/graphql` for the Apollo Sandbox explorer
-4. Run the tests: `npm test`
+1. Установите зависимости: `npm install`.
+2. Запустите локальный сервер: `npm start`.
+3. Откройте `http://localhost:8888/api/graphql`, чтобы использовать Apollo Sandbox.
+4. Запустите тесты: `npm test`.
 
-## Documentation
+## Документация
 
-See [`../docs/api-documentation.md`](../docs/api-documentation.md).
+См. [`../docs/api-documentation.md`](../docs/api-documentation.md).

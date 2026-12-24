@@ -1,4 +1,4 @@
-WITH "https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/master/json/books.json" AS url
+WITH "https://raw.githubusercontent.com/Dmitrij1776/theographic-bible-metadata-RU/master/json/books.json" AS url
 CALL apoc.load.json(url) YIELD value
 MERGE (t:Testament {title: value.fields.testament})
 MERGE (d:Division {title: value.fields.bookDiv})

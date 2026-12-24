@@ -1,33 +1,38 @@
-# View and Export Data with Airtable
+<a id="view-and-export-data-with-airtable"></a>
+# Просмотр и экспорт данных в Airtable
 
-Airtable is where Theographic's data is edited. It also offers a no-code, spreadsheet-like interface for searching, filtering, and inspecting the data. The instructions below explain how to choose a pre-defined view and download it as a CSV.
+Данные Theographic редактируются в Airtable. Этот сервис также предлагает интерфейс, похожий на электронную таблицу, для поиска, фильтрации и просмотра данных без программирования. Ниже описано, как выбрать готовое представление и скачать его в формате CSV.
 
-👉 [**Open the Theographic Bible Data base (read-only)**](https://airtable.com/shrlkhIzIUzmx9whR)
+👉 [**Открыть базу Theographic Bible Data (только для чтения)**](https://airtable.com/shrlkhIzIUzmx9whR)
 
-> The CSV and JSON files on GitHub are periodic exports of this base. If you only need the full dataset, download it from the [`json/`](../json) or [`CSV/`](../CSV) folders instead. Field definitions are in the [JSON Fields Documentation](json-fields-documentation.md).
+> База Airtable содержит исходные англоязычные данные; русские файлы форка локализованы отдельно. Не заменяйте русские файлы прямой выгрузкой из Airtable. Если вам нужен полный набор данных, скачайте его из папок [`json/`](../json) или [`CSV/`](../CSV). Определения полей приведены в [описании полей JSON](json-fields-documentation.md).
 
 ---
 
-## Intro to Airtable
+<a id="intro-to-airtable"></a>
+## Знакомство с Airtable
 
-Get a brief tour of Airtable [here](https://www.airtable.com/platform), or watch the in-depth tutorial below.
+Краткий обзор Airtable доступен [здесь](https://www.airtable.com/platform); также можно посмотреть подробное руководство ниже.
 
 [https://vimeo.com/263305987](https://vimeo.com/263305987)
 
-## Choosing pre-defined views
+<a id="choosing-pre-defined-views"></a>
+## Выбор готовых представлений
 
-On some tabs, there are pre-defined views that let you choose a subset of the data to view or download. These views will identify records which are fully validated (completed_records) or provide quick access to grouped and pre-filtered sets. Click the drop-down at the top-left to change views.
+На некоторых вкладках есть готовые представления, позволяющие выбрать часть данных для просмотра или скачивания. Они показывают полностью проверенные записи (`completed_records`) или предоставляют быстрый доступ к сгруппированным и отфильтрованным наборам. Чтобы сменить представление, нажмите на раскрывающийся список в левом верхнем углу.
 
 ![](airtable-images/pre-defined-views.png)
 
-## Downloading as a CSV file
+<a id="downloading-as-a-csv-file"></a>
+## Скачивание CSV-файла
 
-Data sets are separated by tabs which can be downloaded separately. From each tab, choose the `...` menu and click **Download CSV**.
+Наборы данных разделены по вкладкам, содержимое которых можно скачать по отдельности. На нужной вкладке откройте меню `...` и выберите **Download CSV** («Скачать CSV»).
 
 ![](airtable-images/download-csv.png)
 
-## Field-specific comments
+<a id="field-specific-comments"></a>
+## Комментарии к полям
 
-Column headers with an "i" symbol contain explanatory details. Hover on this icon to view comments.
+Заголовки столбцов со значком «i» содержат пояснения. Наведите указатель на значок, чтобы прочитать комментарии.
 
 ![](airtable-images/field-specific-comments.png)

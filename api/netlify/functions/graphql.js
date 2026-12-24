@@ -5,907 +5,907 @@ const fs = require('fs');
 const path = require('path');
 
 const typeDefs = gql`
-  # ── Filter input types ───────────────────────────────────────────────────────
+  # ── Типы входных данных фильтра ───────────────────────────────────────────────────
 
   """
-  Filter a string field. All specified sub-fields are combined with AND logic.
+  Фильтрация строкового поля. Все указанные подполя объединяются с логикой AND.
   """
   input StringFilter {
-    "Exact, case-sensitive match. Example: { eq: \\"Genesis\\" }"
+    "Точное совпадение с учетом регистра. Пример: { eq: \\"Генезис\\" }"
     eq: String
-    "Case-insensitive substring match. Example: { contains: \\"samuel\\" }"
+    "Соответствие подстроки без учета регистра. Пример: { contains: \\"самуил\\" }"
     contains: String
   }
 
   """
-  Filter an integer field. All specified sub-fields are combined with AND logic.
+  Фильтрация целочисленного поля. Все указанные подполя объединяются с логикой AND.
   """
   input IntFilter {
-    "Exact match. Example: { eq: 1 }"
+    "Точное совпадение. Пример: { eq: 1 }"
     eq: Int
-    "Greater than or equal. Example: { gte: 100 }"
+    "Больше или равно. Пример: { gte: 100 }"
     gte: Int
-    "Less than or equal. Example: { lte: 500 }"
+    "Меньше или равно. Пример: { lte: 500 }"
     lte: Int
   }
 
   """
-  Filter a boolean field.
+  Фильтрация логического поля.
   """
   input BooleanFilter {
-    "Exact match. Example: { eq: true }"
+    "Точное совпадение. Пример: { eq: true }"
     eq: Boolean
   }
 
   """
-  Filter arguments for the books query. All fields are combined with AND logic.
+  Аргументы фильтра для запроса книг. Все поля объединены логикой AND.
 
-  Examples:
-  - New Testament books: { testament: { eq: "New Testament" } }
-  - Books with "samuel" in the name: { bookName: { contains: "samuel" } }
-  - First five books: { bookOrder: { gte: 1, lte: 5 } }
+  Примеры:
+  – Книги Нового Завета: { testament: { eq: "Новый Завет" } }
+  – Книги со словом «Самуил» в названии: { bookName: { contains: "самуил" } }
+  — Первые пять книг: { bookOrder: { gte: 1, lte: 5 } }
   """
   input BookFilter {
-    "Filter by record ID"
+    "Фильтровать по записи ID"
     id: StringFilter
-    "Full book name, e.g. \\"Genesis\\", \\"Revelation\\""
+    "Полное название книги: например, \\"Генезис\\", \\"Откровение\\""
     bookName: StringFilter
-    "OSIS abbreviation, e.g. \\"Gen\\", \\"Rev\\""
+    "OSIS сокращение, например, \\"Gen\\", \\"Rev\\""
     osisName: StringFilter
-    "Short name abbreviation"
+    "Сокращенное имя"
     shortName: StringFilter
-    "Canon division: \\"Old Testament\\" or \\"New Testament\\""
+    "Каноническое подразделение: \\"Старый Завет\\" или \\"Новый Завет\\""
     testament: StringFilter
-    "Canonical section: \\"Pentateuch\\", \\"Gospels\\", \\"Epistles\\", etc."
+    "Канонический раздел: \\"Пятикнижие\\", \\"Евангелия\\", \\"Послания\\" и т. д."
     bookDiv: StringFilter
-    "Canonical order (1 = Genesis, 66 = Revelation)"
+    "Канонический порядок (1 = Генезис, 66 = Откровение)"
     bookOrder: IntFilter
-    "Number of chapters in the book"
+    "Количество глав в книге"
     chapterCount: IntFilter
-    "Total number of verses in the book"
+    "Общее количество стихов в книге"
     verseCount: IntFilter
-    "URL-friendly slug, e.g. \\"gen\\", \\"rev\\""
+    "идентификатор для URL, например, \\"gen\\", \\"rev\\""
     slug: StringFilter
   }
 
   """
-  Filter arguments for the chapters query. All fields are combined with AND logic.
+  Аргументы фильтра для запроса глав. Все поля объединены логикой AND.
 
-  Examples:
-  - All Genesis chapters: { osisRef: { contains: "Gen" } }
-  - Chapter 1 of any book: { chapterNum: { eq: 1 } }
-  - Chapters with many people: { peopleCount: { gte: 50 } }
+  Примеры:
+  — Все главы книги Генезис: { osisRef: { contains: "Gen" } }
+  — Глава 1 любой книги: { chapterNum: { eq: 1 } }
+  — Главы с большим количеством людей: { peopleCount: { gte: 50 } }
   """
   input ChapterFilter {
-    "Filter by record ID"
+    "Фильтр по записи ID"
     id: StringFilter
-    "OSIS reference, e.g. \\"Gen.1\\", \\"John.3\\""
+    "OSIS, ссылка, например, \\"Gen.1\\", \\"John.3\\""
     osisRef: StringFilter
-    "URL-friendly slug, e.g. \\"gen_1\\""
+    "идентификатор для URL, например, \\"gen_1\\""
     slug: StringFilter
-    "Chapter number within its book"
+    "Номер главы в книге"
     chapterNum: IntFilter
-    "Number of distinct people mentioned in this chapter"
+    "Количество отдельных людей, упомянутых в этой главе"
     peopleCount: IntFilter
-    "Number of distinct places mentioned in this chapter"
+    "Количество отдельных мест, упомянутых в этой главе"
     placesCount: IntFilter
-    "Number of writers attributed to this chapter"
+    "Число авторов, приписываемых этой главе"
     writerCount: IntFilter
   }
 
   """
-  Filter arguments for the verses query. All fields are combined with AND logic.
+  Аргументы фильтра для запроса стихов. Все поля объединены логикой AND.
 
-  Examples:
-  - A specific verse: { osisRef: { eq: "Gen.1.1" } }
-  - Verses from the NT ministry period: { yearNum: { gte: 30, lte: 33 } }
-  - Full-text search: { verseText: { contains: "God so loved" } }
+  Примеры:
+  – Конкретный стих: { osisRef: { eq: "Gen.1.1" } }
+  – Стихи периода служения Нового Завета: { yearNum: { gte: 30, lte: 33 } }
+  – Полнотекстовый поиск: { verseText: { contains: "God so loved" } }
   """
   input VerseFilter {
-    "Filter by record ID"
+    "Фильтрация по записи ID"
     id: StringFilter
-    "OSIS reference, e.g. \\"Gen.1.1\\", \\"John.3.16\\""
+    "OSIS ссылка, например, \\"Gen.1.1\\", \\"John.3.16\\""
     osisRef: StringFilter
-    "Case-insensitive substring search across verse text"
+    "Поиск подстроки без учета регистра по тексту стиха"
     verseText: StringFilter
-    "Approximate year of the verse (Ussher dates via the Treasury of Scripture Knowledge); ISO 8601 astronomical year, e.g. -4003 = 4004 BC"
+    "Приблизительный год стиха (даты Ашера взяты из Сокровищницы знаний Священных Писаний); ISO 8601 астрономический год, например, -4003 = 4004 г. до н. э."
     yearNum: IntFilter
-    "Number of people mentioned in this verse"
+    "Число людей, упомянутых в этом стихе"
     peopleCount: IntFilter
-    "Publication status: \\"publish\\" or \\"draft\\""
+    "Статус публикации: \\"publish\\" или \\"draft\\""
     status: StringFilter
   }
 
   """
-  Filter arguments for the people query. All fields are combined with AND logic.
+  Аргументы фильтра для запроса людей. Все поля объединены логикой AND.
 
-  Examples:
-  - All women: { gender: { eq: "Female" } }
-  - People named Mary: { name: { contains: "mary" } }
-  - Major figures: { verseCount: { gte: 200 } }
-  - By slug: { slug: { eq: "moses_2108" } }
+  Примеры:
+  – Все женщины: { gender: { eq: "Женский" } }
+  – Люди по имени Мэри: { name: { contains: "mary" } }
+  – Основные фигуры: { verseCount: { gte: 200 } }
+  – По идентификатору: { slug: { eq: "moses_2108" } }
   """
   input PersonFilter {
-    "Filter by record ID"
+    "Фильтровать по записи ID"
     id: StringFilter
-    "Primary name, e.g. \\"Moses\\", \\"Mary\\""
+    "Основное имя, например, \\"Моисей\\", \\"Мария\\""
     name: StringFilter
-    "Display title (may include disambiguation, e.g. \\"Mary Magdalene\\")"
+    "Отображаемый заголовок (может включать в себя пояснения, например, \\"Мария Магдалина\\")"
     displayTitle: StringFilter
-    "Internal lookup key, e.g. \\"moses_2108\\""
+    "Внутренний ключ поиска, например, \\"moses_2108\\""
     personLookup: StringFilter
-    "Gender: \\"Male\\" or \\"Female\\""
+    "Пол: \\"Мужской\\" или \\"Женский\\""
     gender: StringFilter
-    "URL-friendly slug"
+    "идентификатор для URL"
     slug: StringFilter
-    "Alternate names or titles this person is known by"
+    "Альтернативные имена или титулы, которые этот человек известен под"
     alsoCalled: StringFilter
-    "Alphabetical grouping letter"
+    "Буква алфавитной группировки"
     alphaGroup: StringFilter
-    "Record status"
+    "Статус записи"
     status: StringFilter
-    "Whether this person's identity is disputed or unclear"
+    "Является ли личность этого человека спорной или неясной"
     ambiguous: BooleanFilter
-    "Whether this is a proper name (vs. a title or role)"
+    "Является ли это именем собственным (а не титулом или ролью)"
     isProperName: BooleanFilter
-    "Number of verses this person appears in"
+    "Количество стихов, в которых этот человек появляется в"
     verseCount: IntFilter
-    "Earliest estimated year of activity (negative = BC)"
+    "Самый ранний предполагаемый год деятельности (отрицательный = BC)"
     minYear: IntFilter
-    "Latest estimated year of activity (negative = BC)"
+    "Последний предполагаемый год деятельности (отрицательный = BC)"
     maxYear: IntFilter
   }
 
   """
-  Filter arguments for the places query. All fields are combined with AND logic.
+  Фильтрация аргументов для запроса мест. Все поля объединены логикой AND.
 
-  Examples:
-  - Rivers and seas: { featureType: { eq: "Water" } }
-  - Places with Jordan in the name: { kjvName: { contains: "jordan" } }
-  - Exact match: { kjvName: { eq: "Jerusalem" } }
-  - Major locations: { verseCount: { gte: 400 } }
+  Примеры:
+  – Реки и моря: { featureType: { eq: "Водный объект" } }
+  – Места с Иорданией в названии: { kjvName: { contains: "jordan" } }
+  – Точное совпадение: { kjvName: { eq: "Иерусалим" } }
+  – Основные местоположения: { verseCount: { gte: 400 } }
   """
   input PlaceFilter {
-    "Filter by record ID"
+    "Фильтровать по записи ID"
     id: StringFilter
-    "KJV place name, e.g. \\"Jerusalem\\", \\"Egypt\\""
+    "KJV название места, например, \\"Иерусалим\\", \\"Египет\\""
     kjvName: StringFilter
-    "ESV place name (may differ from KJV)"
+    "Название места ESV (может отличаться от KJV)"
     esvName: StringFilter
-    "Display title (may include disambiguation)"
+    "Отображаемый заголовок (может включать значения неоднозначности)"
     displayTitle: StringFilter
-    "Internal lookup key, e.g. \\"jerusalem_1\\""
+    "Внутренний ключ поиска, например, \\"jerusalem_1\\""
     placeLookup: StringFilter
-    "Geographic feature type: \\"City\\", \\"Water\\", \\"Mountain\\", \\"Region\\", \\"Country\\", etc."
+    "Тип географического объекта: \\"Город\\", \\"Водный объект\\", \\"Гора\\", \\"Регион\\", \\"Страна\\" и т. д."
     featureType: StringFilter
-    "More specific feature sub-type"
+    "Более конкретный подтип объекта"
     featureSubType: StringFilter
-    "URL-friendly slug"
+    "идентификатор для URL"
     slug: StringFilter
-    "Alphabetical grouping letter"
+    "Буква алфавитной группировки"
     alphaGroup: StringFilter
-    "Retired 2026-10-13 for places; matches nothing once the data no longer carries it"
+    "Выведен из эксплуатации 13 октября 2026 г. для мест; ничего не соответствует, если данные больше не содержат этого"
     status: StringFilter
-    "Whether this place's identification is disputed"
+    "Оспаривается ли идентификация этого места"
     ambiguous: BooleanFilter
-    "Number of verses that mention this place"
+    "Количество стихов, в которых упоминается это место"
     verseCount: IntFilter
   }
 
   """
-  Filter arguments for the events query. All fields are combined with AND logic.
+  Аргументы фильтра для запроса событий. Все поля объединены логикой AND.
 
-  Examples:
-  - Events about creation: { title: { contains: "creation" } }
-  - A specific event: { eventID: { eq: 1 } }
-  - Events in a time range (BC): { sortKey: { gte: -1000, lte: -900 } }
-  - Exact title: { title: { eq: "Exodus from Egypt" } }
+  Примеры:
+  — События о создании: { title: { contains: "creation" } }
+  — Конкретное событие: { eventID: { eq: 1 } }
+  — События во временном диапазоне (BC): { sortKey: { gte: -1000, lte: -900 } }
+  — Точное название: { title: { eq: "Exodus from Египет" } }
   """
   input EventFilter {
-    "Filter by record ID"
+    "Фильтровать по записи ID"
     id: StringFilter
-    "Event title, e.g. \\"Creation of all things\\""
+    "Название события, например, \\"Сотворение всего\\""
     title: StringFilter
-    "Additional notes about the event"
+    "Дополнительные примечания о событии"
     notes: StringFilter
-    "Start date string (may be a year number as string)"
+    "Строка даты начала (может быть номером года в виде строки)"
     startDate: StringFilter
-    "Duration string, e.g. \\"7D\\" (7 days), \\"40Y\\" (40 years)"
+    "Строка продолжительности, например, \\"7D\\" (7 дней), \\"40Y\\" (40 лет)"
     duration: StringFilter
-    "Type of time lag: \\"YR\\", \\"DAY\\", etc."
+    "Тип временной задержки: \\"YR\\", \\"DAY\\" и т. д."
     lagType: StringFilter
-    "Whether this event spans a range of time rather than a point"
+    "Охватывает ли это событие диапазон времени, а не точку."
     rangeFlag: BooleanFilter
-    "Sequential event ID number"
+    "Последовательное событие ID Номер"
     eventID: IntFilter
-    "Numeric sort key representing approximate year (negative = BC). Use gte/lte for time ranges."
+    "Числовой ключ сортировки, представляющий приблизительный год (отрицательный = BC). Используйте gte/lte для временных диапазонов."
     sortKey: IntFilter
   }
 
   """
-  Filter arguments for the peopleGroups query. All fields are combined with AND logic.
+  Аргументы фильтра для запроса PeopleGroups. Все поля объединены логикой AND.
 
-  Examples:
-  - Exact group: { groupName: { eq: "Tribe of Levi" } }
-  - All tribes: { groupName: { contains: "tribe" } }
+  Примеры:
+  — Точная группа: { groupName: { eq: "Племя Левия" } }
+  — Все племена: { groupName: { contains: "tribe" } }
   """
   input PeopleGroupFilter {
-    "Filter by record ID"
+    "Фильтровать по записи ID"
     id: StringFilter
-    "Group name, e.g. \\"Tribe of Levi\\", \\"The Twelve Apostles\\""
+    "Имя группы, например, \\"Колено Левия\\", \\"Апостолы\\""
     groupName: StringFilter
   }
 
   """
-  Filter arguments for the easton query. All fields are combined with AND logic.
+  Аргументы фильтра для запроса Easton. Все поля объединены логикой AND.
 
-  Examples:
-  - A specific entry: { termLabel: { eq: "Aaron" } }
-  - Person entries only: { matchType: { eq: "person" } }
-  - Entries mentioning Jerusalem: { dictText: { contains: "Jerusalem" } }
+  Примеры:
+  – отдельная запись: { termLabel: { eq: "Аарон" } }
+  – только записи о людях: { matchType: { eq: "person" } }
+  – записи, упоминающие Иерусалим: { dictText: { contains: "Иерусалим" } }
   """
   input EastonFilter {
-    "Filter by record ID"
+    "Фильтровать по записи ID"
     id: StringFilter
-    "Dictionary term label, e.g. \\"Aaron\\", \\"Baptism\\""
+    "Метка термина словаря, например, \\"Аарон\\", \\"Крещение\\""
     termLabel: StringFilter
-    "Dictionary lookup key"
+    "Ключ поиска по словарю"
     dictLookup: StringFilter
-    "Match type: \\"person\\", \\"place\\", or \\"unmatched\\""
+    "Тип соответствия: \\"person\\", \\"place\\" или \\"unmatched\\""
     matchType: StringFilter
-    "Case-insensitive substring search within the definition text"
+    "Поиск подстроки без учета регистра в тексте определения"
     dictText: StringFilter
   }
 
-  # ── Core types ────────────────────────────────────────────────────────────────
+  # ── Основные типы ─────────────────────────────────────────────────────────────
 
   """
-  A book of the Bible. Contains metadata, canonical ordering, and links to
-  its chapters, verses, writers, and places where it was written.
+  Книга Библии. Содержит метаданные, канонический порядок и ссылки на
+  , его главы, стихи, авторов и места, где он был написан.
   """
   type Book {
-    "Unique record ID"
+    "Уникальная запись ID"
     id: String!
-    "OSIS standard abbreviation, e.g. \\"Gen\\", \\"Matt\\""
+    "OSIS Стандартное сокращение например, \\"Gen\\", \\"Matt\\""
     osisName: String
-    "Full book name, e.g. \\"Genesis\\", \\"Matthew\\""
+    "Полное название книги: например, \\"Генезис\\", \\"Матфей\\""
     bookName: String
-    "Number of chapters in this book"
+    "Количество глав в этой книге"
     chapterCount: Int
-    "Canonical section, e.g. \\"Pentateuch\\", \\"Gospels\\", \\"Epistles\\""
+    "Канонический раздел, например, \\"Пятикнижие\\", \\"Евангелия\\", \\"Послания\\""
     bookDiv: String
-    "Short abbreviation, e.g. \\"Ge\\", \\"Mt\\""
+    "Короткое сокращение например, \\"Ge\\", \\"Mt\\""
     shortName: String
-    "Canonical order (1 = Genesis, 66 = Revelation)"
+    "Канонический порядок (1 = Генезис, 66 = Откровение)"
     bookOrder: Int
-    "All verses in this book"
+    "Все стихи в этой книге"
     verses: [Verse]
-    "Estimated year(s) the book was written"
+    "Предполагаемый год(а) написания книги"
     yearWritten: [String]
-    "Place(s) where the book was written"
+    "Место(а), где была написана книга"
     placeWritten: [Place]
-    "Total number of verses in this book"
+    "Общее количество стихов в этой книге"
     verseCount: Int
-    "All chapters in this book"
+    "Все главы в этой книге"
     chapters: [Chapter]
-    "Attributed author(s) of this book"
+    "Приписанный автор(ы) этой книги"
     writers: [Person]
-    "\\"Old Testament\\" or \\"New Testament\\""
+    "\\"Старый Завет\\" или \\"Новый Завет\\""
     testament: String
-    "URL-friendly slug, e.g. \\"gen\\", \\"matt\\""
+    "идентификатор для URL, например, \\"gen\\", \\"matt\\""
     slug: String
-    "Number of distinct people mentioned across this book"
+    "Количество отдельных людей, упомянутых в этой книге"
     peopleCount: Int
-    "Number of distinct places mentioned across this book"
+    "Количество отдельных мест, упомянутых в этой книге"
     placeCount: Int
   }
 
   """
-  A single chapter within a book of the Bible.
+  Отдельная глава в книге Библии.
   """
   type Chapter {
-    "Unique record ID"
+    "Уникальная запись ID"
     id: String!
-    "OSIS reference, e.g. \\"Gen.1\\", \\"John.3\\""
+    "Ссылка OSIS, например, \\"Gen.1\\", \\"John.3\\""
     osisRef: String
-    "The book this chapter belongs to"
+    "Книга, которой принадлежит эта глава"
     book: [Book]
-    "Chapter number within its book"
+    "Номер главы в книге"
     chapterNum: Int
-    "Attributed writer(s) of this chapter"
+    "Указанный автор(ы) этой главы"
     writer: [Person]
-    "All verses in this chapter"
+    "Все стихи в этой главе"
     verses: [Verse]
-    "URL-friendly slug, e.g. \\"gen_1\\""
+    "идентификатор для URL, например, \\"gen_1\\""
     slug: String
-    "Number of distinct people mentioned in this chapter"
+    "Количество отдельных людей, упомянутых в этой главе"
     peopleCount: Int
-    "Number of distinct places mentioned in this chapter"
+    "Количество отдельных мест, упомянутых в этой главе"
     placesCount: Int
-    "Last modified timestamp"
+    "Временная метка последнего изменения"
     modified: String
-    "Number of writers attributed to this chapter"
+    "Число авторов, приписываемых этой главе"
     writerCount: Int
   }
 
   """
-  A single verse of the Bible, including its text and all linked entities
-  (people, places, events, groups).
+  Один стих Библии, включая его текст и все связанные объекты
+  (люди, места, события, группы).
   """
   type Verse {
-    "Unique record ID"
+    "Уникальная запись ID"
     id: String!
-    "OSIS reference, e.g. \\"Gen.1.1\\", \\"John.3.16\\""
+    "Ссылка OSIS, например, \\"Gen.1.1\\", \\"John.3.16\\""
     osisRef: String
-    "Verse number within its chapter"
+    "Номер стиха в главе"
     verseNum: String
-    "Full KJV verse text"
+    "Полный текст стиха KJV"
     verseText: String
-    "The book this verse belongs to"
+    "Книга, которой принадлежит этот стих"
     book: [Book]
-    "People mentioned or referenced in this verse"
+    "Люди, упомянутые или упомянутые в этом стихе"
     people: [Person]
-    "Number of people mentioned in this verse"
+    "Количество людей, упомянутых в этом стихе"
     peopleCount: Int
-    "Places mentioned or referenced in this verse"
+    "Места, упомянутые или упомянутые в этом стихе"
     places: [Place]
-    "Number of places mentioned in this verse"
+    "Количество мест, упомянутых в этом стихе"
     placesCount: Int
-    "Approximate year of the verse (Ussher dates via the Treasury of Scripture Knowledge); ISO 8601 astronomical year, e.g. -4003 = 4004 BC"
+    "Приблизительный год стиха (даты Ашера взяты из Сокровищницы знаний Священного Писания); ISO 8601 астрономический год, например, -4003 = 4004 г. до н. э."
     yearNum: Int
-    "People groups mentioned in this verse"
+    "Группы людей, упомянутые в этом стихе"
     peopleGroups: [PeopleGroup]
-    "The chapter this verse belongs to"
+    "Глава, в которой этот стих принадлежит"
     chapter: [Chapter]
-    "Publication status: \\"publish\\" or \\"draft\\""
+    "Статус публикации: \\"publish\\" или \\"draft\\""
     status: String
-    "Verse text with Markdown entity links"
+    "Текст стиха со ссылками на объекты Markdown"
     mdText: String
-    "Verse text with rich-text formatting"
+    "Текст стиха с форматированным текстом форматирование"
     richText: String
-    "Legacy verse ID string"
+    "Устаревший стих ID строка"
     verseID: String
-    "Last modified timestamp"
+    "Временная метка последнего изменения"
     modified: String
-    "Biblical events that include this verse"
+    "Библейские события, включающие этот стих."
     event: [Event]
   }
 
   """
-  A biblical person, including biographical data, family relationships,
-  and links to verses, groups, places, and events.
+  Библейский человек, включая биографические данные, семейные отношения,
+  и ссылки на стихи, группы, места и события.
   """
   type Person {
-    "Unique record ID"
+    "Уникальная запись ID"
     id: String!
-    "Internal lookup key, e.g. \\"moses_2108\\""
+    "Внутренний ключ поиска, например, \\"moses_2108\\""
     personLookup: String
-    "Sequential person ID number"
+    "Последовательное лицо ID Номер"
     personID: Int
-    "Primary name, e.g. \\"Moses\\", \\"Mary\\""
+    "Основное имя, например, \\"Моисей\\", \\"Мария\\""
     name: String
-    "Surname or family name, if applicable"
+    "Фамилия или фамилия, если применимо"
     surname: String
-    "Whether this is a proper name (vs. a title or collective role)"
+    "Является ли это именем собственным (а не титулом или коллективной ролью)"
     isProperName: Boolean
-    "\\"Male\\" or \\"Female\\""
+    "\\"Мужской\\" или \\"Женский\\""
     gender: String
     """
-    Estimated birth year, following the chronology of Dr. Floyd Nolen Jones (e.g. -1573).
+    Предполагаемый год рождения, следуя хронологии доктора Флойда Нолена Джонса (например,-1573).
 
-    ISO 8601 astronomical year numbering, the same as Event.startDate: 0 = 1 BC,
-    -1573 = 1574 BC, -4003 = 4004 BC. Positive values are AD years (e.g. 30 = AD 30).
+    ISO 8601 нумерация астрономического года, такая же, как Event.startDate: 0 = 1 до н.э.,
+    -1573 = 1574 до н.э., -4003 = 4004 до н.э. Положительные значения соответствуют годам нашей эры (например, 30 = 30 года нашей эры).
     """
     birthYear: Int
     """
-    Estimated death year, same convention as birthYear (e.g. -1014 = 1015 BC).
-    Positive values are AD years (e.g. 96 = AD 96).
+    Предполагаемый год смерти, такой же, как и год рождения (например, -1014 = 1015 до н.э.).
+    Положительные значения соответствуют годам нашей эры (например, 96 = 96 года нашей эры).
     """
     deathYear: Int
-    "People groups this person belongs to (tribes, nations, sects, etc.)"
+    "Группы людей, к которым принадлежит этот человек (племена, нации, секты и т. д.)"
     memberOf: [PeopleGroup]
-    "Place(s) where this person was born"
+    "Место(а), где этот человек родился"
     birthPlace: [Place]
-    "Place(s) where this person died"
+    "Место(а), где этот человек умер"
     deathPlace: [Place]
-    "URL to an external dictionary entry"
+    "URL к записи внешнего словаря"
     dictionaryLink: String
-    "Text of the external dictionary entry"
+    "Текст записи внешнего словаря"
     dictionaryText: String
-    "Legacy events string"
+    "Строка устаревших событий"
     events: String
-    "Number of verses this person appears in"
+    "Количество стихов, в которых этот человек появляется в"
     verseCount: Int
-    "All verses this person appears in"
+    "Все стихи, в которых этот человек появляется в"
     verses: [Verse]
-    "Full siblings (same father and mother)"
+    "Полные братья и сестры (один и тот же отец и мать)"
     siblings: [Person]
-    "Half-siblings sharing the same mother"
+    "Сводные братья и сестры с одной матерью"
     halfSiblingsSameMother: [Person]
-    "Half-siblings sharing the same father"
+    "Сводные братья и сестры с одним отцом"
     halfSiblingsSameFather: [Person]
-    "Chapters attributed to this person as writer"
+    "Главы, приписываемые этому человеку как писателю"
     chaptersWritten: [Chapter]
-    "Mother of this person"
+    "Мать этого человека"
     mother: [Person]
-    "Father of this person"
+    "Отец этого человека"
     father: [Person]
-    "Children of this person"
+    "Дети этого человека"
     children: [Person]
-    "Earliest estimated year of activity (negative = BC)"
+    "Самый ранний предполагаемый год деятельности (отрицательный = BC)"
     minYear: Int
-    "Latest estimated year of activity (negative = BC)"
+    "Последний предполагаемый год деятельности (отрицательный = BC)"
     maxYear: Int
-    "Display title, may include disambiguation"
+    "Отображаемый заголовок, может включать в себя значения"
     displayTitle: String
-    "Record status"
+    "Статус записи"
     status: String
-    "Alphabetical grouping letter"
+    "Буква алфавитной группировки"
     alphaGroup: String
-    "URL-friendly slug, e.g. \\"moses_2108\\""
+    "идентификатор для URL, например, \\"moses_2108\\""
     slug: String
-    "Spouses or partners"
+    "Супруги или партнеры"
     partners: [Person]
-    "Alternate names or titles this person is also known by"
+    "Альтернативные имена или титулы, которые этот человек также известен под"
     alsoCalled: String
-    "Whether this person's identity is disputed or unclear"
+    "Является ли личность этого человека спорной или неясной"
     ambiguous: Boolean
-    "Easton's Bible Dictionary entries linked to this person"
+    "Записи библейского словаря Истона, связанные с этим человеком"
     eastons: [Easton]
-    "Dictionary text snippets"
+    "Фрагменты словарного текста"
     dictText: [String]
-    "Last modified timestamp"
+    "Последний измененная временная метка"
     modified: String
-    "Events this person was involved in, in chronological order"
+    "События, в которых принимал участие этот человек, в хронологическом порядке."
     timeline: [Event]
   }
 
   """
-  A named group of people — a tribe, nation, sect, army, or other collective.
-  Examples: Tribe of Levi, Pharisees, The Twelve Apostles.
+  Именованная группа людей — племя, нация, секта, армия или другой коллектив.
+  Примеры: колено Левия, фарисеи, Двенадцать апостолов.
   """
   type PeopleGroup {
-    "Unique record ID"
+    "Уникальная запись ID"
     id: String!
-    "Group name, e.g. \\"Tribe of Levi\\", \\"Pharisees\\""
+    "Имя группы, например, \\"Колено Левия\\", \\"Фарисеи\\""
     groupName: String
-    "Individual members of this group"
+    "Отдельные члены этой группы"
     members: [Person]
-    "Verses that mention this group"
+    "Стихи, в которых упоминается эта группа"
     verses: [Verse]
-    "Last modified timestamp"
+    "Временная метка последнего изменения"
     modified: String
-    "Legacy events string"
+    "Строка устаревших событий"
     events: String
-    "Events associated with this group"
+    "События, связанные с этой группой"
     eventsDev: [Event]
-    "Parent group(s) this group is a part of"
+    "Родительская группа(ы), частью которой является эта группа"
     partOf: [PeopleGroup]
   }
 
   """
-  A geographical location mentioned in the Bible, with coordinates,
-  feature type, and links to people and events associated with it.
+  Географическое местоположение, упомянутое в Библии, с координатами, типом объекта
+  и ссылками на людей и события, связанные с ним.
   """
   type Place {
-    "Unique record ID"
+    "Уникальная запись ID"
     id: String!
-    "Internal lookup key, e.g. \\"jerusalem_1\\""
+    "Внутренний ключ поиска, например, \\"jerusalem_1\\""
     placeLookup: String
-    "Latitude from the OpenBible dataset"
+    "Широта из набора данных OpenBible"
     openBibleLat: String
-    "Longitude from the OpenBible dataset"
+    "Долгота из набора данных OpenBible"
     openBibleLong: String
-    "Place name as it appears in the KJV"
+    "Название места, как оно отображается в KJV"
     kjvName: String
-    "Place name as it appears in the ESV"
+    "Название места, как оно появляется в ESV"
     esvName: String
-    "Notes or comments about this place"
+    "Примечания или комментарии об этом месте"
     comment: String
-    "Coordinate precision level"
+    "Уровень точности координат"
     precision: String
-    "Geographic feature type: \\"City\\", \\"Water\\", \\"Mountain\\", \\"Region\\", \\"Country\\", etc."
+    "Тип географического объекта: \\"Город\\", \\"Водный объект\\", \\"Гора\\", \\"Регион\\", \\"Страна\\" и т. д."
     featureType: String
-    "The place this record is another name for (Salem -> Jerusalem); null on canonical records"
+    "Место, в котором эта запись является другим названием (Салем -> Иерусалим); null в канонических записях"
     canonicalPlace: Place
-    "On a canonical record, its other names (the records whose canonicalPlace is this one)"
+    "В канонической записи, его другие названия (записи, каноническим местом которых является эта)"
     otherNames: [Place]
-    "Places this place lies within: tribal territory, city, Roman region, kingdom"
+    "Места, которые это место находятся внутри: территория племени, город, римский регион, царство"
     partOf: [Place]
-    "Places that lie within this one"
+    "Места, которые находятся внутри этого"
     parts: [Place]
-    "Places this place lies beside or just outside (Gethsemane -> Jerusalem)"
+    "Места, которые находятся рядом или снаружи (Гефсимания -> Иерусалим)"
     near: [Place]
-    "Places that lie beside this one"
+    "Места, находящиеся рядом с этим"
     nearby: [Place]
-    "First year, for places that existed for a period such as kingdoms (ISO 8601: -1094 = 1095 BC)"
+    "Первый год для мест, существовавших в определенный период, таких как царства (ISO 8601: -1094 = 1095 до н. э.)"
     startYear: Int
-    "Last year, same numbering"
+    "В прошлом году та же нумерация"
     endYear: Int
-    "Retired 2026-10-13; always empty"
+    "Вышел из эксплуатации 13 октября 2026 г.; всегда пусто"
     rootID: [String] @deprecated(reason: "Retired 2026-10-13. Use canonicalPlace for other names of a place.")
-    "Alternate names or aliases"
+    "Альтернативные имена или псевдонимы"
     aliases: String
-    "URL to an external dictionary entry"
+    "URL во внешнюю словарную статью"
     dictionaryLink: String
-    "Text of the external dictionary entry"
+    "Текст внешней словарной статьи"
     dictionaryText: String
-    "Number of verses that mention this place"
+    "Количество стихов, в которых упоминается это место"
     verseCount: Int
-    "Sequential place ID number"
+    "Порядковый номер ID Номер"
     placeID: Int
-    "Recogito annotation URI"
+    "Recogito URI аннотации"
     recogitoUri: String
-    "Latitude from the Recogito dataset"
+    "Широта из набора данных Recogito"
     recogitoLat: String
-    "Longitude from the Recogito dataset"
+    "Долгота из набора данных Recogito"
     recogitoLon: String
-    "People born at this place"
+    "Люди, родившиеся в этом месте"
     peopleBorn: [Person]
-    "People who died at this place"
+    "Люди, умершие в этом месте"
     peopleDied: [Person]
-    "Books written at this place"
+    "Книги, написанные в этом месте"
     booksWritten: [Book]
-    "Verses that mention this place"
+    "Стихи, в которых упоминается это место"
     verses: [Verse]
-    "Recogito annotation status"
+    "Статус аннотации Recogito"
     recogitoStatus: String
-    "Recogito place type"
+    "Тип места Recogito"
     recogitoType: String
-    "Recogito annotation comments"
+    "Комментарии аннотации Recogito"
     recogitoComments: String
-    "Recogito display label"
+    "Отображаемая метка Recogito"
     recogitoLabel: String
-    "Recogito unique ID"
+    "Уникальная Recogito ID"
     recogitoUID: String
-    "People or groups recorded as having been at this place"
+    "Записаны люди или группы как был в этом месте"
     hasBeenHere: String
-    "Preferred latitude (decimal degrees)"
+    "Предпочитаемая широта (десятичные градусы)"
     latitude: String
-    "Preferred longitude (decimal degrees)"
+    "Предпочитаемая долгота (десятичные градусы)"
     longitude: String
-    "Retired 2026-10-13; null"
+    "Вышел на пенсию 13 октября 2026 г.; null"
     status: String @deprecated(reason: "Retired from the places table 2026-10-13.")
-    "Display title, may include disambiguation"
+    "Отображаемый заголовок, может включать в себя значения неоднозначности"
     displayTitle: String
-    "Alphabetical grouping letter"
+    "Буква алфавитной группировки"
     alphaGroup: String
-    "URL-friendly slug"
+    "Идентификатор для URL"
     slug: String
-    "Retired 2026-10-13; always empty"
+    "Выведен из эксплуатации 13 октября 2026 г.; всегда пусто"
     duplicateOf: [Place] @deprecated(reason: "Retired 2026-10-13. Use canonicalPlace.")
-    "Whether this place's identification is disputed"
+    "Оспаривается ли идентификация этого места"
     ambiguous: Boolean
-    "Easton's Bible Dictionary entries linked to this place"
+    "Записи библейского словаря Истона, связанные с этим местом"
     eastons: [Easton]
-    "Dictionary text snippets"
+    "Фрагменты словарного текста"
     dictText: [String]
-    "Last modified timestamp"
+    "Временная метка последнего изменения"
     modified: String
-    "Events that took place here"
+    "События, которые произошли здесь"
     eventsHere: [Event]
-    "More specific feature sub-type"
+    "Более конкретный подтип функции"
     featureSubType: String
   }
 
   """
-  A biblical event — a narrative occurrence with a title, timeframe,
-  participants, locations, and linked verses.
+  Библейское событие — повествовательное событие с названием, временными рамками, участниками
+  , местами и связанными стихами.
 
-  sortKey is a float representing the approximate year (negative = BC),
-  useful for chronological ordering and range filtering.
+  sortKey — это число с плавающей запятой, представляющее приблизительный год (отрицательное значение = до нашей эры),
+  полезно для хронологического упорядочения и фильтрации диапазона.
   """
   type Event {
-    "Unique record ID"
+    "Уникальная запись ID"
     id: String!
-    "Event title, e.g. \\"Creation of all things\\", \\"Baptism of Jesus\\""
+    "Название события, например, \\"Сотворение всего\\", \\"Крещение Иисуса\\""
     title: String
-    "Start date (Jones chronology): an ISO 8601 astronomical year (\\"-4003\\" = 4004 BC) or a YYYY-MM-DD date (\\"0030-04-04\\")"
+    "Дата начала (хронология Джонса): ISO 8601 астрономический год (\\"-4003\\" = 4004 г. до н.э.) или дата ГГГГ-ММ-ДД (\\"0030-04-04\\")"
     startDate: String
-    "Duration string, e.g. \\"7D\\" (7 days), \\"40Y\\" (40 years)"
+    "Строка продолжительности, например, \\"7D\\" (7 дней), \\"40Y\\" (40 лет)"
     duration: String
-    "People who participated in this event"
+    "Люди, принимавшие участие в этом событии"
     participants: [Person]
-    "Places where this event occurred"
+    "Места, где произошло это событие"
     locations: [Place]
-    "Verses that describe or relate to this event"
+    "Стихи, описывающие или относящиеся к этому событию"
     verses: [Verse]
-    "The event that immediately precedes this one in the narrative"
+    "Событие, которое непосредственно предшествует этому событию в повествовании"
     predecessor: [Event]
-    "Time lag value between predecessor and this event"
+    "Значение временного лага между предшественником и этим событием"
     lag: String
-    "Parent event(s) this event is part of"
+    "Родительское событие(я), это событие является частью"
     partOf: [Event]
-    "Additional notes about this event"
+    "Дополнительные примечания об этом событии"
     notes: String
-    "Sort string based on verse reference"
+    "Сортировка строки на основе ссылки на стих"
     verseSort: String
-    "People groups involved in this event"
+    "Группы людей, участвующие в этом событии"
     groups: [PeopleGroup]
-    "Last modified timestamp"
+    "Временная метка последнего изменения"
     modified: String
-    "Numeric sort key representing approximate year (negative = BC)"
+    "Числовой ключ сортировки, представляющий приблизительный год (отрицательный = до нашей эры)"
     sortKey: Float
-    "Whether this event spans a range of time rather than a single point"
+    "Охватывает ли это событие диапазон времени, а не одну точку"
     rangeFlag: Boolean
-    "Type of time lag to the predecessor: \\"YR\\", \\"DAY\\", etc."
+    "Тип временной задержки по сравнению с предшественником: \\"YR\\", \\"DAY\\" и т. д."
     lagType: String
-    "Sequential event ID number"
+    "Последовательное событие ID Номер"
     eventID: Int
   }
 
   """
-  An entry from Easton's Bible Dictionary, optionally linked to
-  a person or place in the dataset.
+  Запись из Библейского словаря Истона, опционально связанная с
+  человеком или местом в наборе данных.
   """
   type Easton {
-    "Unique record ID"
+    "Уникальная запись ID"
     id: String!
-    "Dictionary lookup key"
+    "Ключ поиска в словаре"
     dictLookup: String
-    "Term identifier within the dictionary"
+    "Идентификатор термина в словаре"
     termID: String
-    "The dictionary term (heading), e.g. \\"Aaron\\", \\"Baptism\\""
+    "Термин словаря (заголовок), например, \\"Аарон\\", \\"Крещение\\""
     termLabel: String
-    "Definition paragraph ID"
+    "Параграф определения ID"
     defId: String
-    "Whether the entry includes a list"
+    "Включает ли запись список"
     hasList: String
-    "Item number within a multi-part entry"
+    "Номер позиции в записи, состоящей из нескольких частей"
     itemNum: Int
-    "How this entry was matched to dataset records: \\"person\\", \\"place\\", or \\"unmatched\\""
+    "Как эта запись сопоставлялась с записями набора данных: \\"person\\", \\"place\\" или \\"unmatched\\""
     matchType: String
-    "Slugs of matched records"
+    "Слаги совпадающих записей"
     matchSlugs: String
-    "Full definition text"
+    "Полный текст определения"
     dictText: String
-    "Person records linked to this dictionary entry"
+    "Записи о людях, связанные с этой словарной статьей"
     personLookup: [Person]
-    "Place records linked to this dictionary entry"
+    "Записи о местах, связанные с этой словарной статьей"
     placeLookup: [Place]
-    "Index position within the dictionary"
+    "Индексная позиция в словаре"
     index: Int
   }
 
-  # ── Queries ───────────────────────────────────────────────────────────────────
+  # ── Запросы ───────────────────────────────────────────────────────────
 
   type Query {
     """
-    Return books of the Bible, optionally filtered and paginated.
+    Возврат книг Библии, опционально отфильтрованных и с постраничной разбивкой.
 
-    Examples:
+    Примеры:
     \`\`\`graphql
-    # All New Testament books
-    books(where: { testament: { eq: "New Testament" } }) { bookName chapterCount }
+    # Все книги Нового Завета
+    books(where: { testament: { eq: "Новый Завет" } }) { bookName chapterCount }
 
-    # Books with "samuel" in the name
-    books(where: { bookName: { contains: "samuel" } }) { bookName }
+    # Книги с именем "Самуил"
+    books(where: { bookName: { contains: "самуил" } }) { bookName }
 
-    # Page 2 of Old Testament books (10 per page)
-    books(where: { testament: { eq: "Old Testament" } }, limit: 10, offset: 10) { bookName }
+    # Страница 2 книг Старого Завета (10 на странице)
+    books(where: { testament: { eq: "Старый Завет" } }, limit: 10, offset: 10) { bookName }
     \`\`\`
     """
     books(
-      "Filter books by one or more fields (AND logic)"
+      "Фильтровать книги по одному или нескольким полям (логика AND)"
       where: BookFilter
-      "Maximum number of results to return"
+      "Максимальное количество возвращаемых результатов"
       limit: Int
-      "Number of results to skip (for pagination)"
+      "Количество результатов, которые нужно пропустить (для нумерации страниц)"
       offset: Int
     ): [Book]
 
     """
-    Return chapters, optionally filtered and paginated.
+    Возвращает главы, опционально отфильтрованные и разбитые на страницы.
 
-    Examples:
+    Примеры:
     \`\`\`graphql
-    # All 50 chapters of Genesis
+    # Все 50 глав книги Генезис
     chapters(where: { osisRef: { contains: "Gen" } }) { osisRef chapterNum }
 
-    # Chapter 1 of every book
+    # Глава 1 каждой книги
     chapters(where: { chapterNum: { eq: 1 } }) { osisRef book { bookName } }
     \`\`\`
     """
     chapters(
-      "Filter chapters by one or more fields (AND logic)"
+      "Фильтрация глав по одному или нескольким полям (логика AND)"
       where: ChapterFilter
-      "Maximum number of results to return"
+      "Максимальное количество возвращаемых результатов"
       limit: Int
-      "Number of results to skip (for pagination)"
+      "Количество результатов, которые нужно пропустить (для нумерации страниц)"
       offset: Int
     ): [Chapter]
 
     """
-    Return verses, optionally filtered and paginated.
+    Возврат стихов, опционально отфильтрованных и разбитых на страницы.
 
-    Examples:
+    Примеры:
     \`\`\`graphql
-    # A specific verse by OSIS reference
+    # Конкретный стих из ссылки OSIS
     verses(where: { osisRef: { eq: "John.3.16" } }) { verseText }
 
-    # Verses from the NT ministry period
+    # Стихи периода служения Нового Завета
     verses(where: { yearNum: { gte: 30, lte: 33 } }, limit: 50) { osisRef verseText }
 
-    # Full-text search within verse text
-    verses(where: { verseText: { contains: "God so loved" } }) { osisRef verseText }
+    # Полнотекстовый поиск по тексту стихов
+    verses(where: { verseText: { contains: "так возлюбил Бог" } }) { osisRef verseText }
     \`\`\`
     """
     verses(
-      "Filter verses by one or more fields (AND logic)"
+      "Фильтрация стихов по одному или нескольким полям (логика AND)"
       where: VerseFilter
-      "Maximum number of results to return"
+      "Максимальное количество возвращаемых результатов"
       limit: Int
-      "Number of results to skip (for pagination)"
+      "Количество результатов, которые нужно пропустить (для нумерации страниц)"
       offset: Int
     ): [Verse]
 
     """
-    Return people, optionally filtered and paginated.
+    Вернуть людей, опционально фильтруется и разбивается на страницы.
 
-    Examples:
+    Примеры:
     \`\`\`graphql
-    # All women in the dataset
-    people(where: { gender: { eq: "Female" } }) { name verseCount }
+    # Все женщины в наборе данных
+    people(where: { gender: { eq: "Женский" } }) { name verseCount }
 
-    # Major figures (appearing in 200+ verses)
+    # Основные фигуры (входят в более чем 200 стихов)
     people(where: { verseCount: { gte: 200 } }) { name verseCount }
 
-    # Look up by slug
+    # Поиск по ярлыку
     people(where: { slug: { eq: "moses_2108" } }) { name father { name } }
     \`\`\`
     """
     people(
-      "Filter people by one or more fields (AND logic)"
+      "Фильтрация людей по одному или нескольким полям (AND) логика)"
       where: PersonFilter
-      "Maximum number of results to return"
+      "Максимальное количество возвращаемых результатов"
       limit: Int
-      "Number of results to skip (for pagination)"
+      "Число пропущенных результатов (для разбиения на страницы)"
       offset: Int
     ): [Person]
 
     """
-    Return places, optionally filtered and paginated.
+    Возвращаемые места, дополнительно отфильтрованные и разбитые на страницы.
 
-    Examples:
+    Примеры:
     \`\`\`graphql
-    # Rivers and seas
-    places(where: { featureType: { eq: "Water" } }) { kjvName latitude longitude }
+    # Реки и моря
+    places(where: { featureType: { eq: "Водный объект" } }) { kjvName latitude longitude }
 
-    # Places with "jordan" in the name
-    places(where: { kjvName: { contains: "jordan" } }) { kjvName verseCount }
+    # Места с «Иорданом» в названии
+    places(where: { kjvName: { contains: "иордан" } }) { kjvName verseCount }
 
-    # Major locations (400+ verse mentions)
+    # Основные места (более 400 упоминаний в стихах)
     places(where: { verseCount: { gte: 400 } }) { kjvName verseCount }
     \`\`\`
     """
     places(
-      "Filter places by one or more fields (AND logic)"
+      "Фильтровать места по одному или нескольким полям (логика AND)"
       where: PlaceFilter
-      "Maximum number of results to return"
+      "Максимальное количество возвращаемых результатов"
       limit: Int
-      "Number of results to skip (for pagination)"
+      "Количество результатов, которые нужно пропустить (для нумерации страниц)"
       offset: Int
     ): [Place]
 
     """
-    Return events, optionally filtered and paginated.
+    Возвращать события, опционально фильтруемые и разбиты на страницы.
 
-    Events are sorted by their natural dataset order. Use sortKey for
-    chronological ordering (negative values = BC).
+    События сортируются в соответствии с их естественным порядком в наборе данных. Используйте sortKey для хронологического порядка
+    (отрицательные значения = BC).
 
-    Examples:
+    Примеры:
     \`\`\`graphql
-    # Events with "exodus" in the title
-    events(where: { title: { contains: "exodus" } }) {
+    # События с «исходом» в заголовке
+    events(where: { title: { contains: "исход" } }) {
       title startDate participants { name }
     }
 
-    # A specific event by ID
+    # Конкретное событие ID
     events(where: { eventID: { eq: 1 } }) { title startDate }
 
-    # Events in a chronological range (1000–900 BC)
+    # События в хронологическом диапазоне (1000–900 гг. до н.э.)
     events(where: { sortKey: { gte: -1000, lte: -900 } }) {
       title sortKey locations { kjvName }
     }
 
-    # First 20 events
+    # Первые 20 событий
     events(limit: 20) { title startDate sortKey }
     \`\`\`
     """
     events(
-      "Filter events by one or more fields (AND logic)"
+      "Фильтровать события по одному или нескольким полям (логика AND)"
       where: EventFilter
-      "Maximum number of results to return"
+      "Максимальное количество возвращаемых результатов"
       limit: Int
-      "Number of results to skip (for pagination)"
+      "Количество результатов, которые нужно пропустить (для нумерации страниц)"
       offset: Int
     ): [Event]
 
     """
-    Return people groups (tribes, nations, sects, etc.), optionally filtered.
+    Возвращать группы людей (племена, нации, секты и т. д.), опционально отфильтрованные.
 
-    Examples:
+    Примеры:
     \`\`\`graphql
-    # All tribes
-    peopleGroups(where: { groupName: { contains: "tribe" } }) { groupName members { name } }
+    # Все племена
+    peopleGroups(where: { groupName: { contains: "колено" } }) { groupName members { name } }
 
-    # An exact group
-    peopleGroups(where: { groupName: { eq: "The Twelve Apostles" } }) {
+    # Точная группа
+    peopleGroups(where: { groupName: { eq: "Апостолы" } }) {
       groupName members { name }
     }
     \`\`\`
     """
     peopleGroups(
-      "Filter groups by one or more fields (AND logic)"
+      "Фильтровать группы по одному или нескольким полям (логика AND)"
       where: PeopleGroupFilter
-      "Maximum number of results to return"
+      "Максимальное количество возвращаемых результатов"
       limit: Int
-      "Number of results to skip (for pagination)"
+      "Количество результатов для пропуска (для разбиения на страницы)"
       offset: Int
     ): [PeopleGroup]
 
     """
-    Return entries from Easton's Bible Dictionary, optionally filtered.
+    Возвращает записи из Библейского словаря Истона, с возможностью фильтрации.
 
-    Examples:
+    Примеры:
     \`\`\`graphql
-    # Look up a specific term
-    easton(where: { termLabel: { eq: "Aaron" } }) { termLabel dictText }
+    # Найдите конкретный термин
+    easton(where: { termLabel: { eq: "Аарон" } }) { termLabel dictText }
 
-    # All person-matched entries
+    # Все записи, соответствующие человеку
     easton(where: { matchType: { eq: "person" } }, limit: 20) { termLabel personLookup { name } }
     \`\`\`
     """
     easton(
-      "Filter dictionary entries by one or more fields (AND logic)"
+      "Фильтровать записи словаря по одному или нескольким полям (логика AND)"
       where: EastonFilter
-      "Maximum number of results to return"
+      "Максимальное количество возвращаемых результатов"
       limit: Int
-      "Number of results to skip (for pagination)"
+      "Количество результатов, которые нужно пропустить (для нумерации страниц)"
       offset: Int
     ): [Easton]
 
     """
-    Full-text search across verses by OSIS reference or verse text.
-    Returns all verses where the input string appears in either field.
+    Полнотекстовый поиск по стихам по ссылке OSIS или по тексту стиха.
+    Возвращает все стихи, в которых входная строка встречается в любом поле.
 
-    Example: searchVerses(input: "John.3.16") or searchVerses(input: "God so loved")
+    Пример: searchVerses(input: "John.3.16") или searchVerses(input: "так возлюбил Бог")
     """
     searchVerses(
-      "Text to search for in osisRef or verseText (case-insensitive)"
+      "Текст для поиска в osisRef или verseText (регистронезависимо)"
       input: String!
     ): [Verse]
 
     """
-    Full-text search for people by name, alternate name, or lookup key.
-    Returns all people where the input string matches any of those fields.
+    Полнотекстовый поиск людей по имени, альтернативному имени или ключу поиска.
+    Возвращает всех людей, для которых входная строка соответствует любому из этих полей.
 
-    Example: searchPeople(input: "Moses") or searchPeople(input: "Israel")
+    Пример: searchPeople(input: "Моисей") или searchPeople(input: "Израиль")
     """
     searchPeople(
-      "Text to search for in name, alsoCalled, or personLookup (case-insensitive)"
+      "Текст для поиска по имени, также вызываемому или personLookup (без учета регистра)"
       input: String!
     ): [Person]
 
     """
-    Full-text search for places by KJV name, display title, or lookup key.
-    Returns all places where the input string matches any of those fields.
+    Полнотекстовый поиск мест по KJV имени, отображаемому заголовку или ключу поиска.
+    Возвращает все места, где входная строка соответствует любому из этих полей.
 
-    Example: searchPlaces(input: "Jerusalem") or searchPlaces(input: "egypt")
+    Пример: searchPlaces(input: "Иерусалим") или searchPlaces(input: "египет")
     """
     searchPlaces(
-      "Text to search for in kjvName, displayTitle, or placeLookup (case-insensitive)"
+      "Текст для поиска в kjvName, displayTitle или PlaceLookup (без учета регистра)"
       input: String!
     ): [Place]
   }
 `;
 
-// ── Data loading ──────────────────────────────────────────────────────────────
+// ─ ─ Загрузка данных ─────────────────────────────────────────────────────────────
 
-// Resolve the json/ directory. Try candidate paths in order:
+// Разрешите каталог json/. Попробуйте пути-кандидаты по порядку:
 //   1. Repo root relative to this file (local dev): api/netlify/functions/ -> ../../../json
 //   2. Bundled alongside function at Lambda root (Netlify deploy): ../../../json same as above
-//      but NFT places included_files relative to repo root, so also try ../../json and ./json
+//      , но NFT размещает включенные_файлы относительно корня репозитория, поэтому попробуйте также ../../json и ./json
 const candidateDirs = [
   path.join(__dirname, '../../../json'), // local dev: api/netlify/functions -> repo root/json
   path.join(__dirname, '../../json'),    // one level shallower (nft bundle layout)
@@ -933,16 +933,16 @@ types.forEach(type => {
   }
 });
 
-// Secondary lookup maps for fields that use alternate keys instead of record IDs
+// Вторичные карты поиска для полей, которые используют альтернативные ключи вместо записи IDs
 const peopleByLookup = new Map(data.people.map(p => [p.fields.personLookup, p]));
 
-// ── Filter helpers ────────────────────────────────────────────────────────────
+// ── Помощники фильтра ─────────────────────────────────────────────────────────
 
 /**
- * Test a single StringFilter against a value.
+ * Проверьте один StringFilter на соответствие значению.
  * { eq } — case-sensitive exact match
  * { contains } — case-insensitive substring match
- * Returns true if the filter is satisfied (or if filter is null/undefined).
+ * Возвращает true, если фильтр удовлетворен (или если фильтр null/undefined).
  */
 function matchString(filter, value) {
   if (!filter) return true;
@@ -957,7 +957,7 @@ function matchString(filter, value) {
 }
 
 /**
- * Test a single IntFilter against a value.
+ * Проверьте один IntFilter на соответствие значению.
  * { eq } — exact match; { gte } — >=; { lte } — <=
  */
 function matchInt(filter, value) {
@@ -976,7 +976,7 @@ function matchInt(filter, value) {
 }
 
 /**
- * Test a BooleanFilter against a value.
+ * Проверьте BooleanFilter на соответствие значению.
  */
 function matchBool(filter, value) {
   if (!filter) return true;
@@ -987,9 +987,9 @@ function matchBool(filter, value) {
 }
 
 /**
- * Apply a where clause + optional limit/offset to an array of raw records.
- * fieldMap is an object keyed by filter field name, each value is a function
- * (record) => rawValue to extract the field from the raw JSON record.
+ * Примените предложениеwhere + необязательный предел/смещение к массиву необработанных записей.
+ * fieldMap — это объект с ключом по имени поля фильтра, каждое значение — это функция.
+ * (record) => rawValue для извлечения поля из исходной записи JSON.
  */
 function applyFilter(records, where, limit, offset, fieldMap) {
   let results = records;
@@ -1000,7 +1000,7 @@ function applyFilter(records, where, limit, offset, fieldMap) {
         const filterValue = where[key];
         if (!filterValue) continue;
         const rawValue = extract(record);
-        // Determine filter kind by the fields present in the filter object
+        // Определение типа фильтра по полям, присутствующим в объекте фильтра.
         if ('eq' in filterValue || 'contains' in filterValue) {
           if (!matchString(filterValue, rawValue)) return false;
         } else if ('gte' in filterValue || 'lte' in filterValue) {
@@ -1020,34 +1020,34 @@ function applyFilter(records, where, limit, offset, fieldMap) {
 }
 
 /**
- * Generic filter dispatcher: inspects the filter object's keys and applies
- * the correct matcher based on the filter type (String/Int/Boolean).
+ * Общий диспетчер фильтров: проверяет ключи объекта фильтра и применяет
+ * правильное сопоставление на основе типа фильтра (String/Int/Boolean).
  *
- * We detect filter type from the keys present:
- *   StringFilter  has { eq?, contains? }  where eq is a string
- *   IntFilter     has { eq?, gte?, lte? } where eq is a number
- *   BooleanFilter has { eq }              where eq is a boolean
+ * Определяем тип фильтра по присутствующим ключам:
+ *   StringFilter имеет { eq?, contains? }, где eq — это строка
+ *   IntFilter имеет { eq?, gte?, lte? }, где eq — число
+ *   BooleanFilter имеет { eq }, где eq — логическое значение
  */
 function testFilter(filterValue, rawValue) {
   if (!filterValue || typeof filterValue !== 'object') return true;
   const keys = Object.keys(filterValue).filter(k => filterValue[k] !== null && filterValue[k] !== undefined);
   if (keys.length === 0) return true;
 
-  // Boolean filter: eq is explicitly boolean
+  // Логический фильтр: eq явно является логическим.
   if ('eq' in filterValue && typeof filterValue.eq === 'boolean' && !('contains' in filterValue)) {
     return matchBool(filterValue, rawValue);
   }
-  // Int filter: has gte or lte, or eq is a number
+  // Int-фильтр: имеет gte или lte, или eq — это число.
   if ('gte' in filterValue || 'lte' in filterValue || ('eq' in filterValue && typeof filterValue.eq === 'number')) {
     return matchInt(filterValue, rawValue);
   }
-  // Default: string filter
+  // По умолчанию: строковый фильтр
   return matchString(filterValue, rawValue);
 }
 
 /**
- * Build a filter function for a given where clause and field-extractor map.
- * Returns a predicate (record) => boolean.
+ * Создайте функцию фильтра для заданного предложенияwhere и карты извлечения полей.
+ * Возвращает предикат (record) => boolean.
  */
 function buildPredicate(where, fieldMap) {
   if (!where) return () => true;
@@ -1063,7 +1063,7 @@ function buildPredicate(where, fieldMap) {
 }
 
 /**
- * Filter, then paginate a dataset.
+ * Отфильтруйте, а затем разбейте набор данных на страницы.
  */
 function query(records, where, limit, offset, fieldMap) {
   const predicate = buildPredicate(where, fieldMap);
@@ -1073,7 +1073,7 @@ function query(records, where, limit, offset, fieldMap) {
   return results;
 }
 
-// ── Field-extractor maps (one per type) ───────────────────────────────────────
+// ── Карты экстрактора полей (по одной на тип) ──────────────────────────────────────
 
 const bookFields = {
   id:           r => r.id,
@@ -1164,7 +1164,7 @@ const eastonFields = {
   dictText:   r => r.fields.dictText,
 };
 
-// ── Resolvers ─────────────────────────────────────────────────────────────────
+// ── Резолверы ──────────────────────────────────────────────────────────────
 
 const resolvers = {
   Query: {
@@ -1390,7 +1390,7 @@ const resolvers = {
   },
 };
 
-// ── Apollo server ─────────────────────────────────────────────────────────────
+// ── Сервер Apollo ──────────────────────────────────────────────────────────
 
 let apolloServer;
 
@@ -1410,7 +1410,7 @@ exports.handler = async (event, context) => {
   try {
     const server = await getApolloServer();
 
-    // Decode body: Netlify may base64-encode it; Apollo 4 needs a parsed object
+    // Декодирование тела: Netlify может закодировать его в формате Base64; Аполлону 4 нужен разобранный объект
     let body = event.body;
     if (event.isBase64Encoded && body) {
       body = Buffer.from(body, 'base64').toString('utf8');

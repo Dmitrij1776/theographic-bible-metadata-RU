@@ -1,4 +1,4 @@
-// Create id indexes for all node types to optimize import performance
+// Создать индексы идентификаторов для ускорения импорта всех типов узлов
 CREATE INDEX book_id IF NOT EXISTS FOR (b:Book) ON (b.id);
 CREATE INDEX chapter_id IF NOT EXISTS FOR (c:Chapter) ON (c.id);
 CREATE INDEX verse_id IF NOT EXISTS FOR (v:Verse) ON (v.id);
@@ -8,7 +8,7 @@ CREATE INDEX event_id IF NOT EXISTS FOR (e:Event) ON (e.id);
 CREATE INDEX peopleGroup_id IF NOT EXISTS FOR (g:PeopleGroup) ON (g.id);
 CREATE INDEX dictionary_id IF NOT EXISTS FOR (d:Dictionary) ON (d.id);
 
-// Create fulltext indexes for all node types to optimize search performance
+// Создать полнотекстовые индексы для ускорения поиска по всем типам узлов
 CREATE FULLTEXT INDEX book_fulltext IF NOT EXISTS 
 FOR (n:Book) ON EACH [n.title, n.shortName, n.osisRef];
 

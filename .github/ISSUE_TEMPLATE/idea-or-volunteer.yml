@@ -1,19 +1,19 @@
-name: Idea or volunteer
-description: Offer your skills, propose a feature or dataset, or share something you built
-title: "[Idea] "
+name: Идея или помощь проекту
+description: Предложите помощь, функцию или набор данных либо поделитесь своим проектом
+title: "[Идея] "
 labels: ["idea"]
 body:
   - type: dropdown
     id: kind
     attributes:
-      label: This is…
-      options: [I'd like to volunteer, A feature or dataset idea, Something I built with Theographic data]
+      label: Тема
+      options: [Хочу помочь, Идея функции или набора данных, Мой проект на основе данных Theographic]
     validations:
       required: true
   - type: textarea
     id: details
     attributes:
-      label: Details
-      description: For volunteering, describe your skills (data, development, design, research) and how much time you have.
+      label: Подробности
+      description: Если вы хотите помочь, расскажите о своих навыках (данные, разработка, дизайн, исследования) и свободном времени.
     validations:
       required: true

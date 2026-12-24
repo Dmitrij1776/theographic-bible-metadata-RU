@@ -1,42 +1,30 @@
-# geo/ — Bible places for mapping
+# geo/ — библейские места для карт
 
-Two GeoJSON files, free to use under [CC BY-SA 4.0](../LICENSE). More detail in
-[Geospatial Data](../docs/geospatial-data.md).
+Два файла GeoJSON доступны для свободного использования по лицензии [CC BY-SA 4.0](../LICENSE). Подробнее см. [геопространственные данные](../docs/geospatial-data.md).
 
 ## `bible-places.geojson`
 
-Every place mentioned in the Bible as one
-[Linked Places Format](https://github.com/LinkedPasts/linked-places-format)
-FeatureCollection: 1,031 places, valid against the World Historical Gazetteer
-LPF schema v1.2.2, so it can be loaded into the
-[World Historical Gazetteer](https://whgazetteer.org/) or any GeoJSON tool.
-Every place has at least one verse reference.
+Упомянутые в Библии места представлены одной коллекцией FeatureCollection в [формате Linked Places](https://github.com/LinkedPasts/linked-places-format): 1 031 место, соответствующее схеме LPF версии 1.2.2 проекта World Historical Gazetteer. Коллекцию можно загрузить в [World Historical Gazetteer](https://whgazetteer.org/) или другой инструмент для работы с GeoJSON. Для каждого места указана хотя бы одна ссылка на стих.
 
-| Member | Content |
+| Элемент | Содержание |
 |---|---|
-| `@id` | `https://bible.helloao.org/api/c/places/<slug>.json` (API not live yet) |
-| `properties.title` | Unique name, e.g. "Antioch (of Syria)" |
-| `properties.fclasses` | LPF class: P settlement, L region, T landform, H water, S site, R route |
-| `geometry` | Point `[lon, lat]` with `certainty` (`certain` / `less-certain`). Kingdoms are a MultiPoint of their territories; unknown locations are an empty GeometryCollection |
-| `when` | When the place is first attested: the earliest ancient attestation in Pleiades, or the earliest mention in the biblical narrative (Theographic chronology) with its [PeriodO](https://perio.do/) period. Kingdoms also have an end |
-| `names` | Every name of the place with citations, including ancient-language forms; a name used only in part of the Bible carries its own dates (Azotus under Ashdod, in Acts) |
-| `relations` | Dated "part of" and "near" links to other places, cited to verses: cities in the tribal territories of Joshua 13–19, sites in Jerusalem, New Testament cities in Roman regions, territories in the United Kingdom of Israel, the Northern Kingdom and Judah |
+| `@id` | `https://bible.helloao.org/api/c/places/<slug>.json` (API еще не запущен) |
+| `properties.title` | Уникальное название, например «Антиохия (Сирийская)» |
+| `properties.fclasses` | Класс LPF: P — поселение, L — регион, T — форма рельефа, H — водный объект, S — памятное место, R — маршрут |
+| `geometry` | Точка `[lon, lat]` с оценкой достоверности `certainty` (`certain` / `less-certain`). Царства представлены как MultiPoint их территорий; неизвестные местоположения — пустой GeometryCollection |
+| `when` | Первое свидетельство о месте: древнейшее упоминание в Pleiades или первое упоминание в библейском повествовании (по хронологии Theographic) с указанием периода [PeriodO](https://perio.do/). Для царств также указан конец периода |
+| `names` | Все названия места с указанием источников, включая формы на древних языках; названия, употребленные лишь в части Библии, имеют собственные даты |
+| `relations` | Датированные связи «часть» и «рядом» с другими местами со ссылками на стихи: города в уделах племен (Иошуа 13–19), места в Иерусалиме, новозаветные города в римских областях, территории объединенного Израильского царства, Северного царства и Иуды |
 | `links` | Digital Manna, Theographic, OpenBible.info, Pleiades, Wikidata |
 
-Years are ISO 8601 astronomical years: `-1094` is 1095 BC.
+Годы указаны по астрономической системе ISO 8601: `-1094` соответствует 1095 году до н. э.
 
 ## `pauls_journeys_all.geojson`
 
-Paul's missionary journeys: 44 stops and 67 route segments, with verse
-references for each journey. Fields are described in
-[Geospatial Data](../docs/geospatial-data.md#geopauls_journeys_allgeojson).
+Миссионерские путешествия Павла: 44 остановки и 67 участков маршрутов со ссылками на стихи для каждого путешествия. Поля описаны в разделе [геопространственных данных](../docs/geospatial-data.md#geopauls_journeys_allgeojson).
 
-## How `bible-places.geojson` is made
+## Как создается `bible-places.geojson`
 
-It is built from this repository's `json/` place data, Digital Manna,
-OpenBible.info, Pleiades, Wikidata and PeriodO. The build scripts, the
-editorial decisions behind the merges and dates, and the Airtable sync logs are
-kept on the [`geo-pipeline`](https://github.com/robertrouse/theographic-bible-metadata/tree/geo-pipeline/geo)
-branch.
+Файл создается на основе данных о местах из `json/` этого репозитория, Digital Manna, OpenBible.info, Pleiades, Wikidata и PeriodO. Скрипты сборки, редакторские решения об объединениях и датах, а также журналы синхронизации с Airtable находятся в ветке [`geo-pipeline`](https://github.com/robertrouse/theographic-bible-metadata/tree/geo-pipeline/geo).
 
-Found an error? [Report a data correction](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml).
+Нашли ошибку? [Сообщите об исправлении данных](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml).

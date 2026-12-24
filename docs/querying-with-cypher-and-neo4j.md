@@ -1,5 +1,6 @@
-# Querying with Cypher and Neo4j
+<a id="querying-with-cypher-and-neo4j"></a>
+# Запросы с помощью Cypher и Neo4j
 
-This page has been merged into the **[Neo4j Graph Documentation](neo4j-graph-documentation.md)**, which covers setup, importing Theographic into Neo4j with the scripts in [`neo4j/import/`](../neo4j/import), the graph data model, example Cypher queries, and learning resources.
+Эта страница объединена с [документацией графа Neo4j](neo4j-graph-documentation.md). В ней описаны настройка, импорт Theographic в Neo4j с помощью скриптов из [`neo4j/import/`](../neo4j/import), модель данных графа, примеры запросов Cypher и учебные материалы.
 
-A Neo4j dump file is no longer needed: the import scripts build the full graph directly from the JSON files in this repository.
+Дамп Neo4j больше не требуется: скрипты импорта строят полный граф непосредственно из JSON-файлов этого репозитория.

@@ -1,0 +1,66 @@
+# Ежемесячный экспорт базы Theographic из Airtable в json/ и CSV/.
+# Открывает запрос на внесение изменений, если данные изменились.
+#
+# Настройка: добавьте секрет репозитория AIRTABLE_TOKEN с личным токеном Airtable,
+# имеющим права data.records:read и schema.bases:read для базы
+# «Theographic Bible Data» (достаточно доступа только для чтения).
+name: Экспорт Airtable
+
+on:
+  schedule:
+    - cron: "0 9 1 * *" # 09:00 UTC первого числа каждого месяца
+  workflow_dispatch: # Кнопка запуска на вкладке Actions
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: airtable-export
+  cancel-in-progress: false
+
+jobs:
+  export:
+    # В форках экспорт запускается только вручную, чтобы не заменить локализованные данные.
+    if: github.event_name == 'workflow_dispatch' || github.repository == 'robertrouse/theographic-bible-metadata'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4.2.2
+
+      - uses: actions/setup-python@v5.3.0
+        with:
+          python-version: "3.12"
+
+      - name: Экспорт Airtable в json/ и CSV/
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+        run: python3 etl/export_airtable.py | tee export.log
+
+      - name: Сводка экспорта
+        run: |
+          {
+            echo '### Экспорт Airtable'
+            echo '```'
+            grep -v '^получено' export.log
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          rm export.log
+
+      - name: Открыть запрос на внесение изменений при обновлении данных
+        uses: peter-evans/create-pull-request@v7.0.5
+        with:
+          branch: automation/airtable-export
+          delete-branch: true
+          add-paths: |
+            json/*.json
+            CSV/*.csv
+          commit-message: "Обновить json/ и CSV/ из Airtable"
+          title: "Ежемесячный экспорт Airtable"
+          body: |
+            Автоматический экспорт базы Airtable с помощью `etl/export_airtable.py`, запущенный
+            [процессом экспорта Airtable](${{ github.server_url }}/${{ github.repository }}/actions/workflows/airtable-export.yml).
+
+            Проверьте изменения данных и объедините запрос для их публикации. В сводке процесса
+            перечислены существующие поля Airtable, которые не экспортируются в CSV.
+          labels: data

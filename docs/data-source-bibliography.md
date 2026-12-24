@@ -1,54 +1,62 @@
-# Data Source Bibliography
+<a id="data-source-bibliography"></a>
+# Библиография источников данных
 
-These are the works and datasets Theographic draws on, grouped by the part of the data each one supports. If you publish work built on Theographic, please also credit the original sources listed here and respect their licenses.
+Здесь перечислены работы и наборы данных, на которые опирается Theographic, по соответствующим разделам. При публикации работы на основе Theographic указывайте и первоначальные источники и соблюдайте их лицензии.
 
-## Passages
+<a id="passages"></a>
+## Библейский текст
 
-- **King James Version, 1769 Cambridge Edition.** The text of every verse in `verses.verseText`, `mdText`, and `richText`.
+- **БКИ 2025.** Русский текст в полях `verses.verseText`, `mdText`, `richText` и `bkiMarkup` этого форка.
+- **King James Version, Кембриджское издание 1769 года.** Текст стихов в исходном англоязычном проекте.
 
-## Chronology (events, birth and death years)
+<a id="chronology-events-birth-and-death-years"></a>
+## Хронология (события, годы рождения и смерти)
 
-- Jones, Floyd Nolen. *The Chronology of the Old Testament: A Return to the Basics.* Green Forest, AR: Master Books. First edition 1993; Master Books edition 2004; 23rd edition 2026. ISBN 978-1-61458-210-6 (digital).
-  - Free PDF: [The Chronology of the Old Testament](https://floydnolenjonesministries.com/wp-content/uploads/2026/07/floydnolenjonesministries_com_files_131144963.pdf)
-  - Charts and related studies: [floydnolenjonesministries.com/chronology](https://floydnolenjonesministries.com/chronology/)
-  - **Basis for:** event `startDate`s (Old Testament and Gospels) and people `birthYear` / `deathYear`.
-- Atwood, Todd, ThM. Timelines of the Book of Acts (provided to the project). **Basis for:** event dates in Acts.
-- Torrey, R. A. *The Treasury of Scripture Knowledge* (1880), marginal dates after Ussher. **Basis for:** `verses.yearNum`.
-- Ussher, James. *The Annals of the World* (1650–54). The framework Jones builds on, and the source of the Treasury of Scripture Knowledge dates.
+- Джонс, Флойд Нолен. *The Chronology of the Old Testament: A Return to the Basics* («Хронология Старого Завета: возвращение к основам»). Грин-Форест, Арканзас: Master Books. Первое издание — 1993; издание Master Books — 2004; 23-е издание — 2026. ISBN 978-1-61458-210-6 (электронное издание).
+  - Бесплатный PDF: [«Хронология Старого Завета»](https://floydnolenjonesministries.com/wp-content/uploads/2026/07/floydnolenjonesministries_com_files_131144963.pdf).
+  - [Хронологические схемы и связанные исследования](https://floydnolenjonesministries.com/chronology/).
+  - **Основа для:** `startDate` событий Старого Завета и Евангелий, `birthYear` и `deathYear` людей.
+- Этвуд, Тодд, ThM. Хронологические таблицы книги Деяний, предоставленные проекту. **Основа для:** дат событий в Деяниях.
+- Торри, Р. А. *The Treasury of Scripture Knowledge* («Сокровищница знаний Писания», 1880), даты на полях по Ашеру. **Основа для:** `verses.yearNum`.
+- Ашер, Джеймс. *The Annals of the World* («Летопись мира», 1650–1654). Основа хронологии Джонса и источник дат в *The Treasury of Scripture Knowledge*.
 
-For how these sources map onto each field, see [Chronology and Dates](chronology-and-dates.md).
+Соответствие источников полям описано в разделе [«Хронология и даты»](chronology-and-dates.md).
 
-## People
+<a id="people"></a>
+## Люди
 
-*Individuals, relationships, and verse tagging were identified using these references:*
+*Люди, их родственные связи и отметки в стихах определялись по следующим источникам:*
 
-- STEPBible. *TIPNR – Translators Individualised Proper Names with all References.* STEPBible.org, CC BY 4.0. [GitHub: STEPBible/STEPBible-Data › Proper Nouns](https://github.com/STEPBible/STEPBible-Data/tree/master/Proper%20Nouns) (formerly "Tyndale Individualised Proper Names", Tyndale House)
-- Marshall Genealogy. [marshallgenealogy.org/bible](https://marshallgenealogy.org/bible/index.htm) ([archived copy](http://web.archive.org/web/20260412030941/https://marshallgenealogy.org/bible/index.htm); the live site was unresponsive in October 2026)
-- Complete Bible Genealogy. [complete-bible-genealogy.com](https://complete-bible-genealogy.com/)
+- STEPBible. *TIPNR – Translators Individualised Proper Names with all References* («Индивидуализированные имена собственные с полным набором ссылок»). STEPBible.org, CC BY 4.0. [Имена собственные в STEPBible-Data на GitHub](https://github.com/STEPBible/STEPBible-Data/tree/master/Proper%20Nouns) (ранее — Tyndale Individualised Proper Names, Tyndale House).
+- Marshall Genealogy. [marshallgenealogy.org/bible](https://marshallgenealogy.org/bible/index.htm) ([архивная копия](http://web.archive.org/web/20260412030941/https://marshallgenealogy.org/bible/index.htm); основной сайт не отвечал в октябре 2026 года).
+- Complete Bible Genealogy. [complete-bible-genealogy.com](https://complete-bible-genealogy.com/).
 
-## Dictionary
+<a id="dictionary"></a>
+## Словарь
 
-- Easton, M. G. *Easton's Bible Dictionary* (1897). Text parsed from the Christian Classics Ethereal Library XML edition: [ccel.org/ccel/easton/ebd2.xml](https://www.ccel.org/ccel/easton/ebd2.xml). **Basis for:** the `easton` table and the `dictText` / `dictionaryText` fields on people and places.
+- Истон, М. Г. *Easton's Bible Dictionary* («Библейский словарь Истона», 1897). Текст извлечен из XML-издания Christian Classics Ethereal Library: [ccel.org/ccel/easton/ebd2.xml](https://www.ccel.org/ccel/easton/ebd2.xml). **Основа для:** таблицы `easton` и полей `dictText` / `dictionaryText` у людей и мест.
 
-## Places
+<a id="places"></a>
+## Места
 
-- OpenBible.info. *Bible Geocoding.* [openbible.info/geo](https://www.openbible.info/geo/). **Basis for:** `openBibleLat`, `openBibleLong`, `esvName`, and `comment` on places.
-- Pelagios Network. *Recogito*, used to link places to gazetteers such as GeoNames, Pleiades, and the Digital Atlas of the Roman Empire. [recogito.pelagios.org](https://recogito.pelagios.org/). **Basis for:** the `recogito*` fields on places.
-- Pleiades: A Gazetteer of Past Places. [pleiades.stoa.org](https://pleiades.stoa.org/). **Basis for:** Pleiades links, ancient-language names and earliest attestation dates in `geo/bible-places.geojson`.
-- Digital Manna. *Encyclopedia: Places.* [digitalmanna.org](https://www.digitalmanna.org/encyclopedia/places). **Basis for:** place identity (which records are one place), names, coordinates, verse lists and region notes in `geo/bible-places.geojson`.
-- Wikidata. [wikidata.org](https://www.wikidata.org/). **Basis for:** Wikidata links and additional Pleiades identifiers in `geo/bible-places.geojson`.
-- Stern, E. (ed.). *The New Encyclopedia of Archaeological Excavations in the Holy Land.* Jerusalem: Israel Exploration Society (1993), periods as published in PeriodO, [n2t.net/ark:/99152/p0dkm29](http://n2t.net/ark:/99152/p0dkm29). **Basis for:** the PeriodO periods on place dates in `geo/bible-places.geojson`.
-- Grossner, K., Janowicz, K. & Keßler, C. *Linked Places Format* and the World Historical Gazetteer validation schema. [github.com/LinkedPasts/linked-places-format](https://github.com/LinkedPasts/linked-places-format). **Basis for:** the structure of `geo/bible-places.geojson`.
-- GeoNames. [geonames.org](https://www.geonames.org/)
-- Wilson, M. (2009). "The Route of Paul's First Journey to Pisidian Antioch." *New Testament Studies* 55(4), 471. [academia.edu](https://www.academia.edu/15359253/_The_Route_of_Pauls_First_Journey_to_Pisidian_Antioch_)
-- Thompson, G. & Wilson, M. (2016). "The Route of Paul's Second Journey in Asia Minor." *Tyndale Bulletin* 67.2, 217–246. [academia.edu](https://www.academia.edu/31703977/THE_ROUTE_OF_PAULS_SECOND_JOURNEY_IN_ASIA_MINOR_IN_THE_STEPS_OF_ROBERT_JEWETT_AND_BEYOND)
-- Hurlbut, J. L. *Rand McNally Bible Atlas.* Chicago, IL: Rand McNally (1962). [archive.org](https://archive.org/details/randmcnallybibl00krae)
-- Brisco, T. V. *Holman Bible Atlas.* Nashville, TN: Broadman & Holman (1998).
-- Ancient World Mapping Center, University of North Carolina. [awmc.unc.edu](https://awmc.unc.edu/)
-- Åhlfeldt, Johan. *Digital Atlas of the Roman Empire (DARE).* [dh.gu.se/dare](https://dh.gu.se/dare/). Cited in `geo/pauls_journeys_all.geojson` as `imperium.ahlfeldt.se` links.
-- Scheidel, Walter. *ORBIS: The Stanford Geospatial Network Model of the Roman World.* [orbis.stanford.edu](https://orbis.stanford.edu/)
+- OpenBible.info. *Bible Geocoding* («Геокодирование Библии»). [openbible.info/geo](https://www.openbible.info/geo/). **Основа для:** полей `openBibleLat`, `openBibleLong`, `esvName` и `comment` у мест.
+- Pelagios Network. *Recogito*: связь мест с географическими справочниками GeoNames, Pleiades и Digital Atlas of the Roman Empire. [recogito.pelagios.org](https://recogito.pelagios.org/). **Основа для:** полей `recogito*`.
+- Pleiades, географический справочник древних мест. [pleiades.stoa.org](https://pleiades.stoa.org/). **Основа для:** ссылок Pleiades, древних названий и дат первых свидетельств в `geo/bible-places.geojson`.
+- Digital Manna. *Encyclopedia: Places* («Энциклопедия: места»). [digitalmanna.org](https://www.digitalmanna.org/encyclopedia/places). **Основа для:** определения записей об одном месте, названий, координат, списков стихов и примечаний о регионах в `geo/bible-places.geojson`.
+- Wikidata. [wikidata.org](https://www.wikidata.org/). **Основа для:** ссылок Wikidata и дополнительных идентификаторов Pleiades в `geo/bible-places.geojson`.
+- Штерн, Э. (ред.). *The New Encyclopedia of Archaeological Excavations in the Holy Land* («Новая энциклопедия археологических раскопок на Святой земле»). Иерусалим: Israel Exploration Society, 1993; периоды опубликованы в PeriodO: [n2t.net/ark:/99152/p0dkm29](http://n2t.net/ark:/99152/p0dkm29). **Основа для:** периодов PeriodO в датах мест в `geo/bible-places.geojson`.
+- Гросснер, К., Янович, К. и Кесслер, К. *Linked Places Format* и схема проверки World Historical Gazetteer. [github.com/LinkedPasts/linked-places-format](https://github.com/LinkedPasts/linked-places-format). **Основа для:** структуры `geo/bible-places.geojson`.
+- GeoNames. [geonames.org](https://www.geonames.org/).
+- Уилсон, М. (2009). «Маршрут первого путешествия Павла в Писидийскую Антиохию». *New Testament Studies* 55(4), 471. [Текст статьи](https://www.academia.edu/15359253/_The_Route_of_Pauls_First_Journey_to_Pisidian_Antioch_).
+- Томпсон, Г. и Уилсон, М. (2016). «Маршрут второго путешествия Павла в Малой Азии». *Tyndale Bulletin* 67.2, 217–246. [Текст статьи](https://www.academia.edu/31703977/THE_ROUTE_OF_PAULS_SECOND_JOURNEY_IN_ASIA_MINOR_IN_THE_STEPS_OF_ROBERT_JEWETT_AND_BEYOND).
+- Херлбут, Дж. Л. *Rand McNally Bible Atlas* («Библейский атлас Rand McNally»). Чикаго: Rand McNally, 1962. [archive.org](https://archive.org/details/randmcnallybibl00krae).
+- Бриско, Т. В. *Holman Bible Atlas* («Библейский атлас Holman»). Нэшвилл: Broadman & Holman, 1998.
+- Центр картографии древнего мира Университета Северной Каролины. [awmc.unc.edu](https://awmc.unc.edu/).
+- Альфельдт, Йохан. *Digital Atlas of the Roman Empire* («Цифровой атлас Римской империи», DARE). [dh.gu.se/dare](https://dh.gu.se/dare/). В `geo/pauls_journeys_all.geojson` указан ссылками `imperium.ahlfeldt.se`.
+- Шайдель, Вальтер. *ORBIS: The Stanford Geospatial Network Model of the Roman World* («Стэнфордская геопространственная модель римского мира»). [orbis.stanford.edu](https://orbis.stanford.edu/).
 
-### Map design (Viz.Bible maps)
+<a id="map-design-vizbible-maps"></a>
+### Оформление карт Viz.Bible
 
-- Vector tiles generated by KlokanTech scripts. [github.com/klokantech/roman-empire](https://github.com/klokantech/roman-empire)
-- Map style adapted from *North Star* by Nat Slaughter, Mapbox.
+- Векторные тайлы созданы скриптами KlokanTech: [github.com/klokantech/roman-empire](https://github.com/klokantech/roman-empire).
+- Стиль карты адаптирован из *North Star*, автор Нэт Слотер, Mapbox.

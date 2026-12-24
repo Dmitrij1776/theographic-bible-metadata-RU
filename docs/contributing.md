@@ -1,44 +1,48 @@
-# Contributing
+<a id="contributing"></a>
+# Участие в проекте
 
-This open source project is backed by individuals passionate about applying our best technology to the mission of making disciples. All contributions are coordinated through **[GitHub Issues](https://github.com/robertrouse/theographic-bible-metadata/issues)** in this repository.
+Этот проект с открытым исходным кодом поддерживают люди, стремящиеся применять лучшие технологии в деле ученичества. Работа над исходным проектом координируется через **[обращения GitHub](https://github.com/robertrouse/theographic-bible-metadata/issues)** в его репозитории.
 
-| I want to… | Do this |
+| Задача | Что делать |
 |---|---|
-| Report a data error | [Open a data correction issue](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml) |
-| Report a problem with the docs, API, or import scripts | [Open a bug report](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=bug-report.yml) |
-| Volunteer, or propose an idea or a new dataset | [Open an idea / volunteer issue](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=idea-or-volunteer.yml) |
-| Find something to work on | Browse [open issues](https://github.com/robertrouse/theographic-bible-metadata/issues), especially those labeled [`help wanted`](https://github.com/robertrouse/theographic-bible-metadata/labels/help%20wanted) |
+| Сообщить об ошибке в исходных данных | [Открыть обращение об исправлении данных](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=data-correction.yml) |
+| Сообщить о проблеме в документации, API или скриптах импорта | [Открыть сообщение об ошибке](https://github.com/Dmitrij1776/theographic-bible-metadata-RU/issues/new?template=bug-report.yml) |
+| Предложить помощь, идею или новый набор данных | [Открыть обращение с идеей или предложением помощи](https://github.com/Dmitrij1776/theographic-bible-metadata-RU/issues/new?template=idea-or-volunteer.yml) |
+| Найти задачу для работы | Посмотреть [открытые обращения](https://github.com/Dmitrij1776/theographic-bible-metadata-RU/issues) |
 
-Questions that don't fit an issue can go to [robert@viz.bible](mailto:robert@viz.bible).
+Вопросы об исходном проекте, не подходящие для обращения, можно направить на [robert@viz.bible](mailto:robert@viz.bible).
 
 ---
 
-## Data corrections
+<a id="data-corrections"></a>
+## Исправление данных
 
-Anyone who reads carefully can help validate and disambiguate the data. A good correction names:
+Любой внимательный читатель может помочь проверить и уточнить данные. В сообщении об исправлении желательно указать:
 
-1. **The record:** a lookup or reference such as `moses_2108`, `jerusalem_636`, `Gen.1.1`, or an event title.
-2. **The field and its current value:** for example, `deathYear: -1452`.
-3. **What it should be, with a source:** a verse, a work in the [bibliography](data-source-bibliography.md), or another citable reference.
+1. **Запись:** идентификатор или ссылку, например `moses_2108`, `jerusalem_636`, `Gen.1.1`, либо название события.
+2. **Поле и его текущее значение:** например, `deathYear: -1452`.
+3. **Правильное значение и источник:** стих, работу из [библиографии](data-source-bibliography.md) или другой источник, на который можно сослаться.
 
-Before you report, check the [data quality ledger](../data-quality/issues.yaml) to see whether the problem is already known, and the [corrections log](../data-quality/corrections-log.md) to see whether it has been fixed. Each new report is copied into the ledger and tracked there until it is fixed or closed.
+Прежде чем сообщить об ошибке, проверьте [реестр качества данных](../data-quality/issues.yaml) и [журнал исправлений](../data-quality/corrections-log.md): возможно, проблема уже известна или исправлена. Новые сообщения заносятся в реестр и отслеживаются до исправления или закрытия.
 
-Theographic's data is maintained in [Airtable](https://airtable.com/) and exported to this repository, so corrections are made there and appear in the next export. Pull requests that edit the JSON or CSV files directly are welcome as a way to propose a change, but they will be applied upstream by hand rather than merged.
+Данные исходного проекта Theographic ведутся в [Airtable](https://airtable.com/) и экспортируются в исходный репозиторий. Исправления исходной базы вносятся там и появляются при следующем экспорте; предложенные в запросах изменения JSON или CSV применяются к исходной базе вручную. Русская локализация ведется в этом форке отдельно. Перед слиянием запроса от Airtable перенесите исправления в русский текст. Прямая замена файлов уничтожит перевод.
 
-Before reporting a date, please read [Chronology and Dates](chronology-and-dates.md). The timeline follows Dr. Floyd Nolen Jones, and two year conventions are in use, so a one-year difference may be expected.
+Прежде чем сообщить об ошибке в дате, прочитайте раздел [«Хронология и даты»](chronology-and-dates.md). Хронология следует работе Флойда Нолена Джонса, а годы записываются в двух системах, поэтому разница в один год может быть ожидаемой.
 
-## Code
+<a id="code"></a>
+## Код
 
-Pull requests are welcome for the parts of this repository that are code:
+Запросы на внесение изменений приветствуются для следующих частей репозитория:
 
-- [`api/`](../api): the GraphQL API (run `npm test` before submitting)
-- [`neo4j/import/`](../neo4j/import): the Neo4j import scripts
-- [`docs/`](.): this documentation
+- [`api/`](../api): GraphQL API (перед отправкой выполните `npm test`);
+- [`neo4j/import/`](../neo4j/import): скрипты импорта Neo4j;
+- [`docs/`](.): эта документация.
 
-For larger changes, open an issue first so the approach can be agreed before you write the code.
+Для крупных изменений сначала откройте обращение, чтобы согласовать подход до написания кода.
 
-## Design and data visualization
+<a id="design-and-data-visualization"></a>
+## Дизайн и визуализация данных
 
-Searching the scriptures should be as easy as searching Google or following link trails on Wikipedia, and interfaces should reflect the beauty of God's handiwork. Data visualization is an effective way to connect pieces of stories spread across the Bible and show them as a cohesive whole pointing to Jesus.
+Поиск по Писанию должен быть таким же простым, как поиск в Google или переход по ссылкам в Википедии, а интерфейсы должны отражать красоту Божьего творения. Визуализация данных помогает связать части историй, рассеянных по Библии, и показать их как единое целое, указывающее на Иисуса.
 
-[Viz.Bible](https://viz.bible) shows some examples, but there are many more stories to be told. If you build something with Theographic data, whether in D3, Tableau, or the tool of your choice, share it in an [idea / volunteer issue](https://github.com/robertrouse/theographic-bible-metadata/issues/new?template=idea-or-volunteer.yml).
+На [Viz.Bible](https://viz.bible) можно найти примеры, но рассказать можно гораздо больше. Если вы создадите что-либо на основе данных Theographic с помощью D3, Tableau или другого инструмента, поделитесь результатом в [обращении с идеей](https://github.com/Dmitrij1776/theographic-bible-metadata-RU/issues/new?template=idea-or-volunteer.yml).

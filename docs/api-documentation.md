@@ -1,35 +1,42 @@
-# Theographic Bible Metadata GraphQL API
+<a id="theographic-bible-metadata-graphql-api"></a>
+# Theographic Метаданные Библии GraphQL API
 
-A read-only GraphQL API over the JSON files in this repository. It covers books, chapters, verses, people, places, events, people groups, and Easton's Bible Dictionary entries. The source is in [`api/`](../api) and runs as a Netlify serverless function.
+GraphQL API, доступный только для чтения, поверх файлов JSON в этом репозитории. Он охватывает книги, главы, стихи, людей, места, события, группы людей и статьи Библейского словаря Истона. Исходный код находится в [`api/`](../api) и работает как бессерверная функция Netlify.
 
-## Endpoint
+Указанный ниже публичный адрес относится к исходному англоязычному проекту. Примеры с русскими значениями предназначены для API, развернутого с данными этого форка.
+
+<a id="endpoint"></a>
+## Конечная точка
 
 | | |
 |---|---|
 | **URL** | `https://theographic-api.netlify.app/api/graphql` |
-| **Method** | `POST`, with `Content-Type: application/json` and a body of `{"query": "..."}` |
-| **Explorer** | Open the URL in a browser for the Apollo Sandbox explorer |
-| **Auth** | None |
+| **Метод** | `POST`, с `Content-Type: application/json` и телом `{"query": "..."}` |
+| **Проводник** | Откройте URL-адрес в браузере для проводника Apollo Sandbox |
+| **Auth** | Нет |
+
+Пример запроса к локально запущенному API:
 
 ```bash
-curl -s https://theographic-api.netlify.app/api/graphql \
+curl -s http://localhost:8888/api/graphql \
   -H 'Content-Type: application/json' \
-  -d '{"query":"{ people(where: { name: { eq: \"Moses\" } }) { name birthYear deathYear } }"}'
+  -d '{"query":"{ people(where: { name: { eq: \"Моисей\" } }) { name birthYear deathYear } }"}'
 ```
 
-The API serves the JSON that was bundled at deploy time, so it can lag behind the files on `master` until the next deploy.
+Развернутый API обслуживает JSON, включенный при сборке, поэтому может отставать от файлов репозитория до следующего развертывания.
 
-## Queries
+<a id="queries"></a>
+## Запросы
 
-Every collection query takes the same three optional arguments:
+Каждый запрос коллекции принимает одни и те же три необязательных аргумента:
 
-| Argument | Description |
+| Аргумент | Описание |
 |---|---|
-| `where` | A filter object. All conditions are combined with AND. |
-| `limit` | Maximum number of records to return. |
-| `offset` | Number of records to skip, for pagination. |
+| `where` | Объект фильтра. Все условия объединяются оператором AND. |
+| `limit` | Максимальное количество возвращаемых записей. |
+| `offset` | Количество записей, которые необходимо пропустить при нумерации страниц. |
 
-| Query | Returns | Filterable fields (`where`) |
+| Запрос | Возвращает | Фильтруемые поля (`where`) |
 |---|---|---|
 | `books` | `[Book]` | `id`, `bookName`, `osisName`, `shortName`, `testament`, `bookDiv`, `bookOrder`, `chapterCount`, `verseCount`, `slug` |
 | `chapters` | `[Chapter]` | `id`, `osisRef`, `slug`, `chapterNum`, `peopleCount`, `placesCount`, `writerCount` |
@@ -40,36 +47,41 @@ Every collection query takes the same three optional arguments:
 | `peopleGroups` | `[PeopleGroup]` | `id`, `groupName` |
 | `easton` | `[Easton]` | `id`, `termLabel`, `dictLookup`, `matchType`, `dictText` |
 
-### Filter operators
+<a id="filter-operators"></a>
+### Операторы фильтра
 
-| Field type | Operators |
+| Тип поля | Операторы |
 |---|---|
-| String | `eq` (exact, case-sensitive), `contains` (case-insensitive substring) |
+| Строка | `eq` (точное, с учетом регистра), `contains` (подстрока без учета регистра) |
 | Int / Float | `eq`, `gte`, `lte` |
 | Boolean | `eq` |
 
-### Search queries
+<a id="search-queries"></a>
+### Поисковые запросы
 
-| Query | Matches (case-insensitive substring) |
+| Запрос | Соответствует (подстрока без учета регистра) |
 |---|---|
-| `searchVerses(input: String!)` | `osisRef` or `verseText`. Use OSIS form: `"John.3.16"`, not `"John 3:16"`. |
-| `searchPeople(input: String!)` | `name`, `alsoCalled`, or `personLookup` |
-| `searchPlaces(input: String!)` | `kjvName`, `displayTitle`, or `placeLookup` |
+| `searchVerses(input: String!)` | `osisRef` или `verseText`. Используйте форму OSIS: `"John.3.16"`, а не `"John 3:16"`. |
+| `searchPeople(input: String!)` | `name`, `alsoCalled` или `personLookup` |
+| `searchPlaces(input: String!)` | `kjvName`, `displayTitle` или `placeLookup` |
 
-Search is substring matching, not ranked full-text search, so `searchVerses(input: "Gen.1.1")` also returns `Gen.1.10` through `Gen.1.19`. For ranked full-text search, use the [Neo4j import](neo4j-graph-documentation.md).
+Поиск — это поиск по подстроке, а не ранжированный полнотекстовый поиск, поэтому `searchVerses(input: "Gen.1.1")` также возвращает от `Gen.1.10` до `Gen.1.19`. Для ранжированного полнотекстового поиска используйте [импорт Neo4j](neo4j-graph-documentation.md).
 
-### Relationships
+<a id="relationships"></a>
+### Отношения
 
-Link fields resolve to full objects, so queries can traverse the graph. For example: `Person.father`, `mother`, `children`, `siblings`, `partners`, `memberOf`, `birthPlace`, `deathPlace`, and `verses`; `Verse.people`, `places`, and `book`; `Event.participants`, `locations`, `verses`, and `predecessor`; `Place.canonicalPlace`, `otherNames`, `partOf`, `parts`, `near`, and `nearby` (with `startYear` / `endYear` on kingdoms). Nested lists do not accept `where`/`limit`. To keep responses small, paginate at the top level.
+Поля ссылок разрешаются в полные объекты, поэтому запросы могут перемещаться по графу. Например: `Person.father`, `mother`, `children`, `siblings`, `partners`, `memberOf`, `birthPlace`, `deathPlace` и `verses`; `Verse.people`, `places` и `book`; `Event.participants`, `locations`, `verses` и `predecessor`; `Place.canonicalPlace`, `otherNames`, `partOf`, `parts`, `near` и `nearby` (с `startYear` / `endYear` в царствах). Вложенные списки не принимают `where`/`limit`. Чтобы ответы были небольшими, разбивайте их на страницы на верхнем уровне.
 
-The explorer shows the full schema with a description for every field.
+В проводнике отображается полная схема с описанием каждого поля.
 
-## Examples
+<a id="examples"></a>
+## Примеры
 
-### New Testament books
+<a id="new-testament-books"></a>
+### Книги Нового Завета
 ```graphql
 {
-  books(where: { testament: { eq: "New Testament" } }) {
+  books(where: { testament: { eq: "Новый Завет" } }) {
     bookName
     chapterCount
     verseCount
@@ -77,7 +89,8 @@ The explorer shows the full schema with a description for every field.
 }
 ```
 
-### A verse by reference
+<a id="a-verse-by-reference"></a>
+### Стих по ссылке
 ```graphql
 {
   verses(where: { osisRef: { eq: "John.3.16" } }) {
@@ -87,7 +100,8 @@ The explorer shows the full schema with a description for every field.
 }
 ```
 
-### A person with family and birthplace
+<a id="a-person-with-family-and-birthplace"></a>
+### Человек с семьей и местом рождения
 ```graphql
 {
   people(where: { slug: { eq: "paul_2479" } }) {
@@ -98,7 +112,8 @@ The explorer shows the full schema with a description for every field.
 }
 ```
 
-### Events in a date range, in timeline order
+<a id="events-in-a-date-range-in-timeline-order"></a>
+### События в диапазоне дат, в порядке временной шкалы
 ```graphql
 {
   events(where: { sortKey: { gte: -1100, lte: -1000 } }) {
@@ -111,32 +126,36 @@ The explorer shows the full schema with a description for every field.
 }
 ```
 
-### Paginating through verses
+<a id="paginating-through-verses"></a>
+### Разбивка стихов по страницам
 ```graphql
 {
   verses(limit: 1000, offset: 2000) { osisRef verseText }
 }
 ```
 
-## Dates and year numbering
+<a id="dates-and-year-numbering"></a>
+## Даты и нумерация года
 
-Dates follow the chronology of Dr. Floyd Nolen Jones. Every year field uses **ISO 8601 astronomical year numbering**, so `-4003` is 4004 BC, `0` is 1 BC, and `30` is AD 30:
+Даты соответствуют хронологии доктора Флойда Нолена Джонса. В поле каждого года используется **ISO 8601 астрономический год**, поэтому `-4003` — это 4004 г. до н. э., `0` — 1 г. до н. э., а `30` — 30 г. н. э.:
 
-| Field | Type | Example |
+| Поле | Тип | Пример |
 |---|---|---|
-| `Event.startDate` | String | `"-4003"`, or a `YYYY-MM-DD` date such as `"0030-04-04"` |
+| `Event.startDate` | Строка | `"-4003"` или дата `YYYY-MM-DD`, например `"0030-04-04"` |
 | `Event.sortKey` | Float | `-4002.98998999` |
-| `Person.birthYear`, `Person.deathYear` | Int | Moses: `-1570`, `-1451` |
-| `Verse.yearNum` | Int | `Gen.1.1`: `-4003` (Ussher, via the *Treasury of Scripture Knowledge*) |
+| `Person.birthYear`, `Person.deathYear` | Int | Моисей: `-1570`, `-1451` |
+| `Verse.yearNum` | Int | `Gen.1.1`: `-4003` (Ашер, через *Сокровищницу знаний Священных Писаний*) |
 
-BC year = `1 - value` for values ≤ 0. See [Chronology and Dates](chronology-and-dates.md).
+Год до нашей эры = `1 - value` для значений ≤ 0. См. [Хронология и Даты](chronology-and-dates.md).
 
-## Limits
+<a id="limits"></a>
+## Ограничения
 
-- **Response size:** Netlify functions return at most about 6 MB. An unpaginated `verses` query that asks for `verseText` comes close to that limit, and adding more fields pushes it over (HTTP 502). Always use `limit`/`offset` with `verses`.
-- **Rate limits:** The API runs on Netlify's function quotas, which have no published per-client rate limit. For heavy or bulk use, download the [JSON files](../json) directly.
+- **Размер ответа:** Функции Netlify возвращают не более 6 МБ. Запрос `verses` без разбивки на страницы, запрашивающий `verseText`, приближается к этому пределу, а добавление дополнительных полей увеличивает его (HTTP 502). Всегда используйте `limit`/`offset` с `verses`.
+- **Ограничения скорости:** API работает с использованием квот функций Netlify, которые не имеют опубликованного ограничения скорости для каждого клиента. Для интенсивного или массового использования загрузите [файлы JSON](../json) напрямую.
 
-## Running locally
+<a id="running-locally"></a>
+## При локальном запуске
 
 ```bash
 cd api
@@ -144,18 +163,20 @@ npm install
 npm start
 ```
 
-`npm start` runs `netlify dev`, which serves the function at `http://localhost:8888/.netlify/functions/graphql` (also routed at `/api/graphql`). It reads JSON from the repository's `json/` directory.
+`npm start` запускает `netlify dev`, который выполняет функцию `http://localhost:8888/.netlify/functions/graphql` (также маршрутизируется по `/api/graphql`). Он читает JSON из каталога `json/` репозитория.
 
 ```bash
 npm test
 ```
 
-Runs the test suite in `api/tests/` against the deployed endpoint.
+Запускает тесты из `api/tests/` против локального сервера. Для другого адреса задайте переменную `API_URL`.
 
-## Deploying
+<a id="deploying"></a>
+## Развертывание
 
-The site in `api/` deploys to Netlify. `api/netlify.toml` copies `../json` into the function bundle at build time and routes `/api/graphql` to the function.
+Сайт в `api/` развертывается в Netlify. `api/netlify.toml` копирует `../json` в пакет функций во время сборки и направляет `/api/graphql` в функцию.
 
-## Support
+<a id="support"></a>
+## Поддержка
 
-For bugs or questions, [open an issue](https://github.com/robertrouse/theographic-bible-metadata/issues).
+При возникновении ошибок или вопросов [откройте проблему](https://github.com/robertrouse/theographic-bible-metadata/issues).
