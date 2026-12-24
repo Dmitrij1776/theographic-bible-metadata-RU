@@ -99,14 +99,14 @@ const typeDefs = gql`
   Примеры:
   – Конкретный стих: { osisRef: { eq: "Gen.1.1" } }
   – Стихи периода служения Нового Завета: { yearNum: { gte: 30, lte: 33 } }
-  – Полнотекстовый поиск: { verseText: { contains: "God so loved" } }
+  – Поле verseText доступно для совместимости; в публичной базе текст стихов отсутствует.
   """
   input VerseFilter {
     "Фильтрация по записи ID"
     id: StringFilter
     "OSIS ссылка, например, \\"Gen.1.1\\", \\"John.3.16\\""
     osisRef: StringFilter
-    "Поиск подстроки без учета регистра по тексту стиха"
+    "Поиск по тексту стиха, если он предоставлен отдельно; в публичной базе текст пуст"
     verseText: StringFilter
     "Приблизительный год стиха (даты Ашера взяты из Сокровищницы знаний Священных Писаний); ISO 8601 астрономический год, например, -4003 = 4004 г. до н. э."
     yearNum: IntFilter
@@ -227,12 +227,12 @@ const typeDefs = gql`
 
   Примеры:
   — Точная группа: { groupName: { eq: "Племя Левия" } }
-  — Все племена: { groupName: { contains: "tribe" } }
+  — Все племена: { groupName: { contains: "племя" } }
   """
   input PeopleGroupFilter {
     "Фильтровать по записи ID"
     id: StringFilter
-    "Имя группы, например, \\"Колено Левия\\", \\"Апостолы\\""
+    "Имя группы, например, \\"Племя Левия\\", \\"Апостолы\\""
     groupName: StringFilter
   }
 
@@ -339,7 +339,7 @@ const typeDefs = gql`
     osisRef: String
     "Номер стиха в главе"
     verseNum: String
-    "Полный текст стиха KJV"
+    "Текст стиха; в публичной выгрузке намеренно пуст"
     verseText: String
     "Книга, которой принадлежит этот стих"
     book: [Book]
@@ -359,9 +359,9 @@ const typeDefs = gql`
     chapter: [Chapter]
     "Статус публикации: \\"publish\\" или \\"draft\\""
     status: String
-    "Текст стиха со ссылками на объекты Markdown"
+    "Текст стиха со ссылками Markdown; в публичной выгрузке намеренно пуст"
     mdText: String
-    "Текст стиха с форматированным текстом форматирование"
+    "Форматированный текст стиха; в публичной выгрузке намеренно пуст"
     richText: String
     "Устаревший стих ID строка"
     verseID: String
@@ -428,8 +428,12 @@ const typeDefs = gql`
     chaptersWritten: [Chapter]
     "Мать этого человека"
     mother: [Person]
-    "Отец этого человека"
+    "Отец этого человека; характер связи уточняется в fatherRelationType, если он известен"
     father: [Person]
+    "Уточнение небуквального или предполагаемого отцовства; null не доказывает биологическое родство"
+    fatherRelationType: String
+    "Ссылки OSIS, разделенные запятыми, в обоснование уточнения связи"
+    fatherRelationRefs: String
     "Дети этого человека"
     children: [Person]
     "Самый ранний предполагаемый год деятельности (отрицательный = BC)"
@@ -467,7 +471,7 @@ const typeDefs = gql`
   type PeopleGroup {
     "Уникальная запись ID"
     id: String!
-    "Имя группы, например, \\"Колено Левия\\", \\"Фарисеи\\""
+    "Имя группы, например, \\"Племя Левия\\", \\"Фарисеи\\""
     groupName: String
     "Отдельные члены этой группы"
     members: [Person]
@@ -720,14 +724,13 @@ const typeDefs = gql`
 
     Примеры:
     \`\`\`graphql
-    # Конкретный стих из ссылки OSIS
-    verses(where: { osisRef: { eq: "John.3.16" } }) { verseText }
+    # Метаданные стиха по ссылке OSIS
+    verses(where: { osisRef: { eq: "John.3.16" } }) { osisRef people { name } places { kjvName } }
 
     # Стихи периода служения Нового Завета
-    verses(where: { yearNum: { gte: 30, lte: 33 } }, limit: 50) { osisRef verseText }
+    verses(where: { yearNum: { gte: 30, lte: 33 } }, limit: 50) { osisRef yearNum }
 
-    # Полнотекстовый поиск по тексту стихов
-    verses(where: { verseText: { contains: "так возлюбил Бог" } }) { osisRef verseText }
+    # Текстовые поля в публичных данных пусты; текст БКИ хранится отдельно.
     \`\`\`
     """
     verses(
@@ -866,10 +869,10 @@ const typeDefs = gql`
     ): [Easton]
 
     """
-    Полнотекстовый поиск по стихам по ссылке OSIS или по тексту стиха.
-    Возвращает все стихи, в которых входная строка встречается в любом поле.
+    Поиск по ссылке OSIS или тексту, если он предоставлен отдельно.
+    В публичной базе текстовые поля намеренно пусты.
 
-    Пример: searchVerses(input: "John.3.16") или searchVerses(input: "так возлюбил Бог")
+    Пример: searchVerses(input: "John.3.16")
     """
     searchVerses(
       "Текст для поиска в osisRef или verseText (регистронезависимо)"
@@ -888,13 +891,13 @@ const typeDefs = gql`
     ): [Person]
 
     """
-    Полнотекстовый поиск мест по KJV имени, отображаемому заголовку или ключу поиска.
+    Поиск мест по имени БКИ, отображаемому заголовку, ключу поиска или альтернативному названию.
     Возвращает все места, где входная строка соответствует любому из этих полей.
 
     Пример: searchPlaces(input: "Иерусалим") или searchPlaces(input: "египет")
     """
     searchPlaces(
-      "Текст для поиска в kjvName, displayTitle или PlaceLookup (без учета регистра)"
+      "Текст для поиска в kjvName, displayTitle, placeLookup или aliases (без учета регистра)"
       input: String!
     ): [Place]
   }
@@ -1197,7 +1200,8 @@ const resolvers = {
       return data.places.filter(p =>
         p.fields.kjvName?.toLowerCase().includes(lowerInput) ||
         p.fields.displayTitle?.toLowerCase().includes(lowerInput) ||
-        p.fields.placeLookup?.toLowerCase().includes(lowerInput)
+        p.fields.placeLookup?.toLowerCase().includes(lowerInput) ||
+        p.fields.aliases?.toLowerCase().includes(lowerInput)
       );
     },
   },
@@ -1277,6 +1281,8 @@ const resolvers = {
     chaptersWritten:       (person) => person.fields.chaptersWritten?.map(id => maps.chapters.get(id)).filter(Boolean) || [],
     mother:                (person) => person.fields.mother?.map(id => maps.people.get(id)).filter(Boolean) || [],
     father:                (person) => person.fields.father?.map(id => maps.people.get(id)).filter(Boolean) || [],
+    fatherRelationType:    (person) => person.fields.fatherRelationType ?? null,
+    fatherRelationRefs:    (person) => person.fields.fatherRelationRefs ?? null,
     children:              (person) => person.fields.children?.map(id => maps.people.get(id)).filter(Boolean) || [],
     minYear:               (person) => person.fields.minYear,
     maxYear:               (person) => person.fields.maxYear,
@@ -1288,7 +1294,7 @@ const resolvers = {
     alsoCalled:            (person) => person.fields.alsoCalled,
     ambiguous:             (person) => person.fields.ambiguous,
     eastons:               (person) => person.fields.eastons?.map(id => maps.easton.get(id)).filter(Boolean) || [],
-    dictText:              (person) => person.fields.dictText ? [person.fields.dictText] : [],
+    dictText:              (person) => Array.isArray(person.fields.dictText) ? person.fields.dictText : person.fields.dictText ? [person.fields.dictText] : [],
     modified:              (person) => person.fields.modified,
     timeline:              (person) => person.fields.timeline?.map(id => maps.events.get(id)).filter(Boolean) || [],
   },
@@ -1348,7 +1354,7 @@ const resolvers = {
     duplicateOf:     (place) => place.fields.duplicateOf?.map(id => maps.places.get(id)).filter(Boolean) || [],
     ambiguous:       (place) => place.fields.ambiguous,
     eastons:         (place) => place.fields.eastons?.map(id => maps.easton.get(id)).filter(Boolean) || [],
-    dictText:        (place) => place.fields.dictText ? [place.fields.dictText] : [],
+    dictText:        (place) => Array.isArray(place.fields.dictText) ? place.fields.dictText : place.fields.dictText ? [place.fields.dictText] : [],
     modified:        (place) => place.fields.modified,
     eventsHere:      (place) => place.fields.eventsHere?.map(id => maps.events.get(id)).filter(Boolean) || [],
     featureSubType:  (place) => place.fields.featureSubType,

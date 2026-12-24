@@ -3,6 +3,8 @@
 
 GraphQL API, доступный только для чтения, поверх файлов JSON в этом репозитории. Он охватывает книги, главы, стихи, людей, места, события, группы людей и статьи Библейского словаря Истона. Исходный код находится в [`api/`](../api) и работает как бессерверная функция Netlify.
 
+Публичный набор данных этого форка содержит только метаданные: поля verseText, mdText и richText намеренно пусты. Текст БКИ необходимо подключать отдельно по ссылке OSIS.
+
 Указанный ниже публичный адрес относится к исходному англоязычному проекту. Примеры с русскими значениями предназначены для API, развернутого с данными этого форка.
 
 <a id="endpoint"></a>
@@ -61,9 +63,9 @@ curl -s http://localhost:8888/api/graphql \
 
 | Запрос | Соответствует (подстрока без учета регистра) |
 |---|---|
-| `searchVerses(input: String!)` | `osisRef` или `verseText`. Используйте форму OSIS: `"John.3.16"`, а не `"John 3:16"`. |
+| `searchVerses(input: String!)` | `osisRef` или `verseText`, если текст подключен отдельно. Используйте форму OSIS: `"John.3.16"`, а не `"John 3:16"`. |
 | `searchPeople(input: String!)` | `name`, `alsoCalled` или `personLookup` |
-| `searchPlaces(input: String!)` | `kjvName`, `displayTitle` или `placeLookup` |
+| `searchPlaces(input: String!)` | `kjvName`, `displayTitle`, `placeLookup` или `aliases` |
 
 Поиск — это поиск по подстроке, а не ранжированный полнотекстовый поиск, поэтому `searchVerses(input: "Gen.1.1")` также возвращает от `Gen.1.10` до `Gen.1.19`. Для ранжированного полнотекстового поиска используйте [импорт Neo4j](neo4j-graph-documentation.md).
 
@@ -71,6 +73,8 @@ curl -s http://localhost:8888/api/graphql \
 ### Отношения
 
 Поля ссылок разрешаются в полные объекты, поэтому запросы могут перемещаться по графу. Например: `Person.father`, `mother`, `children`, `siblings`, `partners`, `memberOf`, `birthPlace`, `deathPlace` и `verses`; `Verse.people`, `places` и `book`; `Event.participants`, `locations`, `verses` и `predecessor`; `Place.canonicalPlace`, `otherNames`, `partOf`, `parts`, `near` и `nearby` (с `startYear` / `endYear` в царствах). Вложенные списки не принимают `where`/`limit`. Чтобы ответы были небольшими, разбивайте их на страницы на верхнем уровне.
+
+Для семейных древ сохраняйте квалификацию `fatherRelationType` и ссылки `fatherRelationRefs`: например, Иосиф — земной, не биологический отец Иисуса; отсутствие уточнения не доказывает биологическое родство.
 
 В проводнике отображается полная схема с описанием каждого поля.
 
@@ -95,7 +99,8 @@ curl -s http://localhost:8888/api/graphql \
 {
   verses(where: { osisRef: { eq: "John.3.16" } }) {
     osisRef
-    verseText
+    people { name }
+    places { kjvName }
   }
 }
 ```
@@ -107,6 +112,9 @@ curl -s http://localhost:8888/api/graphql \
   people(where: { slug: { eq: "paul_2479" } }) {
     displayTitle
     birthPlace { kjvName latitude longitude }
+    father { name }
+    fatherRelationType
+    fatherRelationRefs
     verses { osisRef }
   }
 }
@@ -130,7 +138,7 @@ curl -s http://localhost:8888/api/graphql \
 ### Разбивка стихов по страницам
 ```graphql
 {
-  verses(limit: 1000, offset: 2000) { osisRef verseText }
+  verses(limit: 1000, offset: 2000) { osisRef peopleCount }
 }
 ```
 
@@ -151,7 +159,7 @@ curl -s http://localhost:8888/api/graphql \
 <a id="limits"></a>
 ## Ограничения
 
-- **Размер ответа:** Функции Netlify возвращают не более 6 МБ. Запрос `verses` без разбивки на страницы, запрашивающий `verseText`, приближается к этому пределу, а добавление дополнительных полей увеличивает его (HTTP 502). Всегда используйте `limit`/`offset` с `verses`.
+- **Размер ответа:** Функции Netlify возвращают не более 6 МБ. Запрос всех стихов со связанными объектами может превысить этот предел (HTTP 502). Всегда используйте `limit`/`offset` с `verses`.
 - **Ограничения скорости:** API работает с использованием квот функций Netlify, которые не имеют опубликованного ограничения скорости для каждого клиента. Для интенсивного или массового использования загрузите [файлы JSON](../json) напрямую.
 
 <a id="running-locally"></a>
@@ -169,7 +177,7 @@ npm start
 npm test
 ```
 
-Запускает тесты из `api/tests/` против локального сервера. Для другого адреса задайте переменную `API_URL`.
+Запускает тесты из `api/tests/` непосредственно против локального обработчика и JSON; отдельный сервер не нужен. Для проверки развернутого API задайте его адрес переменной `API_URL`.
 
 <a id="deploying"></a>
 ## Развертывание

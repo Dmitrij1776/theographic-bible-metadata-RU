@@ -1,8 +1,8 @@
 /**
  * Автоматизированные интеграционные тесты для метаданных Библии Theographic GraphQL API.
  *
- * По умолчанию тестируется локальный API на http://localhost:8888/api/graphql.
- * Другой адрес можно задать переменной API_URL.
+ * По умолчанию тестируется обработчик GraphQL с локальными данными без запуска отдельного сервера.
+ * Для проверки работающего HTTP API задайте его адрес переменной API_URL.
  * Использует встроенный инструмент запуска тестов Node (node:test) — дополнительные зависимости не требуются.
  *
  * Использование:
@@ -20,15 +20,25 @@ const API_URL = process.env.API_URL || 'http://localhost:8888/api/graphql';
 // ---------------------------------------------------------------------------
 
 async function gql(query) {
-  const res = await fetch(API_URL, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ query }),
-  });
-  if (!res.ok) {
-    throw new Error(`HTTP ${res.status} from ${API_URL}`);
+  let json;
+  if (process.env.API_URL) {
+    const res = await fetch(API_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ query }),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status} from ${API_URL}`);
+    json = await res.json();
+  } else {
+    const { handler } = require('../netlify/functions/graphql');
+    const res = await handler({
+      httpMethod: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ query }),
+    });
+    json = JSON.parse(res.body);
+    if (res.statusCode !== 200) throw new Error(`HTTP ${res.statusCode}: ${res.body}`);
   }
-  const json = await res.json();
   if (json.errors?.length) {
     throw new Error(`GraphQL errors: ${JSON.stringify(json.errors, null, 2)}`);
   }
@@ -209,7 +219,7 @@ describe('Запрос стихов', () => {
     for (const v of data.verses.slice(0, 20)) {
       assert.ok(v.id, `verse.id missing`);
       assert.ok(v.osisRef, `verse.osisRef missing for ${v.id}`);
-      assert.ok(v.verseText, `verse.verseText missing for ${v.id}`);
+      assert.equal(v.verseText, "", `Public verse text must remain empty for ${v.id}`);
       assert.ok(v.verseNum, `verse.verseNum missing for ${v.id}`);
     }
   });
@@ -240,14 +250,12 @@ describe('Запрос searchVerses', () => {
     assert.ok(data.searchVerses.length > 0, 'Should find at least one verse');
     const verse = data.searchVerses.find(v => v.osisRef === 'John.3.16');
     assert.ok(verse, 'John.3.16 should be in results');
-    assert.ok(verse.verseText.includes('так возлюбил Бог'), 'John 3:16 text should contain "так возлюбил Бог"');
+    assert.equal(verse.verseText, "");
   });
 
-  test('находит стихи с помощью текстового поиска', async () => {
+  test('публичный поиск не раскрывает текст стихов', async () => {
     const data = await gql(`{ searchVerses(input: "В начале") { id osisRef verseText } }`);
-    assert.ok(data.searchVerses.length > 0, 'Should find at least one verse');
-    const gen1 = data.searchVerses.find(v => v.osisRef === 'Gen.1.1');
-    assert.ok(gen1, 'Gen.1.1 should be in results for "В начале"');
+    assert.equal(data.searchVerses.length, 0);
   });
 
   test('результаты стихов включают людей и места', async () => {
@@ -714,13 +722,13 @@ describe('Целостность отношений перекрестного �
 
   test('Места в стихах возвращаются к действительным Записи о местах', async () => {
     const data = await gql(`{
-      searchVerses(input: "Египет") {
+      searchVerses(input: "Exod.1.") {
         osisRef
         places { id kjvName latitude longitude }
       }
     }`);
     const versesWithPlaces = data.searchVerses.filter(v => v.places.length > 0);
-    assert.ok(versesWithPlaces.length > 0, 'Some verses mentioning Egypt should have linked places');
+    assert.ok(versesWithPlaces.length > 0, 'Exodus 1 should have linked places');
     for (const v of versesWithPlaces.slice(0, 5)) {
       for (const pl of v.places) {
         assert.ok(pl.id, `place.id missing in verse ${v.osisRef}`);
@@ -1089,7 +1097,7 @@ describe('фильтр стихов (где)', () => {
     }`);
     assert.equal(data.verses.length, 1);
     assert.equal(data.verses[0].osisRef, 'Gen.1.1');
-    assert.ok(data.verses[0].verseText.includes('начале'));
+    assert.equal(data.verses[0].verseText, "");
   });
 
   test('фильтр по статусу eq', async () => {
@@ -1124,32 +1132,30 @@ describe('фильтр стихов (где)', () => {
         id osisRef verseText
       }
     }`);
-    assert.ok(data.verses.length >= 1, 'Should find John 3:16');
-    const john316 = data.verses.find(v => v.osisRef === 'John.3.16');
-    assert.ok(john316, 'John.3.16 should be in results');
+    assert.equal(data.verses.length, 0);
   });
 });
 
 describe('фильтр групп людей (где)', () => {
   test('фильтр по имени группы eq', async () => {
     const data = await gql(`{
-      peopleGroups(where: { groupName: { eq: "Колено Левия" } }) {
+      peopleGroups(where: { groupName: { eq: "Племя Левия" } }) {
         id groupName
       }
     }`);
     assert.equal(data.peopleGroups.length, 1);
-    assert.equal(data.peopleGroups[0].groupName, 'Колено Левия');
+    assert.equal(data.peopleGroups[0].groupName, 'Племя Левия');
   });
 
   test('фильтр по имени группы содержит', async () => {
     const data = await gql(`{
-      peopleGroups(where: { groupName: { contains: "колено" } }) {
+      peopleGroups(where: { groupName: { contains: "племя" } }) {
         id groupName
       }
     }`);
-    assert.ok(data.peopleGroups.length > 0, 'Should find коленоs');
+    assert.ok(data.peopleGroups.length > 0, 'Should find племена');
     for (const g of data.peopleGroups) {
-      assert.ok(g.groupName.toLowerCase().includes('колено'));
+      assert.ok(g.groupName.toLowerCase().includes('племя'));
     }
   });
 });
@@ -1188,4 +1194,48 @@ describe('фильтр Easton (где)', () => {
       assert.ok(e.dictText?.toLowerCase().includes('иерусалим'));
     }
   });
+});
+
+describe('Публичные данные и уточнения родственных связей', () => {
+  test('сохраняет уточнение земного отцовства Иосифа и предполагаемого родства Марии', async () => {
+    const data = await gql(`{ people(where: { slug: { eq: "jesus_905" } }) {
+      father { slug name } fatherRelationType fatherRelationRefs
+    } }`);
+    const jesus = data.people[0];
+    assert.equal(jesus.father[0].name, 'Иосиф');
+    assert.equal(jesus.fatherRelationType, 'земной отец, не биологический');
+    assert.ok(jesus.fatherRelationRefs.includes('Matt.1.16'));
+    const mary = await gql(`{ people(where: { slug: { eq: "mary_1938" } }) {
+      fatherRelationType fatherRelationRefs
+    } }`);
+    assert.equal(mary.people[0].fatherRelationType, 'предполагаемое родство, не названо прямо');
+    assert.equal(mary.people[0].fatherRelationRefs, 'Luke.3.23');
+  });
+  test('словарные фрагменты людей и мест возвращаются как строки, а не вложенные списки', async () => {
+    const data = await gql(`{
+      people(limit: 100) { id dictText }
+      places(limit: 100) { id dictText }
+    }`);
+    for (const entities of [data.people, data.places]) {
+      assert.ok(entities.some(e => e.dictText.length > 0));
+      for (const e of entities) {
+        assert.ok(e.dictText.every(t => typeof t === 'string'), e.id);
+      }
+    }
+  });
+  test('все текстовые поля стиха остаются пустыми', async () => {
+    for (const ref of ['Gen.1.1', 'John.3.16', 'Rev.22.21']) {
+      const data = await gql(`{ verses(where: { osisRef: { eq: "${ref}" } }) {
+        osisRef verseText mdText richText
+      } }`);
+      assert.equal(data.verses.length, 1);
+      assert.equal(data.verses[0].osisRef, ref);
+      for (const key of ['verseText', 'mdText', 'richText']) assert.equal(data.verses[0][key], '');
+    }
+  });
+});
+
+test('поиск мест учитывает проверенные альтернативные названия', async () => {
+  const data = await gql(`{ searchPlaces(input: "Поле крови") { slug kjvName aliases } }`);
+  assert.ok(data.searchPlaces.some(p => p.slug === 'akeldama_43' && p.kjvName === 'Акелдама'));
 });
