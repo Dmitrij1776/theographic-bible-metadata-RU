@@ -181,6 +181,52 @@ def check_overrides(materialized=False):
     print("Подтвержденных исправлений ссылок", len(rules))
 
 
+def check_family():
+    """Проверить идентификаторы, обратные семейные связи и отсутствие циклов."""
+    people = {r["id"]: r["fields"] for r in records("people")}
+    by_slug = {v["personLookup"]: k for k, v in people.items()}
+    keys = ("father", "mother", "partners", "children", "siblings",
+            "halfSiblingsSameMother", "halfSiblingsSameFather")
+    with (ROOT / "CSV/People.csv").open(encoding="utf-8-sig", newline="") as stream:
+        for row in csv.DictReader(stream):
+            id_ = by_slug[row["personLookup"]]
+            person = people[id_]
+            for k in keys:
+                links = person.get(k, [])
+                assert len(links) == len(set(links)) and id_ not in links
+                assert row[k] == ",".join(people[link]["personLookup"] for link in links), (id_, k)
+                for link in links:
+                    other = people[link]
+                    if k in ("father", "mother"):
+                        assert id_ in other.get("children", [])
+                        assert other["gender"] == ("Мужской" if k == "father" else "Женский")
+                    elif k == "children":
+                        assert id_ in other.get("father", []) + other.get("mother", [])
+                    else:
+                        assert id_ in other.get(k, [])
+            for k in ("fatherRelationType", "fatherRelationRefs"):
+                assert row.get(k, "") == person.get(k, "")
+    seen, active = set(), set()
+    def visit(id_):
+        assert id_ not in active, ("цикл в родословной", id_)
+        if id_ in seen:
+            return
+        active.add(id_)
+        for k in ("father", "mother"):
+            for other in people[id_].get(k, []):
+                visit(other)
+        active.remove(id_)
+        seen.add(id_)
+    for id_ in people:
+        visit(id_)
+    jesus = people[by_slug["jesus_905"]]
+    assert jesus["fatherRelationType"] == "земной отец, не биологический"
+    assert not jesus.get("siblings")
+    assert set(jesus["halfSiblingsSameMother"]) == {by_slug[s] for s in
+        ("james_719", "joses_1721", "jude_1756", "simon_2747")}
+    print("Родственные связи:", len(people), "людей; все идентификаторы, обратные связи и отсутствие циклов подтверждены.")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -197,3 +243,4 @@ if __name__ == "__main__":
     else:
         check_public()
         check_overrides(args.materialized)
+        check_family()

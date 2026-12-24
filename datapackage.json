@@ -470,6 +470,16 @@
             "name": "modified",
             "type": "string",
             "description": "Дата и время изменения по UTC в формате YYYY-MM-DD HH:MM."
+          },
+          {
+            "name": "fatherRelationType",
+            "type": "string",
+            "description": "Уточнение связи father: земной отец, сотворение или предполагаемое родство. Пустое значение означает, что отдельная квалификация связи в ходе проверки не внесена."
+          },
+          {
+            "name": "fatherRelationRefs",
+            "type": "string",
+            "description": "Ссылки OSIS на стихи, поясняющие fatherRelationType; через запятую."
           }
         ],
         "primaryKey": "personLookup"

@@ -3269,6 +3269,9 @@
       ],
       "definitions": [
         "rectwfON9uJ741Qfe"
+      ],
+      "halfSiblingsSameFather": [
+        "rechda7WMDuW1jBTq"
       ]
     }
   },
@@ -4257,7 +4260,9 @@
       ],
       "definitions": [
         "recZWL9HcTK8Vc6Tm"
-      ]
+      ],
+      "fatherRelationType": "сотворение, не биологическое родство",
+      "fatherRelationRefs": "Gen.2.7,Luke.3.38"
     }
   },
   {
@@ -25400,6 +25405,9 @@
       "modified": "2026-10-23T04:46:15.000Z",
       "definitions": [
         "recbi8fAODPm4QmS6"
+      ],
+      "partners": [
+        "rec1YbscOE9IyJ5ey"
       ]
     }
   },
@@ -26820,6 +26828,9 @@
       "modified": "2026-10-23T04:46:19.000Z",
       "definitions": [
         "recJLLVYtcO1yhVZH"
+      ],
+      "partners": [
+        "recAgyv9RNNafnPAg"
       ]
     }
   },
@@ -26959,6 +26970,9 @@
       "modified": "2026-10-23T04:46:19.000Z",
       "definitions": [
         "recKwK1k3f90nkBkN"
+      ],
+      "partners": [
+        "recyDlo13a3T5DDGh"
       ]
     }
   },
@@ -26993,6 +27007,9 @@
       "modified": "2026-10-23T04:46:19.000Z",
       "definitions": [
         "rec8JL0dFIZi5YM6E"
+      ],
+      "partners": [
+        "rec0rm6yYA4YUQrkh"
       ]
     }
   },
@@ -30805,6 +30822,9 @@
       "modified": "2026-11-19T04:15:23.000Z",
       "definitions": [
         "recmnl0TcstBSabZO"
+      ],
+      "partners": [
+        "recbVQjfMWHfGekWE"
       ]
     }
   },
@@ -33810,6 +33830,9 @@
       "modified": "2026-11-19T04:15:37.000Z",
       "definitions": [
         "reclJJ974ZOkg1j0R"
+      ],
+      "partners": [
+        "recxozyu7lEjszRf6"
       ]
     }
   },
@@ -37526,9 +37549,6 @@
         "recAgYf3tYRSNHUdI",
         "reczu00BmUrYoO8rh",
         "recTbYj2deDStNT6C"
-      ],
-      "father": [
-        "reccZB8SVU5bEMcgo"
       ],
       "children": [
         "recdvASnxGfjfmvDM",
@@ -49536,8 +49556,7 @@
         "recvGbAio72h63lW7"
       ],
       "children": [
-        "recyYgUiSETdWFgEP",
-        "recXhV7rg0zIf4OIB"
+        "recyYgUiSETdWFgEP"
       ],
       "eastons": [
         "recIdiXyvBNIA0xZs"
@@ -50113,6 +50132,9 @@
       "modified": "2026-11-19T04:16:08.000Z",
       "definitions": [
         "recfdPKWJY6ULZzAg"
+      ],
+      "partners": [
+        "recUR8KYptP0X0GA4"
       ]
     }
   },
@@ -56995,7 +57017,8 @@
       "maxYear": 26,
       "alphaGroup": "Х",
       "partners": [
-        "rec9beRTNee3a3fMM"
+        "rec9beRTNee3a3fMM",
+        "recb8ydfs71YfctnG"
       ],
       "ambiguous": true,
       "Easton's Count": 1,
@@ -66217,7 +66240,6 @@
         "recz2xTRGz9XZD6dT"
       ],
       "siblings": [
-        "recgkFqZovgbr3pAi",
         "rectKmSGswWg5Hx4b",
         "recX3d5AI72h6qGF9",
         "rec8R7Os9hEDyuTkI"
@@ -66248,6 +66270,9 @@
       ],
       "definitions": [
         "recCWVZZUx9QdkJMT"
+      ],
+      "halfSiblingsSameMother": [
+        "recgkFqZovgbr3pAi"
       ]
     }
   },
@@ -75550,12 +75575,6 @@
       "father": [
         "recz2xTRGz9XZD6dT"
       ],
-      "siblings": [
-        "recRuqBdtrgeag4gT",
-        "rectKmSGswWg5Hx4b",
-        "recX3d5AI72h6qGF9",
-        "rec8R7Os9hEDyuTkI"
-      ],
       "eastons": [
         "recNqfmJOB02CNqw2"
       ],
@@ -75674,6 +75693,14 @@
       ],
       "definitions": [
         "recxvAEZsh56vp6bI"
+      ],
+      "fatherRelationType": "земной отец, не биологический",
+      "fatherRelationRefs": "Matt.1.16,Matt.1.18,Matt.1.20,Luke.2.48,Luke.3.23",
+      "halfSiblingsSameMother": [
+        "recRuqBdtrgeag4gT",
+        "rectKmSGswWg5Hx4b",
+        "recX3d5AI72h6qGF9",
+        "rec8R7Os9hEDyuTkI"
       ]
     }
   },
@@ -81468,7 +81495,6 @@
       ],
       "siblings": [
         "recRuqBdtrgeag4gT",
-        "recgkFqZovgbr3pAi",
         "recX3d5AI72h6qGF9",
         "rec8R7Os9hEDyuTkI"
       ],
@@ -81479,6 +81505,9 @@
       "modified": "2026-10-23T04:47:38.000Z",
       "definitions": [
         "recQ96QmgkDFj8FnH"
+      ],
+      "halfSiblingsSameMother": [
+        "recgkFqZovgbr3pAi"
       ]
     }
   },
@@ -83106,6 +83135,9 @@
       ],
       "definitions": [
         "recvdz8MiUbbyhZcN"
+      ],
+      "partners": [
+        "recxqjTiUFv65isXL"
       ]
     }
   },
@@ -83427,7 +83459,6 @@
       ],
       "siblings": [
         "recRuqBdtrgeag4gT",
-        "recgkFqZovgbr3pAi",
         "rectKmSGswWg5Hx4b",
         "rec8R7Os9hEDyuTkI"
       ],
@@ -83447,6 +83478,9 @@
       "modified": "2026-10-23T04:47:41.000Z",
       "definitions": [
         "recXUJ6pkWB6G2xJm"
+      ],
+      "halfSiblingsSameMother": [
+        "recgkFqZovgbr3pAi"
       ]
     }
   },
@@ -90147,6 +90181,9 @@
       "modified": "2026-11-19T04:18:25.000Z",
       "definitions": [
         "reccWOIiWIxLuYqxN"
+      ],
+      "partners": [
+        "recGv5D3Xauh1o8OI"
       ]
     }
   },
@@ -90620,7 +90657,9 @@
       ],
       "definitions": [
         "rectNOSt1iiD0qIqt"
-      ]
+      ],
+      "fatherRelationType": "предполагаемое родство, не названо прямо",
+      "fatherRelationRefs": "Luke.3.23"
     }
   },
   {
@@ -113791,6 +113830,9 @@
       ],
       "definitions": [
         "recsC9zb5gnaGfFq8"
+      ],
+      "halfSiblingsSameFather": [
+        "reccdFYIq50NyxNej"
       ]
     }
   },
@@ -124474,7 +124516,6 @@
       ],
       "siblings": [
         "recRuqBdtrgeag4gT",
-        "recgkFqZovgbr3pAi",
         "rectKmSGswWg5Hx4b",
         "recX3d5AI72h6qGF9"
       ],
@@ -124492,6 +124533,9 @@
       "modified": "2026-11-19T04:20:26.000Z",
       "definitions": [
         "recnNKE5HuGFkwXT9"
+      ],
+      "halfSiblingsSameMother": [
+        "recgkFqZovgbr3pAi"
       ]
     }
   },
@@ -124956,6 +125000,9 @@
       "modified": "2026-10-23T04:49:10.000Z",
       "definitions": [
         "recX8CesBbClC4K2F"
+      ],
+      "partners": [
+        "recEfNdp30UfPxcHi"
       ]
     }
   },
