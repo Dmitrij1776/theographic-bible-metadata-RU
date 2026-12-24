@@ -642,7 +642,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/981502",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "провинция",
-            "recogitoComments": "Not an exact location match",
+            "recogitoComments": "Нет точного совпадения местоположения.",
             "recogitoLabel": "Ахаия (провинция)",
             "recogitoUID": "db1a61f2-ad8f-4298-8548-88742db431c8",
             "eastons": [
@@ -857,7 +857,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/49836",
             "recogitoStatus": "UNVERIFIED",
             "recogitoType": "поселение",
-            "recogitoComments": "Joshua 3:16 describes the location of Adam, the automatic entry with an Indian city is incorrect",
+            "recogitoComments": "В Иош. 3:16 описано местоположение Адама; автоматически подобранная запись об индийском городе неверна.",
             "recogitoLabel": "Адам|Адам",
             "recogitoUID": "d1d57215-ef0d-41fa-b9fa-78c8cfba93d3",
             "eastons": [
@@ -899,7 +899,7 @@
                 "recS2zUy0KhMQKg19"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Likely the same place as Azun Atme, but there doesn't seem to be an exact geographical description in the Bible.",
+            "recogitoComments": "Вероятно, это то же место, что Аззун-Атма, но точного географического описания в Библии, по-видимому, нет.",
             "recogitoUID": "cc98c0d0-b53a-45e4-8aad-cc183bf79517",
             "eastons": [
                 "recVMw2ia38WWJqeo"
@@ -1213,7 +1213,7 @@
                 "recHU3Ir70wn5NESy"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "adriatic sea",
+            "recogitoComments": "Адриатическое море.",
             "recogitoUID": "91071a2c-8a46-40ad-9303-a05d71a8d251",
             "eastons": [
                 "recjWiT8hLZfc02BK"
@@ -1825,7 +1825,7 @@
                 "recPiFAPx1jjA2Tpp"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "field of blood, jerusalem",
+            "recogitoComments": "Поле крови, Иерусалим.",
             "recogitoUID": "b67f50f1-9a46-4469-9058-9dee7a1e3b4e",
             "eastons": [
                 "recjGCdqoS65JOUxu"
@@ -2433,7 +2433,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/250441",
             "recogitoStatus": "VERIFIED",
-            "recogitoComments": "Check this. Likely Amman, Jordan but may match an Egyptian site.",
+            "recogitoComments": "Требует проверки. Вероятно, Амман в Иордании, но может соответствовать египетскому объекту.",
             "recogitoLabel": "Амман",
             "recogitoUID": "346e9ae9-acec-4f8e-8c1e-5640157ed5ca",
             "eastons": [
@@ -3270,7 +3270,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21883",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, станция",
-            "recogitoComments": "Not convinced of this location; several Appollonias. This is the smallest.",
+            "recogitoComments": "Нет уверенности в этом местоположении: существует несколько Аполлоний. Эта из них самая маленькая.",
             "recogitoLabel": "Аполлония|Аполлония, Неа-Аполлония",
             "recogitoUID": "d4aac181-017c-4d7c-9c3e-e80755bf7cfe",
             "eastons": [
@@ -3556,7 +3556,7 @@
                 "recd9e0zIvPRZTCWs"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Region",
+            "recogitoComments": "Регион.",
             "recogitoUID": "e059bdd0-dc40-41df-bf8b-832442f20334",
             "eastons": [
                 "rechULsijRIDd6rSd"
@@ -4217,7 +4217,7 @@
                 "recPxvNd0eGnd9Erv"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Three aroers. This is of Gad, farther North. Verse refs look off.",
+            "recogitoComments": "Есть три Ароера. Этот относится к Гаду и расположен дальше к северу. Ссылки на стихи выглядят неточными.",
             "recogitoUID": "f439da66-20bf-4be5-b8af-0a1613319e91",
             "eastons": [
                 "recUkCTd0S1WkHe1H"
@@ -4558,7 +4558,7 @@
             "verseCount": 0,
             "placeID": 102,
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same as Ashdod",
+            "recogitoComments": "То же, что Ашдод.",
             "recogitoUID": "31f42568-5be3-4707-91b0-09055ab086a1",
             "eastons": [
                 "receowmiQMpuRkKe5"
@@ -5198,7 +5198,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/874458",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoComments": "Reresentative point since it was the capital prior to Nineveh. Use as label location only.",
+            "recogitoComments": "Условная точка: это была столица до Ниневии. Использовать только для размещения подписи.",
             "recogitoLabel": "Дур-Шаррукин|Дур-Шаррукин, Хорсабад",
             "recogitoUID": "12a46b67-44b8-4c74-a336-63704b96194f",
             "eastons": [
@@ -7140,7 +7140,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/912816",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "область, провинция",
-            "recogitoComments": "region",
+            "recogitoComments": "Регион.",
             "recogitoLabel": "Вавилония",
             "recogitoUID": "28bad064-00a3-4883-bb36-959673c63cd9",
             "modified": "2026-11-14T17:47:33.000Z",
@@ -7637,7 +7637,7 @@
                 "recfdVh3ftmIzYvJf"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "landmark at the temple",
+            "recogitoComments": "Ориентир у храма.",
             "recogitoUID": "8032cb63-8c9b-420a-b09d-6641e5a66fe6",
             "eastons": [
                 "recSsTMtcQXDG9m5j"
@@ -10756,7 +10756,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/5880568",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Some scholars have suggested there are two Bethel's.  I'd say they probably should be merged into one location, my guess would be the dataset has two locations to allow for another possible location. In my experience, figuring biblical geography is very difficult (its not exactly clear when cities change names multiple names and there are multiple with the same name).",
+            "recogitoComments": "Некоторые исследователи предполагают существование двух Виф-елей. По моему мнению, их, вероятно, следует объединить; предполагаю, что в наборе данных две записи оставлены ради альтернативного местоположения. По моему опыту, библейская география очень сложна: не всегда ясно, когда у городов меняются названия, у одного города имеется несколько имен или несколько городов носят одно имя.",
             "recogitoLabel": "Виф-ель",
             "recogitoUID": "4fc4a4ba-0892-47e7-96b6-b5aa9c7c2430",
             "eastons": [
@@ -10986,7 +10986,7 @@
                 "recZClD9J5vrS2hyt"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Duplicate of Bethelehem",
+            "recogitoComments": "Дублирующая запись Виф-леема.",
             "recogitoUID": "12462c99-b0d9-4745-9374-8cad4be3b96e",
             "eastons": [
                 "recE8enXu8l7OTzc4"
@@ -11167,7 +11167,7 @@
                 "recPbG1iVkueuFQ6B"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Duplicate of Bethuel",
+            "recogitoComments": "Дублирующая запись Вефуила.",
             "recogitoUID": "100f9cce-1acb-49c0-b471-256df4363895",
             "modified": "2026-11-24T21:09:00.000Z",
             "kjvName": "Вефул",
@@ -12982,7 +12982,7 @@
                 "recWuWy5kJ0DVeR7D"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "river",
+            "recogitoComments": "Река.",
             "recogitoUID": "a67fdec1-348d-4681-b591-33637137de20",
             "eastons": [
                 "rec8FnUil0byPexjr"
@@ -13696,7 +13696,7 @@
                 "recuyN4WAlLobWVHx"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "several matches, all far apart",
+            "recogitoComments": "Несколько совпадений, все далеко друг от друга.",
             "recogitoUID": "aad7ad22-23b9-433b-96c5-2485835546fa",
             "eastons": [
                 "rechYD8NkFKLEZTmQ"
@@ -14245,7 +14245,7 @@
                 "recKJJjvlJYRU3NjQ"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Likely \"Ethiopia\" in KJV, \"Cush\" in others.",
+            "recogitoComments": "Вероятно, в KJV «Эфиопия», в других переводах — «Куш».",
             "recogitoUID": "cbdd95ef-54d0-459f-a56e-fc7d9807e205",
             "eastons": [
                 "reckwEpSUJb8ezuU2"
@@ -14976,7 +14976,7 @@
                 "recbn0UKckGZdoC4P"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "not the same as Debir 326, different location than geonames",
+            "recogitoComments": "Не тот Девир, что в записи 326; местоположение отличается от GeoNames.",
             "recogitoUID": "c3330d12-7db7-4447-aa87-ab68e5a34445",
             "modified": "2026-11-25T03:34:01.000Z",
             "kjvName": "Девир",
@@ -16373,7 +16373,7 @@
                 "rect2yvhCMiZgtOvg"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "I don't think we can identify the location of Eden. It would have been wiped out by the flood.|There is some debate as to where Eden was located. Gen 2:10-14 describes four prominent rivers (including Tigris and Euphrates) that flowed from it. Some would say that the river names were used again so it may not have been in that area today, but its more likely it was than not.",
+            "recogitoComments": "Не думаю, что можно установить местоположение Эдема: потоп уничтожил бы его.|О местоположении Эдема идут споры. Ген. 2:10–14 описывает четыре известные реки (в том числе Хиддекель (Тигр) и Евфрат), вытекавшие из него. Некоторые считают, что названия рек употреблялись повторно и Эдем мог находиться не там, где они текут сегодня; однако вероятнее, что он находился именно в той области.",
             "recogitoUID": "d643d65e-9310-4566-a2e7-00aebf1de3b2",
             "eastons": [
                 "recpdnJlUVc7AFKrV"
@@ -16584,7 +16584,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/687927",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "область",
-            "recogitoComments": "Idumea looks like a match but is pretty far West of openbible location. Needs research.|Pleaiades says it's \"located south of Iudaea and the Dead Sea\". Likely lacks precision in additional decimals. Use OpenBible for location but Pleiades for other linkages.",
+            "recogitoComments": "Идумея похожа на подходящий вариант, но находится значительно западнее точки OpenBible. Нужна проверка.|Pleiades указывает, что она расположена к югу от Иудеи и Мертвого моря. Вероятно, координатам не хватает точности. Для местоположения использовать OpenBible, для остальных связей — Pleiades.",
             "recogitoLabel": "Идумея",
             "recogitoUID": "a3c6f3e3-74c3-497e-a4d4-a212b8e67304",
             "eastons": [
@@ -16824,7 +16824,7 @@
                 "recvoin0t6VI2V9o8"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Nile or Wadi El-Arish",
+            "recogitoComments": "Нил или Вади-эль-Ариш.",
             "recogitoUID": "94557375-c63d-455d-8e67-c95afc37cae8",
             "eastons": [
                 "recaI03cdUrqCbVQE"
@@ -17443,7 +17443,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/357994",
             "recogitoStatus": "VERIFIED",
-            "recogitoComments": "Use this as a label but not the modern borders",
+            "recogitoComments": "Использовать эту запись для подписи, но не современные границы.",
             "recogitoLabel": "Египет",
             "recogitoUID": "2f0169bb-b510-4688-8fca-9ea9ea19ed0d",
             "eastons": [
@@ -17649,7 +17649,7 @@
                 "recWHPe0BcGRE4Ln1"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Seems to be duplicate of Bethel- it is an epithet of God being the God of Bethel (God of the House of God)",
+            "recogitoComments": "Похоже на дубль Виф-еля: это эпитет Бога как Бога Виф-еля (Бога дома Божьего).",
             "recogitoUID": "86a52015-eb13-43ec-8472-2b22d7b04d17",
             "eastons": [
                 "recI8CxLXYTcuukan"
@@ -20541,7 +20541,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/991393",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "провинция",
-            "recogitoComments": "Region",
+            "recogitoComments": "Регион.",
             "recogitoLabel": "Галатия",
             "recogitoUID": "0f9524ee-478f-4fca-8c29-341a840a8843",
             "eastons": [
@@ -20694,7 +20694,7 @@
                 "recTwLuKwoygAg7nw"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Sea is the only available reference. This entyr is for the region near the Sea.",
+            "recogitoComments": "Море — единственный доступный ориентир. Эта запись относится к области возле моря.",
             "recogitoUID": "d8dc8e66-eaf0-463e-82a3-c9b8441a91c9",
             "eastons": [
                 "rec83U8zSuj1t0LQE"
@@ -22079,7 +22079,7 @@
                 "recRt1PTpLdWal7GG"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "area, no match available.",
+            "recogitoComments": "Область; подходящей записи нет.",
             "recogitoUID": "fcc04317-3a47-4fbe-9adf-fdaa7c6feb5e",
             "eastons": [
                 "recqCQPHTbwzdLEV9"
@@ -22807,7 +22807,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678143",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "объект с названием",
-            "recogitoComments": "Should be father South. Pleiades lacks precision. Use OpenBible location. Alternative name found in Logos 7.",
+            "recogitoComments": "Должно быть дальше к югу. Координаты Pleiades недостаточно точны. Использовать местоположение OpenBible. Альтернативное название найдено в Logos 7.",
             "recogitoLabel": "Гала(а)-дитис",
             "recogitoUID": "fdfa9c21-7895-4d9f-b595-2aa209e81370",
             "eastons": [
@@ -22883,7 +22883,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/294634",
             "recogitoStatus": "VERIFIED",
-            "recogitoComments": "Identified as two different places in openbible...why? Is this the right Gilgal?",
+            "recogitoComments": "В OpenBible обозначены два разных места. Почему? Тот ли это Гилгал?",
             "recogitoLabel": "Джалджулья",
             "recogitoUID": "a0e98b43-cbda-4c72-8246-b8e14eb191d9",
             "eastons": [
@@ -23324,7 +23324,7 @@
                 "rec8kOCuKnVI6TSGf"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same as The Skull or Place of the Skull",
+            "recogitoComments": "То же, что Череп или Место Черепа.",
             "recogitoUID": "c4d438f7-e415-4ce2-bd69-acd2b69fc3a8",
             "eastons": [
                 "recS8MqXkkRIE1rnA"
@@ -23611,7 +23611,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/1043",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "открытая вода",
-            "recogitoComments": "Specificcally the Eastern mediterranean, defining Israel's borders in Numbers 34, Joshua, and others.",
+            "recogitoComments": "Именно восточная часть Средиземного моря, определяющая границы Израиля в Чис. 34, Иошуа и других книгах.",
             "recogitoLabel": "Интернум Маре",
             "recogitoUID": "06b8b6cf-b791-4d74-b901-6e8b9a9d1b53",
             "eastons": [
@@ -23666,7 +23666,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/390903",
             "recogitoStatus": "VERIFIED",
-            "recogitoComments": "modern borders, may not show outlines on final map",
+            "recogitoComments": "Современные границы; возможно, на итоговой карте не следует показывать их контуры.",
             "recogitoLabel": "Греция",
             "recogitoUID": "724d61b8-e90b-4b44-9a54-4369af3e1dc3",
             "eastons": [
@@ -27063,7 +27063,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/22694",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "церковь",
-            "recogitoComments": "This is the same place at Mount Sinai (the coordinates are also the same her eon the datasheet)",
+            "recogitoComments": "Это то же место, что гора Синай (координаты в таблице также одинаковы).",
             "recogitoLabel": "Хорив Монс, Монс Хорив, Монс Хорив",
             "recogitoUID": "b727e7a0-7629-4d7a-a91f-5e3ce4e9d6f3",
             "eastons": [
@@ -28037,7 +28037,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/3175395",
             "recogitoStatus": "VERIFIED",
-            "recogitoComments": "modern borders.  may not show outlines on final map",
+            "recogitoComments": "Современные границы; возможно, на итоговой карте не следует показывать их контуры.",
             "recogitoLabel": "Италия",
             "recogitoUID": "1c51c0f9-9f42-44c7-8e87-45f7c486f4c0",
             "eastons": [
@@ -28372,7 +28372,7 @@
                 "reccXBLAB405AAAIp"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Zarqa river",
+            "recogitoComments": "Река Зарка.",
             "recogitoUID": "d858e5b9-746e-4063-a588-aebe9781d6a8",
             "eastons": [
                 "rec3xoWlb57nCbz5A"
@@ -29218,7 +29218,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/1642640",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Duplicate of Jerusalem and all of its duplicates. Former name for Jerusalem.",
+            "recogitoComments": "Дублирует Иерусалим и все его дублирующие записи. Прежнее название Иерусалима.",
             "recogitoLabel": "Иевус",
             "recogitoUID": "23f8357b-acec-4b63-8a2b-3d2c976ac821",
             "eastons": [
@@ -29266,7 +29266,7 @@
                 "recvE0mDwEFlBHPCC"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Not a place, denoymn of someone living Jebus",
+            "recogitoComments": "Не место, а обозначение жителя Иевуса.",
             "recogitoUID": "aac57829-8977-4047-a650-ec9eeea9f9a7",
             "eastons": [
                 "recyEEzaCTDgbCmD0"
@@ -30617,7 +30617,7 @@
             "verseCount": 0,
             "placeID": 637,
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Duplicate of Jerusalem",
+            "recogitoComments": "Дублирующая запись Иерусалима.",
             "recogitoUID": "365fcb0d-b125-4661-a296-2f96cca79997",
             "eastons": [
                 "recFoDoSDqAKkMCtw"
@@ -30828,7 +30828,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/21150",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "амфитеатр, театр, поселение",
-            "recogitoComments": "OpenBible has this different from 644, Logos makes no distinction.",
+            "recogitoComments": "OpenBible различает эту запись и запись 644; Logos не проводит между ними различия.",
             "recogitoLabel": "Скифополис/Ныса |Байтсан/Скитополис/Ниса, Бейт-Шеан",
             "recogitoUID": "cb7b9b30-93e0-476e-b9c4-a7cd866c62d1",
             "eastons": [
@@ -30895,7 +30895,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/678378",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "амфитеатр, театр, поселение",
-            "recogitoComments": "Not specifically Jezreel, but representative coordinates in the Jezreel valley.",
+            "recogitoComments": "Не сам Изреель, а условные координаты в долине Изрееля.",
             "recogitoLabel": "Скифополис/Ныса |Байтсан/Скитополис/Ниса, Бейт-Шеан",
             "recogitoUID": "ab564060-ceb2-4a85-abc9-40c05235691e",
             "eastons": [
@@ -31915,7 +31915,7 @@
                 "rechP0tUkRzQ5ydTO"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "|Settlement within Judea available, but not the region itself.",
+            "recogitoComments": "|Доступна запись о поселении в Иудее, но не о самом регионе.",
             "recogitoUID": "b3e7b60b-91ba-417d-bb51-ef28d74a66e5",
             "eastons": [
                 "rechx1IT1A67fL7t3"
@@ -33235,7 +33235,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28349",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoComments": "matching place Gedros looks too far off but could be right",
+            "recogitoComments": "Подходящее по названию место Гедрос выглядит слишком удаленным, но может быть верным.",
             "recogitoLabel": "Гедрос | Гедрос, Катра",
             "recogitoUID": "95385519-4eae-4569-b2f5-1d1121344cd2",
             "eastons": [
@@ -34712,7 +34712,7 @@
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/44506",
             "recogitoStatus": "VERIFIED",
-            "recogitoComments": "A little unclear. It should be Labweh but no exact match. Hemath could be it too.",
+            "recogitoComments": "Не вполне ясно. Это должно быть Лабве, но точного совпадения нет. Возможно, также Хемаф.",
             "recogitoLabel": "Скажите Касру Лабве",
             "recogitoUID": "24e049be-8a2c-4db1-b118-31185c742245",
             "modified": "2026-11-24T21:26:35.000Z",
@@ -35271,7 +35271,7 @@
                 "recHEq8g9ODk5pm0A"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "may have wrong verse tagging. research shows two places.|There are probably two of them as you suggested, one of them is the same as Bethel. This is an example how complicated biblical geography gets :)",
+            "recogitoComments": "Возможно, ссылки на стихи размечены неверно. Исследование указывает на два места.|Вероятно, как вы заметили, их два; одно из них совпадает с Виф-елем. Это пример сложности библейской географии.",
             "recogitoUID": "8ed42681-b994-48ec-a661-9d223b1717fe",
             "eastons": [
                 "rec2Vj9ZTpktsUTnL"
@@ -35414,7 +35414,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/638965",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "область",
-            "recogitoComments": "Province later combined; lycia et pamphylia",
+            "recogitoComments": "Провинции позднее объединили в Ликию и Памфилию (Lycia et Pamphylia).",
             "recogitoLabel": "Ликия",
             "recogitoUID": "376dfe54-4472-4521-96a9-6e7a4c490fc6",
             "eastons": [
@@ -35842,7 +35842,7 @@
                 "rec0dbGy8lDPHAeuF"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "burial site in Hebron, landmark.",
+            "recogitoComments": "Место погребения в Хевроне, ориентир.",
             "recogitoUID": "03bc94b0-1032-42a1-ab38-0d3afe7b0172",
             "eastons": [
                 "rec0FagsiAbJxaUJ2"
@@ -37658,7 +37658,7 @@
                 "rech9JoYI4KHU7c39"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "region, closer centered to babylon than greece",
+            "recogitoComments": "Регион, центр которого находится ближе к Вавилону, чем к Греции.",
             "recogitoUID": "fe2fd97d-5d21-4639-9027-688332bd154d",
             "eastons": [
                 "recV0QIMXDP1paGG7"
@@ -37984,7 +37984,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/746776",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "объект с названием",
-            "recogitoComments": "not over land. Point not precise enough, use openbible point instead.",
+            "recogitoComments": "Точка находится не на суше. Она недостаточно точна; вместо нее использовать точку OpenBible.",
             "recogitoLabel": "Мадиана/Мидиана",
             "recogitoUID": "d72bcf93-f827-4a83-ba5e-aa504a3a6f05",
             "eastons": [
@@ -38123,7 +38123,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28491",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoComments": "Logos/OpenBible show this farther South",
+            "recogitoComments": "Logos и OpenBible помещают это место дальше к югу.",
             "recogitoLabel": "Магдолос / Мигдол/Магдоло, скажи эль-Хейру?",
             "recogitoUID": "a757aa8b-fa7c-42f8-8bd4-f6abd97ea36b",
             "eastons": [
@@ -39420,7 +39420,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/5812604",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Entry should be changed Most Holy Place/duplicate with below entry",
+            "recogitoComments": "Запись следует переименовать в «Святейшее место»; она дублирует следующую запись.",
             "recogitoLabel": "Солнечный",
             "recogitoUID": "586352f0-2f79-4d22-b612-3eef945675b6",
             "modified": "2026-10-23T04:48:10.000Z",
@@ -39450,7 +39450,7 @@
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/24997",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Needs to be merged with one above",
+            "recogitoComments": "Следует объединить с предыдущей записью.",
             "recogitoLabel": "Место Сен-Ламберт, Льеж",
             "recogitoUID": "c5e66314-8b73-42e7-8d24-dcd9da6d19e0",
             "modified": "2026-10-23T04:48:10.000Z",
@@ -39648,7 +39648,7 @@
                 "recHuCaeTqpOnb9c5"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same as Mount Zalmon, Ebal, Zalmon",
+            "recogitoComments": "То же, что гора Цалмон, Эвал и Цалмон.",
             "recogitoUID": "d150132b-0899-47bf-9b4e-bfdc15409107",
             "eastons": [
                 "rec5zPsZWT3CH4262"
@@ -40033,7 +40033,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/697725",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoComments": "City used as representative location of the mount",
+            "recogitoComments": "Город используется как условное местоположение горы.",
             "recogitoLabel": "Петра (Petra) — Петра, Петра",
             "recogitoUID": "263886ea-935f-46ed-a627-82ddb9fb73fd",
             "eastons": [
@@ -40121,7 +40121,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/5263667",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same as Horeb, Sinai, Mount Sinai",
+            "recogitoComments": "То же, что Хорив, Синай и гора Синай.",
             "recogitoLabel": "Гора Хорив",
             "recogitoUID": "e6bb11ec-4012-41cf-9193-77cf2a10fb01",
             "modified": "2026-11-24T21:26:44.000Z",
@@ -40240,7 +40240,7 @@
                 "recMymOx1orD2V82U"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same as Moriah",
+            "recogitoComments": "То же, что Мориа.",
             "recogitoUID": "891dc4f4-e216-41ae-944d-812dc9662624",
             "modified": "2026-11-14T17:43:44.000Z",
             "kjvName": "Гора Мориа",
@@ -40376,7 +40376,7 @@
                 "recPApnNncrj9VvNt"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Olivet, not anmed in Pelagios databases|Duplicate of Mount of Olives",
+            "recogitoComments": "Гора Олив; не названа в базах Pelagios.|Дублирующая запись горы Олив.",
             "recogitoUID": "fd5c91f6-33fa-4a2b-9800-74d1c470f6f7",
             "eastons": [
                 "recC7fSBLLGFQGC8R"
@@ -40512,7 +40512,7 @@
                 "recm6JMrinn8zurgE"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "larger area, not simply one mountain",
+            "recogitoComments": "Более обширная область, а не только одна гора.",
             "recogitoUID": "b0c1e876-ada5-4a5c-bee0-01a3b7092751",
             "modified": "2026-11-24T20:53:57.000Z",
             "kjvName": "Гора Сеир",
@@ -40643,7 +40643,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/746815",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "гора",
-            "recogitoComments": "Same as Sinai, Horeb, Mount Horeb",
+            "recogitoComments": "То же, что Синай, Хорив и гора Хорив.",
             "recogitoLabel": "Сина М.",
             "recogitoUID": "afbc6dc0-1174-4140-9220-34e163336818",
             "eastons": [
@@ -40781,7 +40781,7 @@
                 "rechpRS1yh54a5QGA"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same as Mount Ebal or Ebal or Zalmon",
+            "recogitoComments": "То же, что гора Эвал, Эвал или Цалмон.",
             "recogitoUID": "4bd0d558-ea4b-4a89-9572-6bdc7e6e3610",
             "eastons": [
                 "recUHT9noWdtXmRs4"
@@ -40885,7 +40885,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/15896",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "церковь, поселение, храм",
-            "recogitoComments": "Same as Jerusalem|Same as Zion; not sure if it is exactly the same as Jerusalem, they are used as synomns in Scripture, but I feel like it could probably be categorized as a seperate place since Jerusalem also extended to Moriah (the temple mount)",
+            "recogitoComments": "То же, что Иерусалим.|То же, что Сион; не уверен, что это в точности Иерусалим. В Писании они употребляются как синонимы, но, возможно, Сион следует выделить как отдельное место, поскольку Иерусалим простирался также на Мориа (храмовую гору).",
             "recogitoLabel": "Иерусалим/Иеросолима/Кол. Aelia Capitolina | Иерусалим / Иеросолима / Кол. Аэлия Капитолина, Иерусалим",
             "recogitoUID": "1bb074b2-fcda-44bc-95e8-e0998c42a879",
             "eastons": [
@@ -42760,7 +42760,7 @@
                 "recRG2qrSAbGEUJS3"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "We don't know where Nod is for sure. It is a general area east of the Garden of Eden where Cain was banished to wander. Needs to be tagged as an Area feature.",
+            "recogitoComments": "Точное местоположение Нода неизвестно. Это область к востоку от сада Эдемского, куда Каин был изгнан скитаться. Следует обозначить ее как область.",
             "recogitoUID": "73ba09a9-d4f1-41eb-9d8a-f677ccd0cf5f",
             "eastons": [
                 "recTIhUiWXfejG1Xl"
@@ -43189,7 +43189,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/60057",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "область",
-            "recogitoComments": "Sofera similarly aliased but location far off OpenBible source.",
+            "recogitoComments": "Софера имеет похожее альтернативное название, но ее местоположение сильно отличается от источника OpenBible.",
             "recogitoLabel": "Софера",
             "recogitoUID": "45a48243-5d34-4b9f-930f-8583fec4a573",
             "eastons": [
@@ -43498,7 +43498,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/639034",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "область",
-            "recogitoComments": "per M. Wilson: not the joint province at this time period.",
+            "recogitoComments": "По мнению М. Уилсона, в тот период это была еще не объединенная провинция.",
             "recogitoLabel": "Памфилия",
             "recogitoUID": "a6ba9874-975f-4c01-b06e-7acca6806ca1",
             "eastons": [
@@ -44453,7 +44453,7 @@
                 "rectfwjVkTJsLN7Xy"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Region, not defined here as a place.",
+            "recogitoComments": "Регион, а не отдельное место в данной базе.",
             "recogitoUID": "3a179e87-88ba-4324-bfad-6577baa1be12",
             "eastons": [
                 "recMMRLgmoQFdduUA"
@@ -44788,7 +44788,7 @@
                 "recMG5HLu3WNn6Sgu"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Region",
+            "recogitoComments": "Регион.",
             "recogitoUID": "96821436-1497-4473-9c6a-bfd6307b9c38",
             "eastons": [
                 "recXidlph2qm9XIFj"
@@ -44838,7 +44838,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/991386",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "провинция",
-            "recogitoComments": "why two Phrygias?",
+            "recogitoComments": "Почему две Фригии?",
             "recogitoLabel": "Фригия I",
             "recogitoUID": "445d5666-cc10-42fd-ae62-2c93c76d0217",
             "eastons": [
@@ -45137,7 +45137,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/639060",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "область",
-            "recogitoComments": "Also 981544, which has regional boundaries",
+            "recogitoComments": "Также объект 981544, для которого указаны границы региона.",
             "recogitoLabel": "Писидия",
             "recogitoUID": "60b8d2bd-e898-44a4-b854-f1eb325e5899",
             "eastons": [
@@ -45228,7 +45228,7 @@
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/24997",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same as Golgotha, Skull, Place of a Skull",
+            "recogitoComments": "То же, что Голгофа, Череп и Место Черепа.",
             "recogitoLabel": "Место Сен-Ламберт, Льеж",
             "recogitoUID": "bc471305-ecd3-40b7-bc88-4b4d84512a89",
             "modified": "2026-11-26T03:06:03.000Z",
@@ -45270,7 +45270,7 @@
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/24997",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same as Golgotha and Skull",
+            "recogitoComments": "То же, что Голгофа и Череп.",
             "recogitoLabel": "Место Сен-Ламберт, Льеж",
             "recogitoUID": "6a36cebd-bbc7-4ff2-b483-03211ab0d4e1",
             "modified": "2026-11-26T03:06:03.000Z",
@@ -46334,7 +46334,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28373",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoComments": "Differs from Logos and OpenBible location, but alias matches.",
+            "recogitoComments": "Местоположение отличается от данных Logos и OpenBible, однако альтернативное название совпадает.",
             "recogitoLabel": "Рамафаим/Ариматхайя | Раматайм/Ариматия, Рентис",
             "recogitoUID": "6a883c6f-586f-4d3a-9df9-81502c735ebb",
             "eastons": [
@@ -47976,7 +47976,7 @@
                 "recyFFMcRRL8mfo2g"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "\"This side the river\" and \"beyond the river\" are too ambiguous to identify a specific lat/long on a map. Pertains to a vixinity East of the Jordan.",
+            "recogitoComments": "Выражения «по эту сторону реки» и «за рекой» слишком неоднозначны, чтобы определить конкретную точку на карте. Речь об области к востоку от Иордана.",
             "recogitoUID": "02823d8c-000c-4b2c-a1f9-16344e216fa9",
             "modified": "2026-11-26T03:00:09.000Z",
             "kjvName": "Река",
@@ -48021,7 +48021,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/912849",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "река",
-            "recogitoComments": "refers to Euphrates",
+            "recogitoComments": "Речь о Евфрате.",
             "recogitoLabel": "Евфрат (река)",
             "recogitoUID": "75f9fc8f-f4ab-426a-b7fc-0fcdca44e151",
             "eastons": [
@@ -48080,7 +48080,7 @@
                 "recCgq4P5FG1yeRJg"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "River itself not found in pleiades; a bridge over the river exists in the database.",
+            "recogitoComments": "Сама река в базе Pleiades не найдена; имеется запись о мосте через нее.",
             "recogitoUID": "4177e85c-275b-43d5-b307-f1f67372aea1",
             "eastons": [
                 "rec3PBPwRm0wiupGt"
@@ -48493,7 +48493,7 @@
             ],
             "recogitoUri": "http://sws.geonames.org/1629104",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Duplicate/alernative name of Jerusalem.",
+            "recogitoComments": "Дублирующая запись или альтернативное название Иерусалима.",
             "recogitoLabel": "Салим",
             "recogitoUID": "c6384436-36c7-41ba-8a83-cc2cab156c4a",
             "eastons": [
@@ -48930,7 +48930,7 @@
             "verseCount": 0,
             "placeID": 1023,
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Duplicate of Samaria",
+            "recogitoComments": "Дублирующая запись Самарии.",
             "recogitoUID": "c8cf0197-63ab-46a4-9e33-6124f320dccc",
             "eastons": [
                 "recAcJM6ieEAi4YsQ"
@@ -49779,7 +49779,7 @@
                 "recGcwvyHi877LAn7"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Same as Mount Seir.",
+            "recogitoComments": "То же, что гора Сеир.",
             "recogitoUID": "6ac9124c-1fa5-4dd8-b887-eff837acef8a",
             "eastons": [
                 "recjAzQ93nGTcJhWY"
@@ -50779,7 +50779,7 @@
                 "reca0c3r7wBtO4sRv"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Too far off biblical atlas info. Possibly Ma'rib in Yemen.",
+            "recogitoComments": "Слишком далеко от места, указанного в библейском атласе. Возможно, Мариб в Йемене.",
             "recogitoUID": "6a5c2aa4-57fc-4b47-9faf-a7e2f48926eb",
             "eastons": [
                 "recXoCHAdV9RUAXyx"
@@ -51624,7 +51624,7 @@
                 "rec4CH6SPiQVc5gFf"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "region",
+            "recogitoComments": "Регион.",
             "recogitoUID": "f6279ad9-07c3-457b-8735-c40257963fdb",
             "eastons": [
                 "recYkfMaaugQPRsmT"
@@ -52335,7 +52335,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/746813",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "полуостров, область",
-            "recogitoComments": "Same as Horeb and Mount Sinai",
+            "recogitoComments": "То же, что Хорив и гора Синай.",
             "recogitoLabel": "Синай",
             "recogitoUID": "0c94e8fc-daef-4374-b233-30d8a2c4ec34",
             "eastons": [
@@ -52542,7 +52542,7 @@
                 "rec7qr2RyKZm0mVnc"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same place as Golgotha",
+            "recogitoComments": "То же место, что Голгофа.",
             "recogitoUID": "62ade59d-14a4-4105-8948-99de30848de8",
             "eastons": [
                 "recWqk2VVji0LJt4z"
@@ -53508,7 +53508,7 @@
             "recogitoUri": "http://pleiades.stoa.org/places/1306",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "неизвестно",
-            "recogitoComments": "Should be father South. Pleiades lacks precision.",
+            "recogitoComments": "Должно быть дальше к югу. Данные Pleiades недостаточно точны.",
             "recogitoLabel": "Сирия",
             "recogitoUID": "af11fba2-f61e-4eab-8244-81629d2447f0",
             "eastons": [
@@ -54241,7 +54241,7 @@
                 "recCc2CyN1euR33qq"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Some dispute about this one. Go with OpenBible, Pleiades has no matches.",
+            "recogitoComments": "Местоположение спорное. Использовать OpenBible; в Pleiades совпадений нет.",
             "recogitoUID": "bbb86c50-b3f2-4c7c-acc4-fbeee4ab94b5",
             "eastons": [
                 "recsKEdRVIGI38f6W"
@@ -56421,7 +56421,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/22335",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение, город, храм",
-            "recogitoComments": "Needs an Ur of the Chaldeans as an alias",
+            "recogitoComments": "Следует добавить альтернативное название «Ур халдеев».",
             "recogitoLabel": "Ур(i) | Ури/Ур, Tell Muqayyar",
             "recogitoUID": "9cc72ca8-87d7-43b7-b0c8-c3e97992a96f",
             "eastons": [
@@ -56469,7 +56469,7 @@
             ],
             "recogitoUri": "http://dare.ht.lu.se/places/23106",
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Most likely in the proximity of Aram and/or Edom",
+            "recogitoComments": "Скорее всего, в окрестностях Арама и/или Едома.",
             "recogitoLabel": "Бухара (Буксоро)",
             "recogitoUID": "96371f5f-c8dc-4b24-aa1c-56da40ebacc8",
             "eastons": [
@@ -57612,7 +57612,7 @@
                 "recproG19k9uN6alh"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Gehenna",
+            "recogitoComments": "Геенна.",
             "recogitoUID": "b7d6fb5f-8157-492d-8f53-3308cebdc536",
             "modified": "2026-11-14T17:45:01.000Z",
             "kjvName": "Долина сына Гиннома",
@@ -58124,7 +58124,7 @@
                 "rec91xRkSUXkguSDF"
             ],
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same as Ebal, Mount Zalmon, Mount Ebal",
+            "recogitoComments": "То же, что Эвал, гора Цалмон и гора Эвал.",
             "recogitoUID": "14eebb01-9978-4352-91e3-eb445befea9a",
             "eastons": [
                 "recUv290PBuGh1jLG"
@@ -59088,7 +59088,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/28380",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "поселение",
-            "recogitoComments": "Locaiton somewhat uncertain",
+            "recogitoComments": "Местоположение несколько неопределенно.",
             "recogitoLabel": "Тала | Тала, Тель-Халиф",
             "recogitoUID": "3d81a7c9-6baa-42b2-a16e-3e262b5041b6",
             "eastons": [
@@ -59399,7 +59399,7 @@
             "recogitoUri": "http://dare.ht.lu.se/places/15896",
             "recogitoStatus": "VERIFIED",
             "recogitoType": "церковь, поселение, храм",
-            "recogitoComments": "Same as Jerusalem.|Per comment on Mount Zion- it does not encompass the entirety of Jerusalem as a whole. Thus, it may not be appropiate to consider it exactly synonmous with Jerusalem (since there's also Mt Moriah). Almost always a reference to Jerusalem itself, however not the actual mountain",
+            "recogitoComments": "То же, что Иерусалим.|Как указано в комментарии к горе Сион, она не охватывает весь Иерусалим. Поэтому, возможно, неверно считать ее полным синонимом Иерусалима (ведь существует также гора Мориа). Почти всегда это обозначение самого Иерусалима, а не собственно горы.",
             "recogitoLabel": "Иерусалим/Иеросолима/Кол. Aelia Capitolina | Иерусалим / Иеросолима / Кол. Аэлия Капитолина, Иерусалим",
             "recogitoUID": "36d57469-266e-4688-b8ff-75602394dbf8",
             "eastons": [
@@ -59441,7 +59441,7 @@
             "verseCount": 0,
             "placeID": 1264,
             "recogitoStatus": "UNVERIFIED",
-            "recogitoComments": "Same as Zion and Mount Zion",
+            "recogitoComments": "То же, что Сион и гора Сион.",
             "recogitoUID": "4caf1707-8c35-44e3-a3cf-d0000d991f2e",
             "eastons": [
                 "recZxZ4LLDtezvPJT"
@@ -59709,7 +59709,7 @@
                 "recYOBxHPWXNVcrxD"
             ],
             "recogitoStatus": "NOT_IDENTIFIABLE",
-            "recogitoComments": "Zoan is both a city in Egypt and a field.  Location in Egypt appears to be educated guesses at best.",
+            "recogitoComments": "Цоан — и город в Египте, и поле. Местоположение в Египте в лучшем случае является обоснованным предположением.",
             "recogitoUID": "b2857163-ef81-4bfe-b6fb-517aebe55ba9",
             "eastons": [
                 "rec2g8GsQn0MPNoTa"
