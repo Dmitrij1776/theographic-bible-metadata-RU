@@ -227,6 +227,20 @@ def check_family():
     print("Родственные связи:", len(people), "людей; все идентификаторы, обратные связи и отсутствие циклов подтверждены.")
 
 
+def check_place_types():
+    """Проверить полноту классификации и явные неопределенные случаи."""
+    places = {r["fields"]["placeLookup"]: r["fields"] for r in records("places")}
+    assert len(places) == 1296
+    assert all(v.get("featureType") for v in places.values())
+    unknown = {k for k, v in places.items() if v["featureType"] == "Не установлен"}
+    with (ROOT / "data-quality/places-types-unresolved.csv").open(encoding="utf-8-sig", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+    assert len(rows) == len({row["slug"] for row in rows})
+    assert {row["slug"] for row in rows} == unknown
+    assert all(row["основание"] for row in rows)
+    print("Классификация мест:", len(places), "записей;", len(unknown), "явно неопределенных типов.")
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
@@ -244,3 +258,4 @@ if __name__ == "__main__":
         check_public()
         check_overrides(args.materialized)
         check_family()
+        check_place_types()
