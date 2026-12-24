@@ -8937,16 +8937,6 @@
               "@id": "https://www.openbible.info/geo/ancient/a4cc324"
             }
           ]
-        },
-        {
-          "toponym": "Аарон",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a4cc324"
-            }
-          ]
         }
       ],
       "links": [
@@ -25817,16 +25807,6 @@
           }
         },
         {
-          "toponym": "Цезарь",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/caesarea-philippi"
-            }
-          ]
-        },
-        {
           "toponym": "Цезария",
           "lang": "ru",
           "citations": [
@@ -26573,16 +26553,6 @@
         },
         {
           "toponym": "Славная земля",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a581f0c"
-            }
-          ]
-        },
-        {
-          "toponym": "язычник",
           "lang": "ru",
           "citations": [
             {
@@ -36867,16 +36837,6 @@
               "@id": "https://www.digitalmanna.org/encyclopedia/places/eglath-shelishiyah"
             }
           ]
-        },
-        {
-          "toponym": "Три",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/eglath-shelishiyah"
-            }
-          ]
         }
       ],
       "links": [
@@ -37091,26 +37051,6 @@
         },
         {
           "toponym": "Нижний Египет",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/af301ca"
-            }
-          ]
-        },
-        {
-          "toponym": "Гордый",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/af301ca"
-            }
-          ]
-        },
-        {
-          "toponym": "Гордый",
           "lang": "ru",
           "citations": [
             {
@@ -44309,16 +44249,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Гилгал",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/galilee"
-            }
-          ]
         },
         {
           "toponym": "Galilaea",
@@ -65881,16 +65811,6 @@
           ]
         },
         {
-          "toponym": "Еврейские лидеры",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a149f13"
-            }
-          ]
-        },
-        {
           "toponym": "Иудея",
           "lang": "ru",
           "citations": [
@@ -74941,16 +74861,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "полая",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/abcd5f2"
-            }
-          ]
         }
       ],
       "links": [
@@ -92941,16 +92851,6 @@
           }
         },
         {
-          "toponym": "филистимлянин",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ac71e65"
-            }
-          ]
-        },
-        {
           "toponym": "Palastu",
           "lang": "akk",
           "citations": [
@@ -96357,16 +96257,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "красный",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/red-sea"
-            }
-          ]
         }
       ],
       "links": [
@@ -98865,16 +98755,6 @@
           }
         },
         {
-          "toponym": "римляне",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/afc8e7a"
-            }
-          ]
-        },
-        {
           "toponym": "Roma, Rōma",
           "lang": "la",
           "citations": [
@@ -99837,16 +99717,6 @@
         },
         {
           "toponym": "Шомрон",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/samaria"
-            }
-          ]
-        },
-        {
-          "toponym": "Шимрон",
           "lang": "ru",
           "citations": [
             {
@@ -104962,20 +104832,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "вавилонский",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/shinar"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/af725b1"
-            }
-          ]
         }
       ],
       "links": [
@@ -111929,16 +111785,6 @@
               "label": "Digital Manna",
               "@id": "https://www.digitalmanna.org/encyclopedia/places/tekoa"
             },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a2e3aa0"
-            }
-          ]
-        },
-        {
-          "toponym": "текоит",
-          "lang": "ru",
-          "citations": [
             {
               "label": "OpenBible",
               "@id": "https://www.openbible.info/geo/ancient/a2e3aa0"
@@ -122579,16 +122425,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "на север",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/zaphon"
-            }
-          ]
         }
       ],
       "relations": [
