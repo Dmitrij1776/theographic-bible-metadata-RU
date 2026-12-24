@@ -15161,46 +15161,6 @@
           }
         },
         {
-          "toponym": "Алоф",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/baalath-beer"
-            }
-          ]
-        },
-        {
-          "toponym": "Веалоф",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/baalath-beer"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/bealoth_162/"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/bealoth_161/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1442"
-                },
-                "end": {
-                  "in": "-1013"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Рамоф",
           "lang": "ru",
           "citations": [
@@ -15272,14 +15232,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/baal_133/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/bealoth_162/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/bealoth_161/"
         },
         {
           "type": "seeAlso",
@@ -15417,58 +15369,6 @@
                 },
                 "end": {
                   "in": "-2246"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "toponym": "Мератаим",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/babylon"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/merathaim_781/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-594"
-                },
-                "end": {
-                  "in": "-594"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "toponym": "Пекод",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/babylon"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/pekod_928/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-594"
-                },
-                "end": {
-                  "in": "-592"
                 }
               }
             ]
@@ -15641,14 +15541,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/babel_150/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/merathaim_781/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/pekod_928/"
         },
         {
           "type": "seeAlso",
@@ -21380,32 +21272,6 @@
           }
         },
         {
-          "toponym": "Рехов",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/rehob-at-hamath"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/rehob_987/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1489"
-                },
-                "end": {
-                  "in": "-1036"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Арам-веф-рехов",
           "lang": "ru",
           "citations": [
@@ -21424,10 +21290,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/beth-rehob_230/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/rehob_987/"
         },
         {
           "type": "seeAlso",
@@ -22605,6 +22467,16 @@
       },
       "names": [
         {
+          "toponym": "Вифавара (за Иорданом)",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/bethany_187/"
+            }
+          ]
+        },
+        {
           "toponym": "Вифавара",
           "lang": "ru",
           "citations": [
@@ -22663,32 +22535,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Веф-вара",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/bethabara"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/beth-barah_194/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1244"
-                },
-                "end": {
-                  "in": "-1244"
-                }
-              }
-            ]
-          }
         }
       ],
       "links": [
@@ -22699,10 +22545,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/bethany_187/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/beth-barah_194/"
         },
         {
           "type": "seeAlso",
@@ -22967,20 +22809,6 @@
           }
         },
         {
-          "toponym": "Бохим",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/bethel-of-benjamin"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/bochim_252/"
-            }
-          ]
-        },
-        {
           "toponym": "Bethela",
           "lang": "grc",
           "citations": [
@@ -23064,10 +22892,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/bethel_202/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/bochim_252/"
         },
         {
           "type": "seeAlso",
@@ -26245,10 +26069,6 @@
             {
               "label": "Digital Manna",
               "@id": "https://www.digitalmanna.org/encyclopedia/places/cana"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/kanah_667/"
             }
           ],
           "when": {
@@ -26318,10 +26138,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/cana_271/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/kanah_667/"
         },
         {
           "type": "seeAlso",
@@ -30749,32 +30565,6 @@
           }
         },
         {
-          "toponym": "Кафтор",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/crete"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/caphtor_275/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1452"
-                },
-                "end": {
-                  "in": "-786"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "критяне",
           "lang": "ru",
           "citations": [
@@ -30837,10 +30627,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/crete_310/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/caphtor_275/"
         },
         {
           "type": "seeAlso",
@@ -31357,76 +31143,6 @@
           }
         },
         {
-          "toponym": "Хиттим",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/cyprus"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a2e7601"
-            }
-          ]
-        },
-        {
-          "toponym": "Читтим",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/cyprus"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/kittim_707/"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a2e7601"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1451"
-                },
-                "end": {
-                  "in": "-533"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "toponym": "Елиша",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/cyprus"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/elishah_370/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-587"
-                },
-                "end": {
-                  "in": "-587"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Insula Cypros",
           "lang": "la",
           "citations": [
@@ -31545,14 +31261,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/cyprus_316/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/kittim_707/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/elishah_370/"
         },
         {
           "type": "seeAlso",
@@ -46100,7 +45808,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/gederah.json",
       "properties": {
-        "title": "Гедер",
+        "title": "Гедера",
         "fclasses": [
           "P"
         ]
@@ -46156,11 +45864,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Гедер",
-          "lang": "ru",
-          "citations": []
         }
       ],
       "relations": [
@@ -46236,6 +45939,16 @@
       },
       "names": [
         {
+          "toponym": "Гедор (Иуда)",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/gedor_455/"
+            }
+          ]
+        },
+        {
           "toponym": "Гедор",
           "lang": "ru",
           "citations": [
@@ -46264,32 +45977,6 @@
                 },
                 "end": {
                   "in": "-1442"
-                }
-              }
-            ]
-          }
-        },
-        {
-          "toponym": "Гедер",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/gedor"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/geder_451/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1449"
-                },
-                "end": {
-                  "in": "-1449"
                 }
               }
             ]
@@ -46337,10 +46024,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/gedor_455/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/geder_451/"
         },
         {
           "type": "seeAlso",
@@ -51432,7 +51115,7 @@
     {
       "@id": "https://bible.helloao.org/api/c/places/hamath.json",
       "properties": {
-        "title": "Хамафцова",
+        "title": "Хамаф",
         "fclasses": [
           "L",
           "P",
@@ -51493,32 +51176,6 @@
           }
         },
         {
-          "toponym": "Вход Хамафа",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/hamath"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/lebo-hamath_723/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1489"
-                },
-                "end": {
-                  "in": "-573"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Хемаф",
           "lang": "ru",
           "citations": [
@@ -51527,36 +51184,6 @@
               "@id": "https://www.digitalmanna.org/encyclopedia/places/hamath"
             }
           ]
-        },
-        {
-          "toponym": "Хамафцова",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/hamath"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/hamath-zobah_517/"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ab6a417"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1003"
-                },
-                "end": {
-                  "in": "-1003"
-                }
-              }
-            ]
-          }
         },
         {
           "toponym": "Amathe",
@@ -51897,14 +51524,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/hamath_516/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/lebo-hamath_723/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/hamath-zobah_517/"
         },
         {
           "type": "seeAlso",
@@ -59758,32 +59377,6 @@
       },
       "names": [
         {
-          "toponym": "Иетур",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/jetur"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/jetur_641/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1059"
-                },
-                "end": {
-                  "in": "-1059"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Итурея",
           "lang": "ru",
           "citations": [
@@ -59850,10 +59443,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://www.digitalmanna.org/encyclopedia/places/jetur"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/jetur_641/"
         },
         {
           "type": "seeAlso",
@@ -67295,32 +66884,6 @@
           }
         },
         {
-          "toponym": "Нофа",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/kenath"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/nophah_905/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1452"
-                },
-                "end": {
-                  "in": "-1452"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Chanata",
           "lang": "la",
           "citations": [
@@ -67421,10 +66984,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/nobah_901/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/nophah_905/"
         },
         {
           "type": "seeAlso",
@@ -68593,32 +68152,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Мицпе",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/kir"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/mizpeh_814/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1061"
-                },
-                "end": {
-                  "in": "-1061"
-                }
-              }
-            ]
-          }
         }
       ],
       "links": [
@@ -68629,10 +68162,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/kir_693/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/mizpeh_814/"
         },
         {
           "type": "seeAlso",
@@ -69747,32 +69276,6 @@
               }
             ]
           }
-        },
-        {
-          "toponym": "Каттаф",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/kitron"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/kattath_673/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1442"
-                },
-                "end": {
-                  "in": "-1442"
-                }
-              }
-            ]
-          }
         }
       ],
       "relations": [
@@ -69810,10 +69313,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/kartah_671/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/kattath_673/"
         },
         {
           "type": "seeAlso",
@@ -73735,32 +73234,6 @@
           }
         },
         {
-          "toponym": "Далмануфа",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/magdala"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/dalmanutha_320/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "32"
-                },
-                "end": {
-                  "in": "32"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Taricheai",
           "lang": "",
           "citations": [
@@ -73813,10 +73286,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/magadan_753/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/dalmanutha_320/"
         },
         {
           "type": "seeAlso",
@@ -80767,50 +80236,6 @@
               "@id": "https://www.openbible.info/geo/ancient/a88331e"
             }
           ]
-        },
-        {
-          "toponym": "Мозера",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/mosera"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a88331e"
-            }
-          ]
-        },
-        {
-          "toponym": "Мозера",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/mosera"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/moserah_823/"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/a88331e"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1490"
-                },
-                "end": {
-                  "in": "-1490"
-                }
-              }
-            ]
-          }
         }
       ],
       "links": [
@@ -80821,10 +80246,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/moseroth_824/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/moserah_823/"
         },
         {
           "type": "seeAlso",
@@ -82123,26 +81544,6 @@
           }
         },
         {
-          "toponym": "Ваал-ермон хивитов",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/baal-hermon-of-the-hivites"
-            }
-          ]
-        },
-        {
-          "toponym": "Ваал-ермон",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/baal-hermon-of-the-hivites"
-            }
-          ]
-        },
-        {
           "toponym": "Гора Ермон",
           "lang": "ru",
           "citations": [
@@ -82221,28 +81622,6 @@
           }
         },
         {
-          "toponym": "Гора Ваал-ермон",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/mount_baalhermon_829/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1442"
-                },
-                "end": {
-                  "in": "-1442"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Гора Сион",
           "lang": "ru",
           "citations": [
@@ -82299,10 +81678,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/hermon_564/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/mount_baalhermon_829/"
         },
         {
           "type": "seeAlso",
@@ -83580,34 +82955,14 @@
       },
       "names": [
         {
-          "toponym": "Сеир",
+          "toponym": "Гора Сеир (Едом)",
           "lang": "ru",
           "citations": [
             {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/seir"
-            },
-            {
               "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/seir_1042/"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ae981db"
+              "@id": "https://theographic.netlify.app/place/mount_seir_852/"
             }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1912"
-                },
-                "end": {
-                  "in": "-589"
-                }
-              }
-            ]
-          }
+          ]
         },
         {
           "toponym": "Гора Сеир",
@@ -83647,10 +83002,6 @@
         },
         {
           "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/seir_1042/"
-        },
-        {
-          "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/mount_seir_852/"
         },
         {
@@ -83660,6 +83011,20 @@
         {
           "type": "seeAlso",
           "identifier": "https://www.wikidata.org/wiki/Q15944872"
+        }
+      ],
+      "relations": [
+        {
+          "relationType": "gvp:broaderPartitive",
+          "relationTo": "https://theographic.netlify.app/place/seir_1042/",
+          "label": "часть: Сеир",
+          "certainty": "certain",
+          "citations": [
+            {
+              "label": "Gen.14.6",
+              "@id": "https://theographic.netlify.app/gen#Gen.14.6"
+            }
+          ]
         }
       ]
     },
@@ -93704,42 +93069,7 @@
         {
           "toponym": "Пут (страна)",
           "lang": "ru",
-          "citations": [
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/pul_960/"
-            }
-          ]
-        },
-        {
-          "toponym": "Пул",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Digital Manna",
-              "@id": "https://www.digitalmanna.org/encyclopedia/places/pul"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/pul_960/"
-            },
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ad0520f"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-697"
-                },
-                "end": {
-                  "in": "-697"
-                }
-              }
-            ]
-          }
+          "citations": []
         },
         {
           "toponym": "ливийцы",
@@ -93800,10 +93130,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://www.digitalmanna.org/encyclopedia/places/pul"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/pul_960/"
         },
         {
           "type": "seeAlso",
@@ -94109,12 +93435,7 @@
         {
           "toponym": "Равва (Аммон)",
           "lang": "ru",
-          "citations": [
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/ham_514/"
-            }
-          ]
+          "citations": []
         },
         {
           "toponym": "Равва",
@@ -94153,28 +93474,6 @@
           ]
         },
         {
-          "toponym": "Хам",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/ham_514/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1912"
-                },
-                "end": {
-                  "in": "-1912"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "аммонитянка",
           "lang": "ru",
           "citations": [
@@ -94189,10 +93488,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://www.digitalmanna.org/encyclopedia/places/ammon"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/ham_514/"
         },
         {
           "type": "seeAlso",
@@ -118666,10 +117961,6 @@
             {
               "label": "Digital Manna",
               "@id": "https://www.digitalmanna.org/encyclopedia/places/valley-of-mizpeh"
-            },
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/mizpah_810/"
             }
           ],
           "when": {
@@ -118714,10 +118005,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/valley_of_mizpeh_1213/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/mizpah_810/"
         },
         {
           "type": "seeAlso",
@@ -123024,49 +122311,7 @@
           ]
         },
         {
-          "toponym": "Долина Заред",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "Theographic",
-              "@id": "https://theographic.netlify.app/place/valley_of_zered_1224/"
-            }
-          ],
-          "when": {
-            "timespans": [
-              {
-                "start": {
-                  "in": "-1452"
-                },
-                "end": {
-                  "in": "-1452"
-                }
-              }
-            ]
-          }
-        },
-        {
           "toponym": "Вади Зеред",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ab5161f"
-            }
-          ]
-        },
-        {
-          "toponym": "Долина Зеред",
-          "lang": "ru",
-          "citations": [
-            {
-              "label": "OpenBible",
-              "@id": "https://www.openbible.info/geo/ancient/ab5161f"
-            }
-          ]
-        },
-        {
-          "toponym": "Долина Заред",
           "lang": "ru",
           "citations": [
             {
@@ -123094,10 +122339,6 @@
         {
           "type": "seeAlso",
           "identifier": "https://theographic.netlify.app/place/zered_1253/"
-        },
-        {
-          "type": "seeAlso",
-          "identifier": "https://theographic.netlify.app/place/valley_of_zered_1224/"
         },
         {
           "type": "seeAlso",
@@ -126173,6 +125414,1004 @@
         {
           "type": "seeAlso",
           "identifier": "https://www.openbible.info/geo/ancient/a74c453"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/bealoth_161/",
+      "properties": {
+        "title": "Веалоф",
+        "fclasses": [
+          "P"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Веалоф",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/bealoth_161/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/bealoth_161/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a03cc2d"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/bealoth_162/",
+      "properties": {
+        "title": "Алоф",
+        "fclasses": [
+          "P"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Алоф",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/bealoth_162/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/bealoth_162/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a800159"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/bochim_252/",
+      "properties": {
+        "title": "Бохим",
+        "fclasses": [
+          "S"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Бохим",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/bochim_252/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/bochim_252/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a859268"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/caphtor_275/",
+      "properties": {
+        "title": "Кафтор",
+        "fclasses": [
+          "L"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Кафтор",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/caphtor_275/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/caphtor_275/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a26aa94"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/beth-barah_194/",
+      "properties": {
+        "title": "Веф-вара",
+        "fclasses": [
+          "S"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Веф-вара",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/beth-barah_194/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/beth-barah_194/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a0d1977"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/dalmanutha_320/",
+      "properties": {
+        "title": "Далмануфа",
+        "fclasses": [
+          "L"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Далмануфа",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/dalmanutha_320/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/dalmanutha_320/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/ae8d09d"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/elishah_370/",
+      "properties": {
+        "title": "Елиша",
+        "fclasses": [
+          "L"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Елиша",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/elishah_370/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/elishah_370/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a71d65f"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/geder_451/",
+      "properties": {
+        "title": "Гедер",
+        "fclasses": [
+          "P"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.092145,
+          31.632629
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Гедер",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/geder_451/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/geder_451/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a55d681"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/ham_514/",
+      "properties": {
+        "title": "Хам",
+        "fclasses": [
+          "L"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Хам",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/ham_514/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/ham_514/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a6046fa"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/hamath-zobah_517/",
+      "properties": {
+        "title": "Хамафцова",
+        "fclasses": [
+          "L"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.748801,
+          35.132975
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Хамафцова",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/hamath-zobah_517/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/hamath-zobah_517/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/ab6a417"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/kanah_667/",
+      "properties": {
+        "title": "Кана",
+        "fclasses": [
+          "P"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.299167,
+          33.209167
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Кана",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/kanah_667/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/kanah_667/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/ac3233c"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/kattath_673/",
+      "properties": {
+        "title": "Каттаф",
+        "fclasses": [
+          "P"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.03215,
+          32.62558
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Каттаф",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/kattath_673/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/kattath_673/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a6536c9"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/kittim_707/",
+      "properties": {
+        "title": "Читтим",
+        "fclasses": [
+          "L"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          33.0,
+          35.0
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Читтим",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/kittim_707/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/kittim_707/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/aeb46a8"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/lebo-hamath_723/",
+      "properties": {
+        "title": "Вход Хамафа",
+        "fclasses": [
+          "S"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.748801,
+          35.132975
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Вход Хамафа",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/lebo-hamath_723/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/lebo-hamath_723/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a5eb047"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/merathaim_781/",
+      "properties": {
+        "title": "Мератаим",
+        "fclasses": [
+          "L"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.424978,
+          32.537297
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Мератаим",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/merathaim_781/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/merathaim_781/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a8eaad5"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/mizpah_810/",
+      "properties": {
+        "title": "Мицпе",
+        "fclasses": [
+          "L"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.85,
+          33.4
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Мицпе",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/mizpah_810/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/mizpah_810/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/aad0fa0"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/mizpeh_814/",
+      "properties": {
+        "title": "Мицпе",
+        "fclasses": [
+          "P"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Мицпе",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/mizpeh_814/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/mizpeh_814/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/ab92800"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/pekod_928/",
+      "properties": {
+        "title": "Пекод",
+        "fclasses": [
+          "P"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          44.424978,
+          32.537297
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Пекод",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/pekod_928/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/pekod_928/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a4b9865"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/pul_960/",
+      "properties": {
+        "title": "Пул",
+        "fclasses": [
+          "L"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Пул",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/pul_960/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/pul_960/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/ad0520f"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/rehob_987/",
+      "properties": {
+        "title": "Рехов",
+        "fclasses": [
+          "P"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.145278,
+          34.008889
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Рехов",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/rehob_987/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/rehob_987/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/ae4cd38"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/seir_1042/",
+      "properties": {
+        "title": "Сеир",
+        "fclasses": [
+          "L"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.3166,
+          30.1843
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Сеир",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/seir_1042/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/seir_1042/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/ae981db"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/valley_of_zered_1224/",
+      "properties": {
+        "title": "Долина Заред",
+        "fclasses": [
+          "T"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35.48533,
+          31.02701
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Долина Заред",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/valley_of_zered_1224/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/valley_of_zered_1224/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/aaa2177"
+        }
+      ],
+      "relations": [
+        {
+          "relationType": "gvp:tgn3000_related_to",
+          "relationTo": "https://bible.helloao.org/api/c/places/zered.json",
+          "label": "рядом: Зеред",
+          "certainty": "certain",
+          "citations": [
+            {
+              "label": "Num.21.12",
+              "@id": "https://theographic.netlify.app/num#Num.21.12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/moserah_823/",
+      "properties": {
+        "title": "Мозера",
+        "fclasses": [
+          "S"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Мозера",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/moserah_823/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/moserah_823/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/a88331e"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/nophah_905/",
+      "properties": {
+        "title": "Нофа",
+        "fclasses": [
+          "P"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "GeometryCollection",
+        "geometries": [],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Нофа",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/nophah_905/"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/nophah_905/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/aed6b0e"
+        }
+      ]
+    },
+    {
+      "@id": "https://theographic.netlify.app/place/mount_baalhermon_829/",
+      "properties": {
+        "title": "Гора Ваал-ермон",
+        "fclasses": [
+          "T"
+        ]
+      },
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          36.116389,
+          34.299722
+        ],
+        "certainty": "less-certain"
+      },
+      "names": [
+        {
+          "toponym": "Гора Ваал-ермон",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Theographic",
+              "@id": "https://theographic.netlify.app/place/mount_baalhermon_829/"
+            }
+          ]
+        },
+        {
+          "toponym": "Ваал-ермон хивитов",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Digital Manna",
+              "@id": "https://www.digitalmanna.org/encyclopedia/places/baal-hermon-of-the-hivites"
+            }
+          ]
+        },
+        {
+          "toponym": "Ваал-ермон",
+          "lang": "ru",
+          "citations": [
+            {
+              "label": "Digital Manna",
+              "@id": "https://www.digitalmanna.org/encyclopedia/places/baal-hermon-of-the-hivites"
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "type": "seeAlso",
+          "identifier": "https://theographic.netlify.app/place/mount_baalhermon_829/"
+        },
+        {
+          "type": "seeAlso",
+          "identifier": "https://www.openbible.info/geo/ancient/ac54760"
         }
       ]
     }
