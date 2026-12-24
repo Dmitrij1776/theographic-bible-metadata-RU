@@ -170,7 +170,8 @@
       "sourceLat": "33.258051",
       "sourceLon": "35.581007",
       "canonicalLat": "33.258051",
-      "canonicalLon": "35.581007"
+      "canonicalLon": "35.581007",
+      "featureType": "Город"
     }
   },
   {
@@ -290,7 +291,8 @@
       "sourceLat": "33.258051",
       "sourceLon": "35.581007",
       "canonicalLat": "33.258051",
-      "canonicalLon": "35.581007"
+      "canonicalLon": "35.581007",
+      "featureType": "Город"
     }
   },
   {
@@ -363,7 +365,9 @@
       "definitions": [
         "recEKIkUfkqw5ewlp"
       ],
-      "openBibleUri": "https://www.openbible.info/geo/ancient/a2f186d"
+      "openBibleUri": "https://www.openbible.info/geo/ancient/a2f186d",
+      "featureType": "Ориентир",
+      "featureSubType": "Гумно"
     }
   },
   {
@@ -1145,7 +1149,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/ae16cf5",
       "sourceLat": "31.505060",
-      "sourceLon": "35.027500"
+      "sourceLon": "35.027500",
+      "featureType": "Город"
     }
   },
   {
@@ -2443,7 +2448,7 @@
         "recRZ440RVQL6Xeh7"
       ],
       "recogitoUri": "http://sws.geonames.org/250441",
-      "recogitoStatus": "VERIFIED",
+      "recogitoStatus": "UNVERIFIED",
       "recogitoComments": "Требует проверки. Вероятно, Амман в Иордании, но может соответствовать египетскому объекту.",
       "recogitoLabel": "Амман",
       "recogitoUID": "346e9ae9-acec-4f8e-8c1e-5640157ed5ca",
@@ -2472,7 +2477,8 @@
       "sourceLat": "31.95018855",
       "sourceLon": "35.92413136",
       "canonicalLat": "31.95018855",
-      "canonicalLon": "35.92413136"
+      "canonicalLon": "35.92413136",
+      "featureType": "Регион"
     }
   },
   {
@@ -3501,7 +3507,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a2bb5ef",
       "sourceLat": "32.029676",
-      "sourceLon": "35.520995"
+      "sourceLon": "35.520995",
+      "featureType": "Регион",
+      "featureSubType": "Равнина"
     }
   },
   {
@@ -3684,7 +3692,8 @@
       "pleiadesUri": "https://pleiades.stoa.org/places/981550",
       "openBibleUri": "https://www.openbible.info/geo/ancient/a890adf",
       "sourceLat": "33.511112",
-      "sourceLon": "36.306390"
+      "sourceLon": "36.306390",
+      "featureType": "Регион"
     }
   },
   {
@@ -5277,7 +5286,9 @@
       "definitions": [
         "recGSQXoizkUOQ0LA"
       ],
-      "openBibleUri": "https://www.openbible.info/geo/ancient/a2f186d"
+      "openBibleUri": "https://www.openbible.info/geo/ancient/a2f186d",
+      "featureType": "Ориентир",
+      "featureSubType": "Гумно"
     }
   },
   {
@@ -5449,7 +5460,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a2c34ce",
       "sourceLat": "30.878961",
-      "sourceLon": "34.779822"
+      "sourceLon": "34.779822",
+      "featureType": "Путь"
     }
   },
   {
@@ -5667,7 +5679,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/aae8a95",
       "sourceLat": "30.206",
-      "sourceLon": "35.601921"
+      "sourceLon": "35.601921",
+      "featureType": "Город"
     }
   },
   {
@@ -5846,7 +5859,8 @@
       ],
       "definitions": [
         "recPv53Hen9mvkq4o"
-      ]
+      ],
+      "featureType": "Не географический объект"
     }
   },
   {
@@ -7412,7 +7426,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a577c27",
       "sourceLat": "31.731791",
-      "sourceLon": "35.740891"
+      "sourceLon": "35.740891",
+      "featureType": "Город"
     }
   },
   {
@@ -8494,7 +8509,8 @@
       "sourceLat": "33.935278",
       "sourceLon": "36.150833",
       "canonicalLat": "33.93148",
-      "canonicalLon": "36.152049"
+      "canonicalLon": "36.152049",
+      "featureType": "Город"
     }
   },
   {
@@ -8922,7 +8938,8 @@
       "sourceLat": "31.679454",
       "sourceLon": "35.734892",
       "canonicalLat": "31.679454",
-      "canonicalLon": "35.734892"
+      "canonicalLon": "35.734892",
+      "featureType": "Город"
     }
   },
   {
@@ -8998,7 +9015,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/af623fd",
       "sourceLat": "31.00669",
-      "sourceLon": "34.49181"
+      "sourceLon": "34.49181",
+      "featureType": "Город"
     }
   },
   {
@@ -9512,7 +9530,8 @@
       "sourceLat": "31.819256",
       "sourceLon": "35.671878",
       "canonicalLat": "31.819256",
-      "canonicalLon": "35.671878"
+      "canonicalLon": "35.671878",
+      "featureType": "Город"
     }
   },
   {
@@ -9995,7 +10014,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/af66b89",
       "sourceLat": "31.909106",
-      "sourceLon": "35.638720"
+      "sourceLon": "35.638720",
+      "featureType": "Город"
     }
   },
   {
@@ -10187,7 +10207,8 @@
       "pleiadesLon": "35.503092",
       "openBibleUri": "https://www.openbible.info/geo/ancient/a2a8df0",
       "sourceLat": "32.503698",
-      "sourceLon": "35.503092"
+      "sourceLon": "35.503092",
+      "featureType": "Город"
     }
   },
   {
@@ -11796,7 +11817,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/ab0d85b",
       "sourceLat": "31.777444",
-      "sourceLon": "35.234935"
+      "sourceLon": "35.234935",
+      "featureType": "Ориентир",
+      "featureSubType": "Стена"
     }
   },
   {
@@ -13437,7 +13460,9 @@
       "pleiadesUri": "https://pleiades.stoa.org/places/49841553",
       "openBibleUri": "https://www.openbible.info/geo/ancient/a2bb265",
       "sourceLat": "32.869444",
-      "sourceLon": "35.538333"
+      "sourceLon": "35.538333",
+      "featureType": "Водный объект",
+      "featureSubType": "Море"
     }
   },
   {
@@ -15299,7 +15324,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/adca4b1",
       "sourceLat": "30.129444",
-      "sourceLon": "31.3075"
+      "sourceLon": "31.3075",
+      "featureType": "Город"
     }
   },
   {
@@ -16006,7 +16032,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a3bcd66",
       "sourceLat": "32.320000",
-      "sourceLon": "44.501667"
+      "sourceLon": "44.501667",
+      "featureType": "Регион",
+      "featureSubType": "Равнина"
     }
   },
   {
@@ -17547,18 +17575,12 @@
       "longitude": "31.338220",
       "verseCount": 0,
       "placeID": 363,
-      "recogitoUri": "http://pleiades.stoa.org/places/750429666",
-      "recogitoStatus": "UNVERIFIED",
-      "recogitoType": "поселение",
-      "recogitoLabel": "Тинейда|Тинейда, в египетском оазисе Дахла",
-      "recogitoUID": "882017ae-5231-408d-b73b-e365669a9f80",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "modified": "2026-10-23T04:46:27.000Z",
       "kjvName": "Египет",
       "esvName": "Египет",
       "openBibleLat": "30.108086",
       "openBibleLong": "31.338220",
-      "recogitoLat": "25.501066",
-      "recogitoLon": "29.333603",
       "alphaGroup": "Е",
       "slug": "egypts_363",
       "canonicalPlace": [
@@ -19186,7 +19208,8 @@
       "pleiadesLon": "35.299196",
       "openBibleUri": "https://www.openbible.info/geo/ancient/ad14500",
       "sourceLat": "31.954665",
-      "sourceLon": "35.299196"
+      "sourceLon": "35.299196",
+      "featureType": "Город"
     }
   },
   {
@@ -19408,7 +19431,8 @@
       "sourceLat": "31.796944",
       "sourceLon": "35.144167",
       "canonicalLat": "31.796944",
-      "canonicalLon": "35.144167"
+      "canonicalLon": "35.144167",
+      "featureType": "Город"
     }
   },
   {
@@ -20823,7 +20847,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a764256",
       "sourceLat": "33.62384",
-      "sourceLon": "35.82104"
+      "sourceLon": "35.82104",
+      "featureType": "Не географический объект"
     }
   },
   {
@@ -22066,7 +22091,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a1c28f1",
       "sourceLat": "31.70536129174666",
-      "sourceLon": "35.21026630105202"
+      "sourceLon": "35.21026630105202",
+      "featureType": "Поселение"
     }
   },
   {
@@ -22454,7 +22480,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a45b692",
       "sourceLat": "31.823113",
-      "sourceLon": "35.230718"
+      "sourceLon": "35.230718",
+      "featureType": "Гора",
+      "featureSubType": "Холм"
     }
   },
   {
@@ -22484,7 +22512,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a97126d",
       "sourceLat": "31.881883",
-      "sourceLon": "35.459969"
+      "sourceLon": "35.459969",
+      "featureType": "Гора",
+      "featureSubType": "Холм"
     }
   },
   {
@@ -22683,7 +22713,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a2a303c",
       "sourceLat": "31.773116",
-      "sourceLon": "35.237186"
+      "sourceLon": "35.237186",
+      "featureType": "Водный объект",
+      "featureSubType": "Источник"
     }
   },
   {
@@ -23288,11 +23320,7 @@
         "recR0cBTEC11yFset",
         "recb9BDsetxniDshS"
       ],
-      "recogitoUri": "http://pleiades.stoa.org/places/678330",
-      "recogitoStatus": "UNVERIFIED",
-      "recogitoType": "озеро",
-      "recogitoLabel": "Озеро Фиала",
-      "recogitoUID": "ec24c51b-509b-49c9-87a4-5d49431b1e3d",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "eastons": [
         "recc4Vw6tit6Sdm0D"
       ],
@@ -23301,8 +23329,6 @@
       "esvName": "Голан",
       "openBibleLat": "32.781111",
       "openBibleLong": "35.934722",
-      "recogitoLat": "33.2290177",
-      "recogitoLon": "35.7674715",
       "alphaGroup": "Г",
       "slug": "golan_486",
       "dictText": [
@@ -24175,7 +24201,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a607415",
       "sourceLat": "32.02222222",
-      "sourceLon": "34.86666667"
+      "sourceLon": "34.86666667",
+      "featureType": "Поселение",
+      "featureSubType": "Села"
     }
   },
   {
@@ -24993,7 +25021,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/ae3cace",
       "sourceLat": "32.549638",
-      "sourceLon": "35.355647"
+      "sourceLon": "35.355647",
+      "featureType": "Ориентир",
+      "featureSubType": "Источник"
     }
   },
   {
@@ -25223,7 +25253,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a26c8f2",
       "sourceLat": "32.5876",
-      "sourceLon": "35.7256"
+      "sourceLon": "35.7256",
+      "featureType": "Поселение",
+      "featureSubType": "Селения"
     }
   },
   {
@@ -25463,7 +25495,8 @@
       "sourceLat": "31.3445",
       "sourceLon": "34.9014",
       "canonicalLat": "31.3445",
-      "canonicalLon": "34.9014"
+      "canonicalLon": "34.9014",
+      "featureType": "Город"
     }
   },
   {
@@ -27063,7 +27096,7 @@
         "rec4fWvtdgnihThWz"
       ],
       "recogitoUri": "http://dare.ht.lu.se/places/22694",
-      "recogitoStatus": "VERIFIED",
+      "recogitoStatus": "UNVERIFIED",
       "recogitoType": "церковь",
       "recogitoComments": "Это то же место, что гора Синай (координаты в таблице также одинаковы).",
       "recogitoLabel": "Гора Хорив|Гора Хорив, гора Хорив",
@@ -27096,7 +27129,8 @@
       "sourceLat": "28.539722",
       "sourceLon": "33.973333",
       "canonicalLat": "28.539722",
-      "canonicalLon": "33.973333"
+      "canonicalLon": "33.973333",
+      "featureType": "Гора"
     }
   },
   {
@@ -30835,12 +30869,8 @@
         "rec5p9F5X0v8AotFy",
         "recn9jxCxNvJe7TXz"
       ],
-      "recogitoUri": "http://dare.ht.lu.se/places/21150",
-      "recogitoStatus": "VERIFIED",
-      "recogitoType": "амфитеатр, театр, поселение",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "recogitoComments": "OpenBible различает эту запись и запись 644; Logos не проводит между ними различия.",
-      "recogitoLabel": "Скифополь/Ниса|Байтсан/Скифополь/Ниса, Бейт-Шеан",
-      "recogitoUID": "cb7b9b30-93e0-476e-b9c4-a7cd866c62d1",
       "eastons": [
         "recXAVoZwBAsJMRlu"
       ],
@@ -30849,8 +30879,6 @@
       "esvName": "Изреель",
       "openBibleLat": "31.447778",
       "openBibleLong": "35.090000",
-      "recogitoLat": "32.502074",
-      "recogitoLon": "35.50196",
       "alphaGroup": "И",
       "slug": "jezreel_642",
       "ambiguous": true,
@@ -30902,12 +30930,8 @@
         "recLIUvtNr11q4mZT",
         "recG29HZlr9kUGSgn"
       ],
-      "recogitoUri": "http://pleiades.stoa.org/places/678378",
-      "recogitoStatus": "VERIFIED",
-      "recogitoType": "амфитеатр, театр, поселение",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "recogitoComments": "Не сам Изреель, а условные координаты в долине Изрееля.",
-      "recogitoLabel": "Скифополь/Ниса|Байтсан/Скифополь/Ниса, Бейт-Шеан",
-      "recogitoUID": "ab564060-ceb2-4a85-abc9-40c05235691e",
       "eastons": [
         "rec4uCUbiOmjSnDJC"
       ],
@@ -30916,8 +30940,6 @@
       "esvName": "Изреель",
       "openBibleLat": "32.55596314",
       "openBibleLong": "35.33078928",
-      "recogitoLat": "32.502074",
-      "recogitoLon": "35.50196",
       "alphaGroup": "И",
       "slug": "jezreel_643",
       "ambiguous": true,
@@ -30956,18 +30978,12 @@
       "verses": [
         "rec4n675xrRDIlg2M"
       ],
-      "recogitoUri": "http://pleiades.stoa.org/places/678378",
-      "recogitoStatus": "UNVERIFIED",
-      "recogitoType": "амфитеатр, театр, поселение",
-      "recogitoLabel": "Скифополь/Ниса|Байтсан/Скифополь/Ниса, Бейт-Шеан",
-      "recogitoUID": "eb0601db-5aa9-43b7-9c19-7154905680cf",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "modified": "2026-11-24T21:26:35.000Z",
       "kjvName": "Изреель",
       "esvName": "Изреель",
       "openBibleLat": "32.557853",
       "openBibleLong": "35.327953",
-      "recogitoLat": "32.502074",
-      "recogitoLon": "35.50196",
       "alphaGroup": "И",
       "slug": "jezreel_644",
       "ambiguous": true,
@@ -33247,12 +33263,8 @@
         "reczpx1rNbDFg3y51",
         "recuuHvGpWT7S6b5R"
       ],
-      "recogitoUri": "http://dare.ht.lu.se/places/28349",
-      "recogitoStatus": "VERIFIED",
-      "recogitoType": "поселение",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "recogitoComments": "Подходящее по названию место Гедрос выглядит слишком удаленным, но может быть верным.",
-      "recogitoLabel": "Гедрос | Гедрос, Катра",
-      "recogitoUID": "95385519-4eae-4569-b2f5-1d1121344cd2",
       "eastons": [
         "recvCCLRwYPCuOIXd"
       ],
@@ -33261,8 +33273,6 @@
       "esvName": "Кидрон",
       "openBibleLat": "31.772134",
       "openBibleLong": "35.236596",
-      "recogitoLat": "31.826142",
-      "recogitoLon": "34.775865",
       "alphaGroup": "К",
       "slug": "kidron_687",
       "dictText": [
@@ -34895,7 +34905,8 @@
       "sourceLat": "33.24865998",
       "sourceLon": "35.65248345",
       "canonicalLat": "33.24865998",
-      "canonicalLon": "35.65248345"
+      "canonicalLon": "35.65248345",
+      "featureType": "Город"
     }
   },
   {
@@ -35165,7 +35176,8 @@
       "sourceLat": "31.777189",
       "sourceLon": "35.234978",
       "canonicalLat": "31.777189",
-      "canonicalLon": "35.234978"
+      "canonicalLon": "35.234978",
+      "featureType": "Город"
     }
   },
   {
@@ -35343,7 +35355,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a422a1f",
       "sourceLat": "33.460280",
-      "sourceLon": "35.535560"
+      "sourceLon": "35.535560",
+      "featureType": "Город"
     }
   },
   {
@@ -36233,7 +36246,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/ab3fd96",
       "sourceLat": "31.778023",
-      "sourceLon": "34.998916"
+      "sourceLon": "34.998916",
+      "featureType": "Ориентир",
+      "featureSubType": "Стоянка"
     }
   },
   {
@@ -36530,7 +36545,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/ad3970d",
       "sourceLat": "29.35",
-      "sourceLon": "32.933333"
+      "sourceLon": "32.933333",
+      "featureType": "Ориентир",
+      "featureSubType": "Место стоянки"
     }
   },
   {
@@ -37447,11 +37464,7 @@
         "recGCIcHA9DoR3D3h",
         "reciPWOLLtsqohO9x"
       ],
-      "recogitoUri": "http://pleiades.stoa.org/places/779967430",
-      "recogitoStatus": "UNVERIFIED",
-      "recogitoType": "поселение",
-      "recogitoLabel": "Тель Хацор",
-      "recogitoUID": "8244b898-fb2c-4787-b8f0-e985a52284c3",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "eastons": [
         "recKw6E7B7Va9IFZx"
       ],
@@ -37460,8 +37473,6 @@
       "esvName": "Мером",
       "openBibleLat": "33.076777",
       "openBibleLong": "35.432354",
-      "recogitoLat": "33.01746212803129",
-      "recogitoLon": "35.56813718",
       "alphaGroup": "М",
       "slug": "merom_785",
       "dictText": [
@@ -38025,10 +38036,7 @@
       "verses": [
         "recZ5Q2m5Oybuq3dX"
       ],
-      "recogitoUri": "http://sws.geonames.org/295620",
-      "recogitoStatus": "UNVERIFIED",
-      "recogitoLabel": "Ашкелон",
-      "recogitoUID": "766784f9-3606-4fb4-858e-31922bbf979e",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "eastons": [
         "rec8KKUYVCTpn094L"
       ],
@@ -38037,8 +38045,6 @@
       "esvName": "Мигдал-ел",
       "openBibleLat": "33.221667",
       "openBibleLong": "35.464444",
-      "recogitoLat": "31.66926",
-      "recogitoLon": "34.57149",
       "alphaGroup": "М",
       "slug": "migdal-el_797",
       "dictText": [
@@ -38069,10 +38075,7 @@
       "verses": [
         "recy7BpsXqiX84iLR"
       ],
-      "recogitoUri": "http://sws.geonames.org/295620",
-      "recogitoStatus": "UNVERIFIED",
-      "recogitoLabel": "Ашкелон",
-      "recogitoUID": "ae28bf32-a920-4daa-aa96-a853ce9bca43",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "eastons": [
         "recodLcPVeHT7J5OB"
       ],
@@ -38081,8 +38084,6 @@
       "esvName": "Мигдалгад",
       "openBibleLat": "31.537210",
       "openBibleLong": "34.901910",
-      "recogitoLat": "31.66926",
-      "recogitoLon": "34.57149",
       "alphaGroup": "М",
       "slug": "migdal-gad_798",
       "dictText": [
@@ -39154,10 +39155,7 @@
       "verses": [
         "recU2vE0PA1x6PGA1"
       ],
-      "recogitoUri": "http://sws.geonames.org/283366",
-      "recogitoStatus": "UNVERIFIED",
-      "recogitoLabel": "Кафр Каддум",
-      "recogitoUID": "c573a11f-c796-4d7d-b8fe-d41d54abdfb6",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "eastons": [
         "reccITWo3lnpjzXB6"
       ],
@@ -39166,8 +39164,6 @@
       "esvName": "Море",
       "openBibleLat": "32.61773064",
       "openBibleLong": "35.35737645",
-      "recogitoLat": "32.22162",
-      "recogitoLon": "35.14471",
       "alphaGroup": "М",
       "slug": "moreh_818",
       "dictText": [
@@ -39178,7 +39174,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a772880",
       "sourceLat": "32.61773064",
-      "sourceLon": "35.35737645"
+      "sourceLon": "35.35737645",
+      "featureType": "Гора",
+      "featureSubType": "Холм"
     }
   },
   {
@@ -39296,7 +39294,8 @@
       "sourceLat": "31.777778",
       "sourceLon": "35.235556",
       "canonicalLat": "31.77759385",
-      "canonicalLon": "35.23525141"
+      "canonicalLon": "35.23525141",
+      "featureType": "Регион"
     }
   },
   {
@@ -39430,7 +39429,9 @@
       "slug": "most_holy_825",
       "definitions": [
         "recE9oHENaSaI2JqX"
-      ]
+      ],
+      "featureType": "Ориентир",
+      "featureSubType": "Святое место"
     }
   },
   {
@@ -39456,7 +39457,9 @@
       "ambiguous": true,
       "definitions": [
         "recolwG7MmVMouGt4"
-      ]
+      ],
+      "featureType": "Ориентир",
+      "featureSubType": "Святое место"
     }
   },
   {
@@ -39504,7 +39507,9 @@
         "recQqBAQ9LGHlFfY0"
       ],
       "sourceLat": "31.777444",
-      "sourceLon": "35.234935"
+      "sourceLon": "35.234935",
+      "featureType": "Ориентир",
+      "featureSubType": "Святое место"
     }
   },
   {
@@ -40019,7 +40024,7 @@
         "recEsLDpwiMFIwjcV"
       ],
       "recogitoUri": "http://pleiades.stoa.org/places/697725",
-      "recogitoStatus": "VERIFIED",
+      "recogitoStatus": "UNVERIFIED",
       "recogitoType": "поселение",
       "recogitoComments": "Город используется как условное местоположение горы.",
       "recogitoLabel": "Петра|Петра, Петра",
@@ -41865,11 +41870,7 @@
         "reccwdnnd4ajxIyHI",
         "recK2ADSlSwY8B6Ss"
       ],
-      "recogitoUri": "http://dare.ht.lu.se/places/21145",
-      "recogitoStatus": "VERIFIED",
-      "recogitoType": "церковь",
-      "recogitoLabel": "Гора Нево|Гора Нево, гора Нево",
-      "recogitoUID": "e3f2147c-12ef-4427-b26a-59aef902553c",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "eastons": [
         "reclNCzFbLX8lxkNu"
       ],
@@ -41878,8 +41879,6 @@
       "esvName": "Нево",
       "openBibleLat": "31.748024",
       "openBibleLong": "35.743257",
-      "recogitoLat": "31.7677176",
-      "recogitoLon": "35.7261818",
       "alphaGroup": "Н",
       "slug": "nebo_883",
       "ambiguous": true,
@@ -41892,7 +41891,8 @@
       "pleiadesUri": "https://pleiades.stoa.org/places/697721",
       "openBibleUri": "https://www.openbible.info/geo/ancient/ab5bd29",
       "sourceLat": "31.748024",
-      "sourceLon": "35.743257"
+      "sourceLon": "35.743257",
+      "featureType": "Город"
     }
   },
   {
@@ -43153,7 +43153,7 @@
         "recYsVfCJ3mrnf6V5"
       ],
       "recogitoUri": "http://pleiades.stoa.org/places/60057",
-      "recogitoStatus": "VERIFIED",
+      "recogitoStatus": "UNVERIFIED",
       "recogitoType": "область",
       "recogitoComments": "Софера имеет похожее альтернативное название, но ее местоположение сильно отличается от источника OpenBible.",
       "recogitoLabel": "Софера",
@@ -43275,10 +43275,7 @@
         "rec2nKktyN4NTOf0G",
         "reczCPyNreHHw14iu"
       ],
-      "recogitoUri": "http://sws.geonames.org/284559",
-      "recogitoStatus": "UNVERIFIED",
-      "recogitoLabel": "Ат-Тайба",
-      "recogitoUID": "b07d3a89-0a0b-4abe-8816-2f204690b7a9",
+      "recogitoStatus": "NOT_IDENTIFIABLE",
       "eastons": [
         "recoJyEzlP1SnACNH"
       ],
@@ -43287,8 +43284,6 @@
       "esvName": "Офра",
       "openBibleLat": "32.6086827",
       "openBibleLong": "35.28826433",
-      "recogitoLat": "31.95388",
-      "recogitoLon": "35.2998",
       "alphaGroup": "О",
       "slug": "ophrah_914",
       "ambiguous": true,
@@ -43623,7 +43618,7 @@
         "recC5fMibyZ8g6Pbu"
       ],
       "recogitoUri": "http://dare.ht.lu.se/places/23395",
-      "recogitoStatus": "VERIFIED",
+      "recogitoStatus": "UNVERIFIED",
       "recogitoType": "поселение",
       "recogitoLabel": "Фаран|Фаран, Фейран",
       "recogitoUID": "405d01be-d66e-49cb-b956-eb87f0ce2f31",
@@ -43647,7 +43642,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/aa6b19b",
       "sourceLat": "30.303218",
-      "sourceLon": "34.776667"
+      "sourceLon": "34.776667",
+      "featureType": "Регион",
+      "featureSubType": "Дикая местность"
     }
   },
   {
@@ -44960,7 +44957,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a493f37",
       "sourceLat": "31.777444",
-      "sourceLon": "35.234935"
+      "sourceLon": "35.234935",
+      "featureType": "Ориентир",
+      "featureSubType": "Притвор"
     }
   },
   {
@@ -45040,7 +45039,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/afd9259",
       "sourceLat": "31.7650313",
-      "sourceLon": "35.71856576"
+      "sourceLon": "35.71856576",
+      "featureType": "Гора"
     }
   },
   {
@@ -45209,7 +45209,8 @@
       "sourceLat": "31.778444",
       "sourceLon": "35.229750",
       "canonicalLat": "31.778444",
-      "canonicalLon": "35.229750"
+      "canonicalLon": "35.229750",
+      "featureType": "Ориентир"
     }
   },
   {
@@ -45246,7 +45247,8 @@
       "sourceLat": "31.778444",
       "sourceLon": "35.229750",
       "canonicalLat": "31.778444",
-      "canonicalLon": "35.229750"
+      "canonicalLon": "35.229750",
+      "featureType": "Ориентир"
     }
   },
   {
@@ -45277,7 +45279,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/aca767b",
       "sourceLat": "31.840180",
-      "sourceLon": "35.673680"
+      "sourceLon": "35.673680",
+      "featureType": "Регион",
+      "featureSubType": "Равнина"
     }
   },
   {
@@ -45313,7 +45317,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a0c71dc",
       "sourceLat": "34.006944",
-      "sourceLon": "36.203889"
+      "sourceLon": "36.203889",
+      "featureType": "Долина"
     }
   },
   {
@@ -45834,7 +45839,8 @@
       "sourceLat": "30.800762",
       "sourceLon": "31.834774",
       "canonicalLat": "30.800762",
-      "canonicalLon": "31.834774"
+      "canonicalLon": "31.834774",
+      "featureType": "Город"
     }
   },
   {
@@ -47184,7 +47190,8 @@
       "sourceLat": "31.756332",
       "sourceLon": "35.223059",
       "canonicalLat": "31.756332",
-      "canonicalLon": "35.223059"
+      "canonicalLon": "35.223059",
+      "featureType": "Регион"
     }
   },
   {
@@ -48109,7 +48116,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/adea7b0",
       "sourceLat": "31.450000",
-      "sourceLon": "35.383333"
+      "sourceLon": "35.383333",
+      "featureType": "Ориентир",
+      "featureSubType": "Скалы"
     }
   },
   {
@@ -49593,7 +49602,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a5ab519",
       "sourceLat": "31.777444",
-      "sourceLon": "35.234935"
+      "sourceLon": "35.234935",
+      "featureType": "Регион",
+      "featureSubType": "Часть города"
     }
   },
   {
@@ -51798,7 +51809,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/acdbce0",
       "sourceLat": "30.493333",
-      "sourceLon": "32.956667"
+      "sourceLon": "32.956667",
+      "featureType": "Регион",
+      "featureSubType": "Дикая местность"
     }
   },
   {
@@ -52476,7 +52489,8 @@
       "sourceLat": "31.778444",
       "sourceLon": "35.229750",
       "canonicalLat": "31.778444",
-      "canonicalLon": "35.229750"
+      "canonicalLon": "35.229750",
+      "featureType": "Ориентир"
     }
   },
   {
@@ -53034,7 +53048,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/af725bb",
       "sourceLat": "28.75",
-      "sourceLon": "34.75"
+      "sourceLon": "34.75",
+      "featureType": "Водный объект",
+      "featureSubType": "Море"
     }
   },
   {
@@ -53071,7 +53087,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a88bcb2",
       "sourceLat": "31.665609",
-      "sourceLon": "35.81749"
+      "sourceLon": "35.81749",
+      "featureType": "Водный объект",
+      "featureSubType": "Море"
     }
   },
   {
@@ -53226,7 +53244,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a27b472",
       "sourceLat": "32.217760",
-      "sourceLon": "35.288970"
+      "sourceLon": "35.288970",
+      "featureType": "Город"
     }
   },
   {
@@ -53950,7 +53969,8 @@
       "sourceLat": "30.808700",
       "sourceLon": "35.245900",
       "canonicalLat": "34.55404917",
-      "canonicalLon": "38.26590497"
+      "canonicalLon": "38.26590497",
+      "featureType": "Город"
     }
   },
   {
@@ -54307,7 +54327,8 @@
       "pleiadesLon": "35.215353",
       "openBibleUri": "https://www.openbible.info/geo/ancient/a2e3aa0",
       "sourceLat": "31.636092",
-      "sourceLon": "35.215353"
+      "sourceLon": "35.215353",
+      "featureType": "Город"
     }
   },
   {
@@ -54776,7 +54797,9 @@
         "recZp5sCv0q1NTRas"
       ],
       "sourceLat": "31.777444",
-      "sourceLon": "35.234935"
+      "sourceLon": "35.234935",
+      "featureType": "Город",
+      "featureSubType": "Пророческое название"
     }
   },
   {
@@ -54915,7 +54938,9 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a5e2c12",
       "sourceLat": "31.777444",
-      "sourceLon": "35.234935"
+      "sourceLon": "35.234935",
+      "featureType": "Ориентир",
+      "featureSubType": "Притвор"
     }
   },
   {
@@ -55047,7 +55072,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/a7cdf52",
       "sourceLat": "34.363889",
-      "sourceLon": "36.415556"
+      "sourceLon": "36.415556",
+      "featureType": "Город"
     }
   },
   {
@@ -55487,7 +55513,8 @@
       ],
       "openBibleUri": "https://www.openbible.info/geo/ancient/aaff3e1",
       "sourceLat": "32.561735",
-      "sourceLon": "36.240494"
+      "sourceLon": "36.240494",
+      "featureType": "Регион"
     }
   },
   {
@@ -58226,7 +58253,8 @@
       "pleiadesLon": "35.294952",
       "openBibleUri": "https://www.openbible.info/geo/ancient/a6fa2d3",
       "sourceLat": "33.463062",
-      "sourceLon": "35.294952"
+      "sourceLon": "35.294952",
+      "featureType": "Город"
     }
   },
   {
@@ -59114,7 +59142,9 @@
       "sourceLat": "30.971000",
       "sourceLon": "35.325000",
       "canonicalLat": "30.971",
-      "canonicalLon": "35.325"
+      "canonicalLon": "35.325",
+      "featureType": "Регион",
+      "featureSubType": "Дикая местность"
     }
   },
   {
