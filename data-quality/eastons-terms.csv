@@ -672,7 +672,7 @@ Hadad,Гадад
 Hadadezer,Хададезер
 Hadad-rimmon,Гададриммон
 Hadar,Хадар
-Hadarezer,Хададезер
+Hadarezer,Хадарезер
 Hadashah,Хадаша
 Hadassah,Гадасса
 Hadid,Хадид
@@ -760,7 +760,7 @@ Heldai,Хелдай
 Heleb,Хелев
 Heled,Хелед
 Helek,Хелек
-Helem,Хелем
+Helem,Гелем
 Heleph,Хелеф
 Helez,Хелез
 Heli,Хелий
@@ -2730,8 +2730,8 @@ Gate,Ворота
 Gaulanitis,Гавланитида
 Gebalites,Гевалиты
 Gederathite,Гедерафит
-Gehenna,Геенна
-Generation,Поколение
+Gehenna,Геенна (ад)
+Generation,"Поколение, род и происхождение"
 Gentiles,Язычники
 Gerah,Гера
 Gergesa,Гергеса
@@ -2739,16 +2739,16 @@ Gerizim,Геризим
 Geshurites,Гешуриты
 Ghost,Дух
 Giants,Исполины
-Gibeah-haaraloth,Гива-гааралоф
+Gibeah-haaraloth,Холм крайних плотей
 Gibeah of Judah,Гива Иуды
-Gibeah of Phinehas,Гива Финееса
-Gier eagle,Стервятник
+Gibeah of Phinehas,Холм Финееса
+Gier eagle,Грифовый орел
 Gift,Дар
 "Gifts, spiritual",Духовные дары
 "Gilead, Balm of",Бальзам Гилеада
-Gin,Силок
+Gin,Западня
 Girdle,Пояс
-Gittah-hepher,Гитта-хефер
+Gittah-hepher,Гиттах-хефер
 Gittite,Гиттит
 Gittith,Гиттиф
 Gizonite,Гизонит
@@ -2766,10 +2766,10 @@ Goath,Гоаф
 Goblet,Кубок
 Godhead,Божество
 Godliness,Благочестие
-Goel,Искупитель
+Goel,Искупитель и родственник
 Gold,Золото
 Golden calf,Золотой телец
-Goldsmith,Золотых дел мастер
+Goldsmith,Златарь
 Goodly trees,Красивые деревья
 Goodness,Благость
 Goodness of God,Благость Бога
@@ -2789,9 +2789,9 @@ Grass,Трава
 Grasshopper,Кузнечик
 Grate,Решетка
 Grave,Могила
-Graven image,Резное изображение
+Graven image,Резной образ
 Graving,Резьба
-Greaves,Поножи
+Greaves,Наколенники
 Grecians,Эллинисты
 Greek,Грек
 Greyhound,Борзая
@@ -2800,18 +2800,18 @@ Grizzled,Пегий
 Grove,Роща
 Guard,Стража
 Guest-chamber,Гостевая комната
-Gutter,Желоб
+Gutter,Водосток
 "Habakkuk, Prophecies of",Пророчества Аввакума
 Habergeon,Кольчуга
 Habitation,Обитель
 Hadattah,Хадатта
 Hades,Ад
-Haemorrhoids,Опухоли
+Haemorrhoids,Геморроидальные шишки
 Haft,Рукоять
-Hagarene,Агарянин
-"Haggai, Book of",Аггей
+Hagarene,"Хаггери, хагериты и агаряне"
+"Haggai, Book of",Книга Аггея
 Hagiographa,Писания
-Hail!,Приветствие
+Hail!,Привет!
 Hail,Град
 Hair,Волосы
 Halak,Халак
@@ -2823,33 +2823,33 @@ Halt,Хромать
 Hammer,Молот
 Hamon,Хамон
 Hamon-gog,Хамон-гог
-Hananeel,Хананеил
+Hananeel,Хананиил
 Hand,Рука
 Handbreadth,Ладонь
 Handkerchief,Платок
 Handmaid,Служанка
-Handwriting,Рукописание
-Hanging,Повешение
+Handwriting,Рукопись
+Hanging,Повешение и занавесы
 Hare,Заяц
-Hareth,Хареф
+Hareth,Харет
 Harlot,Блудница
-Harness,Вооружение
+Harness,Упряжь и вооружение
 Harodite,Хародит
-Harosheth of the Gentiles,Харошеф язычников
+Harosheth of the Gentiles,Харошеф языческий
 Harp,Арфа
 Harrow,Борона
 Hart,Олень
 Haruphite,Харуфит
 Harvest,Жатва
-Hat,Шляпа
+Hat,Головной убор
 Hatred,Ненависть
 Haven,Гавань
 Havoth-jair,Хавоф-иаир
 Hawk,Ястреб
 Hay,Сено
 Hazar-hatticon,Хацар-хаттикон
-Hazel,Орешник
-Hazerim,Хацерим
+Hazel,Лещина
+Hazerim,Хазерим
 Hazezon-tamar,Хацецон-тамар
 Head-bands,Головные повязки
 Head-dress,Головной убор
@@ -2860,7 +2860,7 @@ He-ass,Осел
 Heath,Вереск
 Heathen,Язычники
 Heaven,Небо
-Heave offering,Возношение
+Heave offering,Приношение возношения
 Hebrew,Еврей
 Hebrew language,Еврейский язык
 Hebrew of the Hebrews,Еврей из евреев
@@ -2871,14 +2871,14 @@ Heir,Наследник
 Hell,Ад
 Helmet,Шлем
 Help-meet,Подходящий помощник
-Helps,Вспоможения
+Helps,Помощи
 Hem,Край одежды
 Hemlock,Болиголов
 Herb,Трава
 Herd,Стадо
 Herdsman,Пастух
 Heresy,Ересь
-"Hermonites, the",Жители Ермона
+"Hermonites, the",Ермониты
 Herod Archelaus,Ирод Архелай
 Herod Arippa II.,Ирод Агриппа II
 Herodians,Иродиане
@@ -2896,16 +2896,16 @@ Hinge,Петля
 Hinnom,Гинном
 Hireling,Наемник
 Hiss,Шипеть
-Hittites,Хеттиты
+Hittites,Хиттиты
 Hivites,Хивиты
-Hold,Укрепление
+Hold,Твердыня
 Holiness,Святость
-Holy of holies,Святое святых
+Holy of holies,Святейшее из всего
 Homer,Хомер
 Honey,Мед
 Hood,Капюшон
 Hoof,Копыто
-Hook,Крючок
+Hook,Крюк и крючок
 Hope,Надежда
 Hophra,Хофра
 Hor,Хор
