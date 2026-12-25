@@ -1,8 +1,9 @@
 """Экспорт базы Theographic из Airtable в json/ и CSV/.
 
 Использование (из корня репозитория):
-    AIRTABLE_TOKEN=pat... python3 etl/export_airtable.py
-    AIRTABLE_TOKEN=pat... python3 etl/export_airtable.py --out /tmp/export   # другой каталог
+    AIRTABLE_TOKEN=pat... python3 etl/export_airtable.py --out /tmp/export
+
+Исходная английская выгрузка должна оставаться вне рабочего дерева русского форка.
 
 Токену нужны права data.records:read и schema.bases:read для базы.
 
@@ -53,9 +54,20 @@ CSV_NAMES = {
 LINK_TYPES = {'multipleRecordLinks'}
 LIST_TYPES = {'multipleLookupValues', 'rollup'}
 
-TOKEN = os.environ.get('AIRTABLE_TOKEN') or sys.exit('Укажите AIRTABLE_TOKEN.')
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else ROOT
+if len(sys.argv) != 3 or sys.argv[1] != '--out':
+    sys.exit('Укажите --out и отдельный каталог вне репозитория.')
+OUT = os.path.realpath(sys.argv[2])
+if os.path.commonpath([os.path.realpath(ROOT), OUT]) == os.path.realpath(ROOT):
+    sys.exit('Запись исходной базы в рабочее дерево русского форка запрещена.')
+# Reject nested symlinks to prevent an explicit outside path from writing into the checkout.
+for directory in ('CSV', 'json'):
+    target = os.path.join(OUT, directory)
+    if os.path.islink(target) or os.path.commonpath([os.path.realpath(ROOT), os.path.realpath(target)]) == os.path.realpath(ROOT):
+        sys.exit('Каталог выгрузки не должен ссылаться на рабочее дерево русского форка.')
+if os.path.exists(OUT) and (not os.path.isdir(OUT) or os.listdir(OUT)):
+    sys.exit('Каталог выгрузки должен быть новым или пустым.')
+TOKEN = os.environ.get('AIRTABLE_TOKEN') or sys.exit('Укажите AIRTABLE_TOKEN.')
 
 
 def get(path, params=None):
