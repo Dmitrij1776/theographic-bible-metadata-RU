@@ -257564,9 +257564,10 @@
             "peopleCount": 0,
             "places": [
                 "rec5dSSsOutWlH2fW",
-                "recFcRV7goLrcQm17"
+                "recFcRV7goLrcQm17",
+                "recUlW6Qk0RBmMe07"
             ],
-            "placesCount": 2,
+            "placesCount": 3,
             "richText": "",
             "verseID": "11007046",
             "modified": "2026-10-23T04:49:12.000Z",
@@ -528882,10 +528883,7 @@
                 "reccZB8SVU5bEMcgo"
             ],
             "peopleCount": 1,
-            "places": [
-                "rec3SLjiyY0ddRB03"
-            ],
-            "placesCount": 1,
+            "placesCount": 0,
             "yearNum": -697,
             "richText": "",
             "verseID": "23060022",

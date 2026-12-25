@@ -35405,11 +35405,10 @@
       "displayTitle": "Город ГОСПОДА",
       "latitude": "31.777189",
       "longitude": "35.234978",
-      "verseCount": 2,
+      "verseCount": 1,
       "placeID": 303,
       "verses": [
-        "recisE28EE6ug6FF8",
-        "rec7zmyRiiy4e9vgH"
+        "recisE28EE6ug6FF8"
       ],
       "recogitoStatus": "NOT_IDENTIFIABLE",
       "modified": "2026-11-14T17:43:08.000Z",
@@ -58676,11 +58675,12 @@
       "latitude": "32.267821",
       "longitude": "35.576613",
       "comment": "теперь Телль-эс-Саидия; по Харперу",
-      "verseCount": 2,
+      "verseCount": 3,
       "placeID": 1243,
       "verses": [
         "recc4IMPVLCxstXxE",
-        "recxGR1Z6QoRST7u1"
+        "recxGR1Z6QoRST7u1",
+        "recM64z1Ics4LWMCZ"
       ],
       "recogitoStatus": "UNVERIFIED",
       "recogitoUID": "67268d34-bc72-44f2-939c-fe80c356047a",
