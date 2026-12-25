@@ -1,0 +1,24 @@
+name: Apply verified additional place links
+on:
+  push:
+    branches: [master]
+    paths:
+      - etl/fix_place_index.py
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: master
+      - run: |
+          python3 etl/fix_place_index.py
+          python3 etl/verify_ru.py --public --materialized
+          git add CSV/Verses.csv CSV/Places.csv CSV/WordIndex.csv json/verses.json json/places.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Correct two verified geographic verse links"
+          git push origin HEAD:master

@@ -180,6 +180,29 @@ def check_overrides(materialized=False):
                     assert int(word[column]) != old, ("устаревшая ссылка в индексе", word["VerseID"], column)
     print("Подтвержденных исправлений ссылок", len(rules))
 
+def check_place_index():
+    """Подтвержденные связи с точной проверкой позиции в публичном индексе."""
+    from bki_link_overrides import split
+    with (ROOT / "CSV/Verses.csv").open(encoding="utf-8-sig", newline="") as stream:
+        verses = {r["osisRef"]: r for r in csv.DictReader(stream)}
+    with (ROOT / "CSV/Places.csv").open(encoding="utf-8-sig", newline="") as stream:
+        places = {r["slug"]: r for r in csv.DictReader(stream)}
+    for ref, slug, present in (("1Kgs.7.46", "zarethan_1243", True),
+                               ("Isa.60.22", "lord_303", False),
+                               ("Isa.60.14", "lord_303", True)):
+        assert (slug in split(verses[ref]["places"])) == present
+        assert (ref in split(places[slug]["verses"])) == present
+    found = False
+    with (ROOT / "CSV/WordIndex.csv").open(encoding="utf-8-sig", newline="") as stream:
+        for word in csv.DictReader(stream):
+            if word["WordID"] == "193891":
+                assert (word["VerseID"], word["VersePos"], word["PlaceID"]) == ("8981","12","1243")
+                found = True
+            if word["VerseID"] == "18844":
+                assert word["PlaceID"] != "303"
+    assert found
+    print("Две дополнительные географические ссылки и позиция слова подтверждены.")
+
 
 def check_family():
     """Проверить идентификаторы, обратные семейные связи и отсутствие циклов."""
@@ -298,6 +321,7 @@ if __name__ == "__main__":
     else:
         check_public()
         check_overrides(args.materialized)
+        check_place_index()
         check_family()
         check_place_types()
         check_place_relationships()
