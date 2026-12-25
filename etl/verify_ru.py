@@ -324,6 +324,8 @@ if __name__ == "__main__":
         check_place_index()
         from linked_counts import process
         process()
+        from check_graph_links import check
+        check()
         check_family()
         check_place_types()
         check_place_relationships()
