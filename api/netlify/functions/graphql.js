@@ -66,6 +66,10 @@ const typeDefs = gql`
     verseCount: IntFilter
     "идентификатор для URL, например, \\"gen\\", \\"rev\\""
     slug: StringFilter
+    "Число уникальных связанных ID людей"
+    linkedPeopleCount: IntFilter
+    "Число уникальных связанных ID мест"
+    linkedPlacesCount: IntFilter
   }
 
   """
@@ -74,7 +78,7 @@ const typeDefs = gql`
   Примеры:
   — Все главы книги Генезис: { osisRef: { contains: "Gen" } }
   — Глава 1 любой книги: { chapterNum: { eq: 1 } }
-  — Главы с большим количеством людей: { peopleCount: { gte: 50 } }
+  — Главы с большим количеством связанных людей: { linkedPeopleCount: { gte: 50 } }
   """
   input ChapterFilter {
     "Фильтр по записи ID"
@@ -85,12 +89,16 @@ const typeDefs = gql`
     slug: StringFilter
     "Номер главы в книге"
     chapterNum: IntFilter
-    "Количество отдельных людей, упомянутых в этой главе"
+    "Исходный счетчик людей Theographic; не число уникальных связанных ID"
     peopleCount: IntFilter
-    "Количество отдельных мест, упомянутых в этой главе"
+    "Исходный счетчик мест Theographic; не число уникальных связанных ID"
     placesCount: IntFilter
     "Число авторов, приписываемых этой главе"
     writerCount: IntFilter
+    "Число уникальных связанных ID людей"
+    linkedPeopleCount: IntFilter
+    "Число уникальных связанных ID мест"
+    linkedPlacesCount: IntFilter
   }
 
   """
@@ -294,10 +302,14 @@ const typeDefs = gql`
     testament: String
     "идентификатор для URL, например, \\"gen\\", \\"matt\\""
     slug: String
-    "Количество отдельных людей, упомянутых в этой книге"
+    "Исходный счетчик людей Theographic; не число уникальных связанных ID"
     peopleCount: Int
-    "Количество отдельных мест, упомянутых в этой книге"
+    "Исходный счетчик мест Theographic; не число уникальных связанных ID"
     placeCount: Int
+    "Число уникальных ID людей, связанных со стихами"
+    linkedPeopleCount: Int!
+    "Число уникальных ID мест, связанных со стихами"
+    linkedPlacesCount: Int!
   }
 
   """
@@ -318,14 +330,18 @@ const typeDefs = gql`
     verses: [Verse]
     "идентификатор для URL, например, \\"gen_1\\""
     slug: String
-    "Количество отдельных людей, упомянутых в этой главе"
+    "Исходный счетчик людей Theographic; не число уникальных связанных ID"
     peopleCount: Int
-    "Количество отдельных мест, упомянутых в этой главе"
+    "Исходный счетчик мест Theographic; не число уникальных связанных ID"
     placesCount: Int
     "Временная метка последнего изменения"
     modified: String
     "Число авторов, приписываемых этой главе"
     writerCount: Int
+    "Число уникальных ID людей, связанных со стихами"
+    linkedPeopleCount: Int!
+    "Число уникальных ID мест, связанных со стихами"
+    linkedPlacesCount: Int!
   }
 
   """
@@ -1093,6 +1109,8 @@ const bookFields = {
   chapterCount: r => r.fields.chapterCount,
   verseCount:   r => r.fields.verseCount,
   slug:         r => r.fields.slug,
+  linkedPeopleCount: r => r.fields.linkedPeopleCount,
+  linkedPlacesCount: r => r.fields.linkedPlacesCount,
 };
 
 const chapterFields = {
@@ -1103,6 +1121,8 @@ const chapterFields = {
   peopleCount:  r => r.fields.peopleCount,
   placesCount:  r => r.fields.placesCount,
   writerCount:  r => r.fields['writer count'],
+  linkedPeopleCount: r => r.fields.linkedPeopleCount,
+  linkedPlacesCount: r => r.fields.linkedPlacesCount,
 };
 
 const verseFields = {
@@ -1227,6 +1247,8 @@ const resolvers = {
     slug:        (book) => book.fields.slug,
     peopleCount: (book) => book.fields.peopleCount,
     placeCount:  (book) => book.fields.placeCount,
+    linkedPeopleCount: (book) => book.fields.linkedPeopleCount,
+    linkedPlacesCount: (book) => book.fields.linkedPlacesCount,
   },
 
   Chapter: {
@@ -1240,6 +1262,8 @@ const resolvers = {
     placesCount: (chapter) => chapter.fields.placesCount,
     modified:    (chapter) => chapter.fields.modified,
     writerCount: (chapter) => chapter.fields['writer count'],
+    linkedPeopleCount: (chapter) => chapter.fields.linkedPeopleCount,
+    linkedPlacesCount: (chapter) => chapter.fields.linkedPlacesCount,
   },
 
   Verse: {

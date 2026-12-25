@@ -1604,7 +1604,9 @@
             "writers": [
                 "moses_2108"
             ],
-            "fullName": "Первая книга Моисея. Генезис"
+            "fullName": "Первая книга Моисея. Генезис",
+            "linkedPeopleCount": 351,
+            "linkedPlacesCount": 119
         }
     },
     {
@@ -2882,7 +2884,9 @@
             "writers": [
                 "moses_2108"
             ],
-            "fullName": "Вторая книга Моисея. Исход"
+            "fullName": "Вторая книга Моисея. Исход",
+            "linkedPeopleCount": 83,
+            "linkedPlacesCount": 34
         }
     },
     {
@@ -3793,7 +3797,9 @@
             "writers": [
                 "moses_2108"
             ],
-            "fullName": "Третья книга Моисея. Левит"
+            "fullName": "Третья книга Моисея. Левит",
+            "linkedPeopleCount": 18,
+            "linkedPlacesCount": 6
         }
     },
     {
@@ -5142,7 +5148,9 @@
             "writers": [
                 "moses_2108"
             ],
-            "fullName": "Четвертая книга Моисея. Числа"
+            "fullName": "Четвертая книга Моисея. Числа",
+            "linkedPeopleCount": 219,
+            "linkedPlacesCount": 139
         }
     },
     {
@@ -6160,7 +6168,9 @@
             "writers": [
                 "moses_2108"
             ],
-            "fullName": "Пятая книга Моисея. Второзаконие"
+            "fullName": "Пятая книга Моисея. Второзаконие",
+            "linkedPeopleCount": 45,
+            "linkedPlacesCount": 93
         }
     },
     {
@@ -6867,7 +6877,9 @@
             "writers": [
                 "joshua_1727"
             ],
-            "fullName": "Книга Иошуа"
+            "fullName": "Книга Иошуа",
+            "linkedPeopleCount": 87,
+            "linkedPlacesCount": 431
         }
     },
     {
@@ -7531,7 +7543,9 @@
             "writers": [
                 "samuel_2469"
             ],
-            "fullName": "Книга Судей"
+            "fullName": "Книга Судей",
+            "linkedPeopleCount": 91,
+            "linkedPlacesCount": 141
         }
     },
     {
@@ -7645,7 +7659,9 @@
             "writers": [
                 "samuel_2469"
             ],
-            "fullName": "Книга Руфи"
+            "fullName": "Книга Руфи",
+            "linkedPeopleCount": 22,
+            "linkedPlacesCount": 3
         }
     },
     {
@@ -8513,7 +8529,9 @@
                 "gad_1263",
                 "nathan_2153"
             ],
-            "fullName": "Первая книга Самуила. (1-я книга царей)"
+            "fullName": "Первая книга Самуила. (1-я книга царей)",
+            "linkedPeopleCount": 82,
+            "linkedPlacesCount": 99
         }
     },
     {
@@ -9259,7 +9277,9 @@
                 "gad_1263",
                 "nathan_2153"
             ],
-            "fullName": "Вторая книга Самуила. (2-я книга царей)"
+            "fullName": "Вторая книга Самуила. (2-я книга царей)",
+            "linkedPeopleCount": 168,
+            "linkedPlacesCount": 88
         }
     },
     {
@@ -10122,7 +10142,9 @@
             "writers": [
                 "jeremiah_853"
             ],
-            "fullName": "Первая книга Царей (3-я книга царей)"
+            "fullName": "Первая книга Царей (3-я книга царей)",
+            "linkedPeopleCount": 165,
+            "linkedPlacesCount": 100
         }
     },
     {
@@ -10891,7 +10913,9 @@
             "writers": [
                 "jeremiah_853"
             ],
-            "fullName": "Вторая книга Царей (4-я книга царей)"
+            "fullName": "Вторая книга Царей (4-я книга царей)",
+            "linkedPeopleCount": 159,
+            "linkedPlacesCount": 101
         }
     },
     {
@@ -11887,7 +11911,9 @@
             "writers": [
                 "ezra_1245"
             ],
-            "fullName": "Первая книга Хроник"
+            "fullName": "Первая книга Хроник",
+            "linkedPeopleCount": 1327,
+            "linkedPlacesCount": 173
         }
     },
     {
@@ -12770,7 +12796,9 @@
             "writers": [
                 "ezra_1245"
             ],
-            "fullName": "Вторая книга Хроник"
+            "fullName": "Вторая книга Хроник",
+            "linkedPeopleCount": 266,
+            "linkedPlacesCount": 110
         }
     },
     {
@@ -13085,7 +13113,9 @@
             "writers": [
                 "ezra_1245"
             ],
-            "fullName": "Езра"
+            "fullName": "Езра",
+            "linkedPeopleCount": 328,
+            "linkedPlacesCount": 37
         }
     },
     {
@@ -13529,7 +13559,9 @@
             "writers": [
                 "nehemiah_2172"
             ],
-            "fullName": "Книга Неемии"
+            "fullName": "Книга Неемии",
+            "linkedPeopleCount": 458,
+            "linkedPlacesCount": 90
         }
     },
     {
@@ -13731,7 +13763,9 @@
             "writers": [
                 "mordecai_2107"
             ],
-            "fullName": "Книга Есфири"
+            "fullName": "Книга Есфири",
+            "linkedPeopleCount": 43,
+            "linkedPlacesCount": 7
         }
     },
     {
@@ -14868,7 +14902,9 @@
             "writers": [
                 "moses_2108"
             ],
-            "fullName": "Книга Иова"
+            "fullName": "Книга Иова",
+            "linkedPeopleCount": 14,
+            "linkedPlacesCount": 6
         }
     },
     {
@@ -17509,7 +17545,9 @@
                 "ethan_1222",
                 "moses_2108"
             ],
-            "fullName": "Книга Псалмов"
+            "fullName": "Книга Псалмов",
+            "linkedPeopleCount": 42,
+            "linkedPlacesCount": 47
         }
     },
     {
@@ -18482,7 +18520,9 @@
                 "agur_112",
                 "lemuel_1817"
             ],
-            "fullName": "Притчи"
+            "fullName": "Притчи",
+            "linkedPeopleCount": 10,
+            "linkedPlacesCount": 0
         }
     },
     {
@@ -18741,7 +18781,9 @@
             "writers": [
                 "solomon_2762"
             ],
-            "fullName": "Екклесиаст"
+            "fullName": "Екклесиаст",
+            "linkedPeopleCount": 2,
+            "linkedPlacesCount": 1
         }
     },
     {
@@ -18891,7 +18933,9 @@
             "writers": [
                 "solomon_2762"
             ],
-            "fullName": "Песнь Соломона"
+            "fullName": "Песнь Соломона",
+            "linkedPeopleCount": 4,
+            "linkedPlacesCount": 16
         }
     },
     {
@@ -20274,7 +20318,9 @@
             "writers": [
                 "isaiah_617"
             ],
-            "fullName": "Книга пророка Исаии"
+            "fullName": "Книга пророка Исаии",
+            "linkedPeopleCount": 60,
+            "linkedPlacesCount": 123
         }
     },
     {
@@ -21715,7 +21761,9 @@
             "writers": [
                 "jeremiah_853"
             ],
-            "fullName": "Книга пророка Иеремии"
+            "fullName": "Книга пророка Иеремии",
+            "linkedPeopleCount": 137,
+            "linkedPlacesCount": 129
         }
     },
     {
@@ -21899,7 +21947,9 @@
             "writers": [
                 "jeremiah_853"
             ],
-            "fullName": "Плач Иеремии"
+            "fullName": "Плач Иеремии",
+            "linkedPeopleCount": 3,
+            "linkedPlacesCount": 7
         }
     },
     {
@@ -23245,7 +23295,9 @@
             "writers": [
                 "ezekiel_1237"
             ],
-            "fullName": "Книга пророка Иезекииля"
+            "fullName": "Книга пророка Иезекииля",
+            "linkedPeopleCount": 50,
+            "linkedPlacesCount": 104
         }
     },
     {
@@ -23639,7 +23691,9 @@
             "writers": [
                 "daniel_975"
             ],
-            "fullName": "Книга Даниила"
+            "fullName": "Книга Даниила",
+            "linkedPeopleCount": 22,
+            "linkedPlacesCount": 16
         }
     },
     {
@@ -23875,7 +23929,9 @@
             "writers": [
                 "hosea_1555"
             ],
-            "fullName": "Осия"
+            "fullName": "Осия",
+            "linkedPeopleCount": 22,
+            "linkedPlacesCount": 22
         }
     },
     {
@@ -23976,7 +24032,9 @@
             "writers": [
                 "joel_1660"
             ],
-            "fullName": "Иоиль"
+            "fullName": "Иоиль",
+            "linkedPeopleCount": 6,
+            "linkedPlacesCount": 10
         }
     },
     {
@@ -24156,7 +24214,9 @@
             "writers": [
                 "amos_238"
             ],
-            "fullName": "Амос"
+            "fullName": "Амос",
+            "linkedPeopleCount": 16,
+            "linkedPlacesCount": 36
         }
     },
     {
@@ -24203,7 +24263,9 @@
             "writers": [
                 "obadiah_2226"
             ],
-            "fullName": "Овадия"
+            "fullName": "Овадия",
+            "linkedPeopleCount": 7,
+            "linkedPlacesCount": 11
         }
     },
     {
@@ -24280,7 +24342,9 @@
             "writers": [
                 "jonah_1689"
             ],
-            "fullName": "Иона"
+            "fullName": "Иона",
+            "linkedPeopleCount": 3,
+            "linkedPlacesCount": 3
         }
     },
     {
@@ -24417,7 +24481,9 @@
             "writers": [
                 "micah_2053"
             ],
-            "fullName": "Михей"
+            "fullName": "Михей",
+            "linkedPeopleCount": 18,
+            "linkedPlacesCount": 27
         }
     },
     {
@@ -24492,7 +24558,9 @@
             "writers": [
                 "nahum_2145"
             ],
-            "fullName": "Наум"
+            "fullName": "Наум",
+            "linkedPeopleCount": 3,
+            "linkedPlacesCount": 11
         }
     },
     {
@@ -24576,7 +24644,9 @@
             "writers": [
                 "habakkuk_1334"
             ],
-            "fullName": "Аввакум"
+            "fullName": "Аввакум",
+            "linkedPeopleCount": 3,
+            "linkedPlacesCount": 5
         }
     },
     {
@@ -24657,7 +24727,9 @@
             "writers": [
                 "zephaniah_3040"
             ],
-            "fullName": "Зефания"
+            "fullName": "Зефания",
+            "linkedPeopleCount": 12,
+            "linkedPlacesCount": 15
         }
     },
     {
@@ -24722,7 +24794,9 @@
             "writers": [
                 "haggai_1349"
             ],
-            "fullName": "Аггей"
+            "fullName": "Аггей",
+            "linkedPeopleCount": 7,
+            "linkedPlacesCount": 1
         }
     },
     {
@@ -24972,7 +25046,9 @@
             "writers": [
                 "zechariah_3016"
             ],
-            "fullName": "Захария"
+            "fullName": "Захария",
+            "linkedPeopleCount": 25,
+            "linkedPlacesCount": 33
         }
     },
     {
@@ -25056,7 +25132,9 @@
             "writers": [
                 "malachi_1899"
             ],
-            "fullName": "Малахия"
+            "fullName": "Малахия",
+            "linkedPeopleCount": 8,
+            "linkedPlacesCount": 3
         }
     },
     {
@@ -26182,7 +26260,9 @@
             "writers": [
                 "matthew_1971"
             ],
-            "fullName": "Евангелие согласно Св. Матфею"
+            "fullName": "Евангелие согласно Св. Матфею",
+            "linkedPeopleCount": 99,
+            "linkedPlacesCount": 37
         }
     },
     {
@@ -26903,7 +26983,9 @@
             "writers": [
                 "mark_1679"
             ],
-            "fullName": "Евангелие согласно Св. Марку"
+            "fullName": "Евангелие согласно Св. Марку",
+            "linkedPeopleCount": 53,
+            "linkedPlacesCount": 25
         }
     },
     {
@@ -28105,7 +28187,9 @@
             "writers": [
                 "luke_1836"
             ],
-            "fullName": "Евангелие согласно Св. Луке"
+            "fullName": "Евангелие согласно Св. Луке",
+            "linkedPeopleCount": 145,
+            "linkedPlacesCount": 31
         }
     },
     {
@@ -29030,7 +29114,9 @@
             "writers": [
                 "john_1677"
             ],
-            "fullName": "Евангелие согласно Св. Иоанну"
+            "fullName": "Евангелие согласно Св. Иоанну",
+            "linkedPeopleCount": 39,
+            "linkedPlacesCount": 29
         }
     },
     {
@@ -30092,7 +30178,9 @@
             "writers": [
                 "luke_1836"
             ],
-            "fullName": "Деяния Апостолов"
+            "fullName": "Деяния Апостолов",
+            "linkedPeopleCount": 124,
+            "linkedPlacesCount": 101
         }
     },
     {
@@ -30571,7 +30659,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Послание к Римлянам"
+            "fullName": "Послание к Римлянам",
+            "linkedPeopleCount": 55,
+            "linkedPlacesCount": 12
         }
     },
     {
@@ -31054,7 +31144,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Первое послание к Коринфянам"
+            "fullName": "Первое послание к Коринфянам",
+            "linkedPeopleCount": 21,
+            "linkedPlacesCount": 7
         }
     },
     {
@@ -31354,7 +31446,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Второе послание к Коринфянам"
+            "fullName": "Второе послание к Коринфянам",
+            "linkedPeopleCount": 13,
+            "linkedPlacesCount": 7
         }
     },
     {
@@ -31539,7 +31633,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Послание к Галатам"
+            "fullName": "Послание к Галатам",
+            "linkedPeopleCount": 12,
+            "linkedPlacesCount": 9
         }
     },
     {
@@ -31730,7 +31826,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Послание к Эфесянам"
+            "fullName": "Послание к Эфесянам",
+            "linkedPeopleCount": 5,
+            "linkedPlacesCount": 1
         }
     },
     {
@@ -31868,7 +31966,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Послание к Филиппийцам"
+            "fullName": "Послание к Филиппийцам",
+            "linkedPeopleCount": 10,
+            "linkedPlacesCount": 3
         }
     },
     {
@@ -31997,7 +32097,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Послание к Колоссянам"
+            "fullName": "Послание к Колоссянам",
+            "linkedPeopleCount": 15,
+            "linkedPlacesCount": 3
         }
     },
     {
@@ -32121,7 +32223,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Первое послание к Фессалоникийцам"
+            "fullName": "Первое послание к Фессалоникийцам",
+            "linkedPeopleCount": 7,
+            "linkedPlacesCount": 5
         }
     },
     {
@@ -32201,7 +32305,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Второе послание к Фессалоникийцам"
+            "fullName": "Второе послание к Фессалоникийцам",
+            "linkedPeopleCount": 7,
+            "linkedPlacesCount": 0
         }
     },
     {
@@ -32347,7 +32453,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Первое послание к Тимофею"
+            "fullName": "Первое послание к Тимофею",
+            "linkedPeopleCount": 11,
+            "linkedPlacesCount": 2
         }
     },
     {
@@ -32464,7 +32572,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Второе послание к Тимофею"
+            "fullName": "Второе послание к Тимофею",
+            "linkedPeopleCount": 31,
+            "linkedPlacesCount": 12
         }
     },
     {
@@ -32540,7 +32650,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Послание к Титу"
+            "fullName": "Послание к Титу",
+            "linkedPeopleCount": 9,
+            "linkedPlacesCount": 2
         }
     },
     {
@@ -32596,7 +32708,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Послание к Филимону"
+            "fullName": "Послание к Филимону",
+            "linkedPeopleCount": 13,
+            "linkedPlacesCount": 0
         }
     },
     {
@@ -32939,7 +33053,9 @@
             "writers": [
                 "paul_2479"
             ],
-            "fullName": "Послание к Евреям"
+            "fullName": "Послание к Евреям",
+            "linkedPeopleCount": 28,
+            "linkedPlacesCount": 8
         }
     },
     {
@@ -33079,7 +33195,9 @@
             "writers": [
                 "james_719"
             ],
-            "fullName": "Послание Иакова"
+            "fullName": "Послание Иакова",
+            "linkedPeopleCount": 8,
+            "linkedPlacesCount": 0
         }
     },
     {
@@ -33216,7 +33334,9 @@
             "writers": [
                 "peter_2745"
             ],
-            "fullName": "Первое послание Петра"
+            "fullName": "Первое послание Петра",
+            "linkedPeopleCount": 9,
+            "linkedPlacesCount": 7
         }
     },
     {
@@ -33307,7 +33427,9 @@
             "writers": [
                 "peter_2745"
             ],
-            "fullName": "Второе послание Петра"
+            "fullName": "Второе послание Петра",
+            "linkedPeopleCount": 9,
+            "linkedPlacesCount": 2
         }
     },
     {
@@ -33442,7 +33564,9 @@
             "writers": [
                 "john_1677"
             ],
-            "fullName": "Первое послание Иоанна"
+            "fullName": "Первое послание Иоанна",
+            "linkedPeopleCount": 4,
+            "linkedPlacesCount": 0
         }
     },
     {
@@ -33481,7 +33605,9 @@
             "writers": [
                 "john_1677"
             ],
-            "fullName": "Второе послание Иоанна"
+            "fullName": "Второе послание Иоанна",
+            "linkedPeopleCount": 2,
+            "linkedPlacesCount": 0
         }
     },
     {
@@ -33521,7 +33647,9 @@
             "writers": [
                 "john_1677"
             ],
-            "fullName": "Третье послание Иоанна"
+            "fullName": "Третье послание Иоанна",
+            "linkedPeopleCount": 4,
+            "linkedPlacesCount": 0
         }
     },
     {
@@ -33572,7 +33700,9 @@
             "writers": [
                 "jude_1756"
             ],
-            "fullName": "Послание Иуды"
+            "fullName": "Послание Иуды",
+            "linkedPeopleCount": 12,
+            "linkedPlacesCount": 3
         }
     },
     {
@@ -34023,7 +34153,9 @@
             "writers": [
                 "john_1677"
             ],
-            "fullName": "Откровение"
+            "fullName": "Откровение",
+            "linkedPeopleCount": 26,
+            "linkedPlacesCount": 18
         }
     }
 ]

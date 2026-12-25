@@ -1253,3 +1253,36 @@ test('основание канонической связи отличаетс�
   assert.equal(h.places[0].canonicalPlace.slug, 'acco_15');
   assert.equal(h.places[0].canonicalPlaceBasis, 'историческое');
 });
+
+describe('Уникальные связанные объекты', () => {
+  test('счетчики вычислены по различным ID, включая повторы в разных стихах', async () => {
+    const data = await gql(`{
+      chapters(where: { osisRef: { eq: "Josh.15" } }) {
+        linkedPeopleCount linkedPlacesCount placesCount
+        verses { people { id } places { id } }
+      }
+      books(where: { osisName: { eq: "Josh" } }) {
+        linkedPeopleCount linkedPlacesCount
+        verses { people { id } places { id } }
+      }
+    }`);
+    assert.equal(data.chapters.length, 1);
+    assert.equal(data.books.length, 1);
+    for (const row of [data.chapters[0], data.books[0]]) {
+      for (const [k, field] of [["people", "linkedPeopleCount"], ["places", "linkedPlacesCount"]]) {
+        assert.equal(row[field], new Set(row.verses.flatMap(v => v[k].map(p => p.id))).size);
+      }
+    }
+    assert.equal(data.chapters[0].linkedPlacesCount, 165);
+    assert.equal(data.chapters[0].placesCount, 59, 'Исходный счетчик сохранен');
+  });
+  test('фильтры уникальных связанных объектов доступны и для книг, и для глав', async () => {
+    const result = await gql(`{
+      chapters(where: { linkedPlacesCount: { gte: 100 } }) { linkedPlacesCount }
+      books(where: { linkedPeopleCount: { gte: 100 } }) { linkedPeopleCount }
+    }`);
+    assert.ok(result.chapters.length > 0 && result.books.length > 0);
+    assert.ok(result.chapters.every(c => c.linkedPlacesCount >= 100));
+    assert.ok(result.books.every(b => b.linkedPeopleCount >= 100));
+  });
+});

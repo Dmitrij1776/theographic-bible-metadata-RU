@@ -125,16 +125,28 @@
           },
           {
             "name": "peopleCount",
-            "type": "integer"
+            "type": "integer",
+            "description": "Исходный счетчик Theographic, сохранен для совместимости; не является числом уникальных связанных ID в текущей базе."
           },
           {
             "name": "placeCount",
-            "type": "integer"
+            "type": "integer",
+            "description": "Исходный счетчик Theographic, сохранен для совместимости; не является числом уникальных связанных ID в текущей базе."
           },
           {
             "name": "modified",
             "type": "string",
             "description": "Дата и время изменения по UTC в формате YYYY-MM-DD HH:MM."
+          },
+          {
+            "name": "linkedPeopleCount",
+            "type": "integer",
+            "description": "Число уникальных ID людей, связанных со стихами в этой записи."
+          },
+          {
+            "name": "linkedPlacesCount",
+            "type": "integer",
+            "description": "Число уникальных ID мест, связанных со стихами в этой записи."
           }
         ],
         "primaryKey": "osisName"
@@ -180,11 +192,13 @@
           },
           {
             "name": "peopleCount",
-            "type": "integer"
+            "type": "integer",
+            "description": "Исходный счетчик Theographic, сохранен для совместимости; не является числом уникальных связанных ID в текущей базе."
           },
           {
             "name": "placesCount",
-            "type": "integer"
+            "type": "integer",
+            "description": "Исходный счетчик Theographic, сохранен для совместимости; не является числом уникальных связанных ID в текущей базе."
           },
           {
             "name": "modified",
@@ -194,6 +208,16 @@
           {
             "name": "writer count",
             "type": "integer"
+          },
+          {
+            "name": "linkedPeopleCount",
+            "type": "integer",
+            "description": "Число уникальных ID людей, связанных со стихами в этой записи."
+          },
+          {
+            "name": "linkedPlacesCount",
+            "type": "integer",
+            "description": "Число уникальных ID мест, связанных со стихами в этой записи."
           }
         ],
         "primaryKey": "osisRef"

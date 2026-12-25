@@ -40,14 +40,18 @@ curl -s http://localhost:8888/api/graphql \
 
 | Запрос | Возвращает | Фильтруемые поля (`where`) |
 |---|---|---|
-| `books` | `[Book]` | `id`, `bookName`, `osisName`, `shortName`, `testament`, `bookDiv`, `bookOrder`, `chapterCount`, `verseCount`, `slug` |
-| `chapters` | `[Chapter]` | `id`, `osisRef`, `slug`, `chapterNum`, `peopleCount`, `placesCount`, `writerCount` |
+| `books` | `[Book]` | `id`, `bookName`, `osisName`, `shortName`, `testament`, `bookDiv`, `bookOrder`, `chapterCount`, `verseCount`, `slug`, `linkedPeopleCount`, `linkedPlacesCount` |
+| `chapters` | `[Chapter]` | `id`, `osisRef`, `slug`, `chapterNum`, `peopleCount`, `placesCount`, `writerCount`, `linkedPeopleCount`, `linkedPlacesCount` |
 | `verses` | `[Verse]` | `id`, `osisRef`, `verseText`, `yearNum`, `peopleCount`, `status` |
 | `people` | `[Person]` | `id`, `name`, `displayTitle`, `personLookup`, `gender`, `slug`, `alsoCalled`, `alphaGroup`, `status`, `ambiguous`, `isProperName`, `verseCount`, `minYear`, `maxYear` |
 | `places` | `[Place]` | `id`, `kjvName`, `esvName`, `displayTitle`, `placeLookup`, `featureType`, `featureSubType`, `slug`, `alphaGroup`, `ambiguous`, `verseCount` |
 | `events` | `[Event]` | `id`, `title`, `notes`, `startDate`, `duration`, `lagType`, `rangeFlag`, `eventID`, `sortKey` |
 | `peopleGroups` | `[PeopleGroup]` | `id`, `groupName` |
 | `easton` | `[Easton]` | `id`, `termLabel`, `dictLookup`, `matchType`, `dictText` |
+
+### Счетчики связанных объектов
+
+Для книг и глав используйте `linkedPeopleCount` и `linkedPlacesCount`: число различных ID людей и мест, которые связаны со стихами. Один ID учитывается один раз в пределах книги или главы, даже если упоминаний несколько. Это число связей в текущей базе, а не утверждение о полном списке имен в тексте. Исходные `peopleCount`, `placeCount` (книги) и `placesCount` (главы) сохранены для совместимости. В книгах старые счетчики совпадают с суммой старых счетчиков по главам.
 
 <a id="filter-operators"></a>
 ### Операторы фильтра

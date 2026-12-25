@@ -322,6 +322,8 @@ if __name__ == "__main__":
         check_public()
         check_overrides(args.materialized)
         check_place_index()
+        from linked_counts import process
+        process()
         check_family()
         check_place_types()
         check_place_relationships()
